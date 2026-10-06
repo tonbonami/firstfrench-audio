@@ -1,0 +1,75 @@
+# Vocabulaire — Les Vêtements (의복)
+# voices: Vocab=warm-mother
+
+[FR-Vocab] chemise.
+<break time="0.5s"/>
+[FR-Vocab] tee-shirt.
+<break time="0.5s"/>
+[FR-Vocab] pull.
+<break time="0.5s"/>
+[FR-Vocab] veste.
+<break time="0.5s"/>
+[FR-Vocab] manteau.
+<break time="0.5s"/>
+[FR-Vocab] blouson.
+<break time="0.5s"/>
+[FR-Vocab] pantalon.
+<break time="0.5s"/>
+[FR-Vocab] jean.
+<break time="0.5s"/>
+[FR-Vocab] jupe.
+<break time="0.5s"/>
+[FR-Vocab] short.
+<break time="0.5s"/>
+[FR-Vocab] robe.
+<break time="0.5s"/>
+[FR-Vocab] costume.
+<break time="0.5s"/>
+[FR-Vocab] maillot de bain.
+<break time="0.5s"/>
+[FR-Vocab] pyjama.
+<break time="0.5s"/>
+[FR-Vocab] chaussures.
+<break time="0.5s"/>
+[FR-Vocab] chaussettes.
+<break time="0.5s"/>
+[FR-Vocab] baskets.
+<break time="0.5s"/>
+[FR-Vocab] bottes.
+<break time="0.5s"/>
+[FR-Vocab] sandales.
+<break time="0.5s"/>
+[FR-Vocab] chapeau.
+<break time="0.5s"/>
+[FR-Vocab] écharpe.
+<break time="0.5s"/>
+[FR-Vocab] gants.
+<break time="0.5s"/>
+[FR-Vocab] ceinture.
+<break time="0.5s"/>
+[FR-Vocab] sac.
+<break time="0.5s"/>
+[FR-Vocab] lunettes.
+<break time="0.5s"/>
+<break time="2.0s"/>
+
+[FR-Vocab] Je porte un jean.
+<break time="1.0s"/>
+[FR-Vocab] Elle porte une robe rouge.
+<break time="1.0s"/>
+[FR-Vocab] Cette chemise est trop grande.
+<break time="1.0s"/>
+[FR-Vocab] Le chapeau est joli.
+<break time="1.0s"/>
+[FR-Vocab] Où sont mes chaussures ?
+<break time="1.0s"/>
+[FR-Vocab] Il fait froid, je mets mon manteau.
+<break time="1.0s"/>
+[FR-Vocab] J'ai perdu mon sac.
+<break time="1.0s"/>
+[FR-Vocab] Quelle est votre taille ?
+<break time="1.0s"/>
+[FR-Vocab] Je peux essayer ?
+<break time="1.0s"/>
+[FR-Vocab] Je veux acheter une paire de chaussettes.
+<break time="1.0s"/>

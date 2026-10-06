@@ -1,27 +1,37 @@
 # 리에종 완전 정복 1강 — Section: 금지 리에종
-# Page: 프랑스어 리에종(liaison) 완전 정복 1강 (34ab1658e7ec814a87b3d4c6d68bd4d2)
-# Anchor H1: "3. 금지 리에종 (liaison interdite)"
+# Page: 34ab1658e7ec814a87b3d4c6d68bd4d2 / Anchor: "3. 금지 리에종 (liaison interdite)"
+# 2026-10 수정: vingt euros는 실제로 리에종함([vɛ̃.tø.ʁo]) → 금지 예시에서 제외
+#   les onze joueurs(onze 앞 리에종 금지) 추가, 페이지에 있던 trois hommes(리에종 됨) 추가
 
 # 금지: et 뒤
 [FR] et elle
-<break time="1.0s"/>
+<break time="0.7s"/>
 [KO] 그리고 그녀
-<break time="1.0s"/>
+<break time="0.5s"/>
 [FR] et elle
 <break time="1.5s"/>
 
 # 금지: h aspiré 앞
-[FR] les héros
-<break time="1.0s"/>
+[FR-SLOW] les héros.
+<break time="0.7s"/>
 [KO] 영웅들
-<break time="1.0s"/>
-[FR] les héros
+<break time="0.5s"/>
+[FR-SLOW] les héros.
 <break time="1.5s"/>
 
-# 금지: 숫자 조합
-[FR] vingt euros
-<break time="1.0s"/>
-[KO] 20유로
-<break time="1.0s"/>
-[FR] vingt euros
+# 금지: 숫자 onze 앞
+[FR] les - onze joueurs.
+<break time="0.7s"/>
+[KO] 선수 열한 명
+<break time="0.5s"/>
+[FR] les - onze joueurs.
 <break time="1.5s"/>
+
+# 대비: 이 경우는 리에종 됨
+[FR] trois hommes
+<break time="0.7s"/>
+[KO] 남자 세 명
+<break time="0.5s"/>
+[FR] trois hommes
+<break time="2.0s"/>
+

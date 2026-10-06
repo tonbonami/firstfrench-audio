@@ -1,0 +1,111 @@
+# Vocabulaire — L'école (학교)
+# voices: Vocab=warm-mother
+
+[FR-Vocab] école.
+<break time="0.5s"/>
+[FR-Vocab] collège.
+<break time="0.5s"/>
+[FR-Vocab] lycée.
+<break time="0.5s"/>
+[FR-Vocab] université.
+<break time="0.5s"/>
+[FR-Vocab] fac.
+<break time="0.5s"/>
+[FR-Vocab] salle de classe.
+<break time="0.5s"/>
+[FR-Vocab] cantine.
+<break time="0.5s"/>
+[FR-Vocab] couloir.
+<break time="0.5s"/>
+[FR-Vocab] récréation.
+<break time="0.5s"/>
+[FR-Vocab] cours.
+<break time="0.5s"/>
+[FR-Vocab] professeur.
+<break time="0.5s"/>
+[FR-Vocab] élève.
+<break time="0.5s"/>
+[FR-Vocab] étudiant.
+<break time="0.5s"/>
+[FR-Vocab] étudiante.
+<break time="0.5s"/>
+[FR-Vocab] directeur.
+<break time="0.5s"/>
+[FR-Vocab] directrice.
+<break time="0.5s"/>
+[FR-Vocab] cahier.
+<break time="0.5s"/>
+[FR-Vocab] livre.
+<break time="0.5s"/>
+[FR-Vocab] stylo.
+<break time="0.5s"/>
+[FR-Vocab] crayon.
+<break time="0.5s"/>
+[FR-Vocab] règle.
+<break time="0.5s"/>
+[FR-Vocab] gomme.
+<break time="0.5s"/>
+[FR-Vocab] sac à dos.
+<break time="0.5s"/>
+[FR-Vocab] cartable.
+<break time="0.5s"/>
+[FR-Vocab] tableau.
+<break time="0.5s"/>
+[FR-Vocab] bureau.
+<break time="0.5s"/>
+[FR-Vocab] mathématiques.
+<break time="0.5s"/>
+[FR-Vocab] français.
+<break time="0.5s"/>
+[FR-Vocab] anglais.
+<break time="0.5s"/>
+[FR-Vocab] histoire.
+<break time="0.5s"/>
+[FR-Vocab] géographie.
+<break time="0.5s"/>
+[FR-Vocab] sciences.
+<break time="0.5s"/>
+[FR-Vocab] éducation physique.
+<break time="0.5s"/>
+[FR-Vocab] musique.
+<break time="0.5s"/>
+[FR-Vocab] philosophie.
+<break time="0.5s"/>
+[FR-Vocab] étudier.
+<break time="0.5s"/>
+[FR-Vocab] apprendre.
+<break time="0.5s"/>
+[FR-Vocab] réviser.
+<break time="0.5s"/>
+[FR-Vocab] passer un examen.
+<break time="0.5s"/>
+[FR-Vocab] réussir.
+<break time="0.5s"/>
+[FR-Vocab] échouer.
+<break time="0.5s"/>
+[FR-Vocab] rendre un devoir.
+<break time="0.5s"/>
+[FR-Vocab] prendre des notes.
+<break time="0.5s"/>
+<break time="2.0s"/>
+
+[FR-Vocab] J'étudie le français.
+<break time="1.0s"/>
+[FR-Vocab] J'ai un examen demain.
+<break time="1.0s"/>
+[FR-Vocab] Je révise avant l'examen.
+<break time="1.0s"/>
+[FR-Vocab] J'ai réussi mon bac !
+<break time="1.0s"/>
+[FR-Vocab] Je prends des notes en cours.
+<break time="1.0s"/>
+[FR-Vocab] Lève la main si tu as une question.
+<break time="1.0s"/>
+[FR-Vocab] Il a séché le cours de maths.
+<break time="1.0s"/>
+[FR-Vocab] Je suis fort en maths.
+<break time="1.0s"/>
+[FR-Vocab] Je dois rendre mon devoir.
+<break time="1.0s"/>
+[FR-Vocab] J'étudie à la bibliothèque.
+<break time="1.0s"/>

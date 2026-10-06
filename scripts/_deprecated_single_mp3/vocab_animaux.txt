@@ -1,0 +1,95 @@
+# Vocabulaire — Les animaux (동물)
+# voices: Vocab=warm-mother
+
+[FR-Vocab] chien.
+<break time="0.5s"/>
+[FR-Vocab] chienne.
+<break time="0.5s"/>
+[FR-Vocab] chat.
+<break time="0.5s"/>
+[FR-Vocab] chatte.
+<break time="0.5s"/>
+[FR-Vocab] lapin.
+<break time="0.5s"/>
+[FR-Vocab] hamster.
+<break time="0.5s"/>
+[FR-Vocab] poisson rouge.
+<break time="0.5s"/>
+[FR-Vocab] oiseau.
+<break time="0.5s"/>
+[FR-Vocab] cheval.
+<break time="0.5s"/>
+[FR-Vocab] vache.
+<break time="0.5s"/>
+[FR-Vocab] bœuf.
+<break time="0.5s"/>
+[FR-Vocab] cochon.
+<break time="0.5s"/>
+[FR-Vocab] mouton.
+<break time="0.5s"/>
+[FR-Vocab] chèvre.
+<break time="0.5s"/>
+[FR-Vocab] poule.
+<break time="0.5s"/>
+[FR-Vocab] coq.
+<break time="0.5s"/>
+[FR-Vocab] canard.
+<break time="0.5s"/>
+[FR-Vocab] lion.
+<break time="0.5s"/>
+[FR-Vocab] tigre.
+<break time="0.5s"/>
+[FR-Vocab] éléphant.
+<break time="0.5s"/>
+[FR-Vocab] girafe.
+<break time="0.5s"/>
+[FR-Vocab] ours.
+<break time="0.5s"/>
+[FR-Vocab] loup.
+<break time="0.5s"/>
+[FR-Vocab] renard.
+<break time="0.5s"/>
+[FR-Vocab] singe.
+<break time="0.5s"/>
+[FR-Vocab] serpent.
+<break time="0.5s"/>
+[FR-Vocab] grenouille.
+<break time="0.5s"/>
+[FR-Vocab] dauphin.
+<break time="0.5s"/>
+[FR-Vocab] pingouin.
+<break time="0.5s"/>
+[FR-Vocab] abeille.
+<break time="0.5s"/>
+[FR-Vocab] moustique.
+<break time="0.5s"/>
+[FR-Vocab] fourmi.
+<break time="0.5s"/>
+[FR-Vocab] araignée.
+<break time="0.5s"/>
+[FR-Vocab] escargot.
+<break time="0.5s"/>
+[FR-Vocab] papillon.
+<break time="0.5s"/>
+<break time="2.0s"/>
+
+[FR-Vocab] Tu as un animal de compagnie ?
+<break time="1.0s"/>
+[FR-Vocab] Oui, j'ai un chien. Il s'appelle Rex.
+<break time="1.0s"/>
+[FR-Vocab] J'adore les chats mais j'ai peur des chiens.
+<break time="1.0s"/>
+[FR-Vocab] Ma fille veut un lapin.
+<break time="1.0s"/>
+[FR-Vocab] J'ai peur des araignées.
+<break time="1.0s"/>
+[FR-Vocab] J'ai vu un lion au zoo.
+<break time="1.0s"/>
+[FR-Vocab] Je promène mon chien.
+<break time="1.0s"/>
+[FR-Vocab] L'oiseau chante.
+<break time="1.0s"/>
+[FR-Vocab] Il y a beaucoup de moustiques.
+<break time="1.0s"/>
+[FR-Vocab] Il y a un papillon dans le jardin.
+<break time="1.0s"/>

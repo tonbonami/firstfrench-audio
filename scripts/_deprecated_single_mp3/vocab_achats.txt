@@ -1,0 +1,83 @@
+# Vocabulaire — Les achats et l'argent (쇼핑·돈)
+# voices: Vocab=warm-mother
+
+[FR-Vocab] boulangerie.
+<break time="0.5s"/>
+[FR-Vocab] boucherie.
+<break time="0.5s"/>
+[FR-Vocab] poissonnerie.
+<break time="0.5s"/>
+[FR-Vocab] fromagerie.
+<break time="0.5s"/>
+[FR-Vocab] pharmacie.
+<break time="0.5s"/>
+[FR-Vocab] fleuriste.
+<break time="0.5s"/>
+[FR-Vocab] librairie.
+<break time="0.5s"/>
+[FR-Vocab] grand magasin.
+<break time="0.5s"/>
+[FR-Vocab] supermarché.
+<break time="0.5s"/>
+[FR-Vocab] réduction.
+<break time="0.5s"/>
+[FR-Vocab] caisse.
+<break time="0.5s"/>
+[FR-Vocab] remboursement.
+<break time="0.5s"/>
+[FR-Vocab] taille.
+<break time="0.5s"/>
+[FR-Vocab] panier.
+<break time="0.5s"/>
+[FR-Vocab] chariot.
+<break time="0.5s"/>
+[FR-Vocab] espèces.
+<break time="0.5s"/>
+[FR-Vocab] ticket de caisse.
+<break time="0.5s"/>
+[FR-Vocab] monnaie.
+<break time="0.5s"/>
+[FR-Vocab] carte.
+<break time="0.5s"/>
+[FR-Vocab] coûter.
+<break time="0.5s"/>
+[FR-Vocab] valoir.
+<break time="0.5s"/>
+[FR-Vocab] payer.
+<break time="0.5s"/>
+[FR-Vocab] dépenser.
+<break time="0.5s"/>
+[FR-Vocab] économiser.
+<break time="0.5s"/>
+[FR-Vocab] rembourser.
+<break time="0.5s"/>
+[FR-Vocab] acheter.
+<break time="0.5s"/>
+[FR-Vocab] vendre.
+<break time="0.5s"/>
+[FR-Vocab] chercher.
+<break time="0.5s"/>
+[FR-Vocab] essayer.
+<break time="0.5s"/>
+<break time="2.0s"/>
+
+[FR-Vocab] Je peux vous aider ?
+<break time="1.0s"/>
+[FR-Vocab] Je cherche une veste en cuir.
+<break time="1.0s"/>
+[FR-Vocab] Vous faites quelle taille ?
+<break time="1.0s"/>
+[FR-Vocab] Est-ce que je peux l'essayer ?
+<break time="1.0s"/>
+[FR-Vocab] C'est combien, s'il vous plaît ?
+<break time="1.0s"/>
+[FR-Vocab] Par carte, s'il vous plaît.
+<break time="1.0s"/>
+[FR-Vocab] C'est trop cher.
+<break time="1.0s"/>
+[FR-Vocab] Je voudrais rembourser cet article.
+<break time="1.0s"/>
+[FR-Vocab] Vous avez le ticket de caisse ?
+<break time="1.0s"/>
+[FR-Vocab] C'est une bonne affaire !
+<break time="1.0s"/>

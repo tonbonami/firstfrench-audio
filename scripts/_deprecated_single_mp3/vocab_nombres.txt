@@ -1,0 +1,107 @@
+# Vocabulaire — Les nombres (숫자)
+# voices: Vocab=warm-mother
+
+[FR-Vocab] zéro.
+<break time="0.5s"/>
+[FR-Vocab] un.
+<break time="0.5s"/>
+[FR-Vocab] une.
+<break time="0.5s"/>
+[FR-Vocab] deux.
+<break time="0.5s"/>
+[FR-Vocab] trois.
+<break time="0.5s"/>
+[FR-Vocab] quatre.
+<break time="0.5s"/>
+[FR-Vocab] cinq.
+<break time="0.5s"/>
+[FR-Vocab] six.
+<break time="0.5s"/>
+[FR-Vocab] sept.
+<break time="0.5s"/>
+[FR-Vocab] huit.
+<break time="0.5s"/>
+[FR-Vocab] neuf.
+<break time="0.5s"/>
+[FR-Vocab] dix.
+<break time="0.5s"/>
+[FR-Vocab] onze.
+<break time="0.5s"/>
+[FR-Vocab] douze.
+<break time="0.5s"/>
+[FR-Vocab] treize.
+<break time="0.5s"/>
+[FR-Vocab] quatorze.
+<break time="0.5s"/>
+[FR-Vocab] quinze.
+<break time="0.5s"/>
+[FR-Vocab] seize.
+<break time="0.5s"/>
+[FR-Vocab] dix-sept.
+<break time="0.5s"/>
+[FR-Vocab] dix-huit.
+<break time="0.5s"/>
+[FR-Vocab] dix-neuf.
+<break time="0.5s"/>
+[FR-Vocab] vingt.
+<break time="0.5s"/>
+[FR-Vocab] trente.
+<break time="0.5s"/>
+[FR-Vocab] quarante.
+<break time="0.5s"/>
+[FR-Vocab] cinquante.
+<break time="0.5s"/>
+[FR-Vocab] soixante.
+<break time="0.5s"/>
+[FR-Vocab] soixante-dix.
+<break time="0.5s"/>
+[FR-Vocab] quatre-vingts.
+<break time="0.5s"/>
+[FR-Vocab] quatre-vingt-dix.
+<break time="0.5s"/>
+[FR-Vocab] cent.
+<break time="0.5s"/>
+[FR-Vocab] mille.
+<break time="0.5s"/>
+[FR-Vocab] un million.
+<break time="0.5s"/>
+[FR-Vocab] premier.
+<break time="0.5s"/>
+[FR-Vocab] première.
+<break time="0.5s"/>
+[FR-Vocab] deuxième.
+<break time="0.5s"/>
+[FR-Vocab] troisième.
+<break time="0.5s"/>
+[FR-Vocab] quatrième.
+<break time="0.5s"/>
+[FR-Vocab] cinquième.
+<break time="0.5s"/>
+[FR-Vocab] dixième.
+<break time="0.5s"/>
+[FR-Vocab] dernier.
+<break time="0.5s"/>
+[FR-Vocab] dernière.
+<break time="0.5s"/>
+<break time="2.0s"/>
+
+[FR-Vocab] J'ai vingt-cinq ans.
+<break time="1.0s"/>
+[FR-Vocab] Ça fait combien ?
+<break time="1.0s"/>
+[FR-Vocab] C'est dix euros.
+<break time="1.0s"/>
+[FR-Vocab] Nous sommes le premier mai.
+<break time="1.0s"/>
+[FR-Vocab] Il habite au troisième étage.
+<break time="1.0s"/>
+[FR-Vocab] Pour la deuxième fois.
+<break time="1.0s"/>
+[FR-Vocab] Il y a trente élèves.
+<break time="1.0s"/>
+[FR-Vocab] Cent euros, s'il vous plaît.
+<break time="1.0s"/>
+[FR-Vocab] À droite à la première rue.
+<break time="1.0s"/>
+[FR-Vocab] Mille étoiles.
+<break time="1.0s"/>

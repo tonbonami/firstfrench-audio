@@ -21,12 +21,6 @@
 [FR] la police.
 <break time="1.5s"/>
 
-[FR-V25] mince.
-<break time="0.7s"/>
-[KO] 얇은.
-<break time="0.5s"/>
-[FR-V25] mince.
-<break time="1.5s"/>
 
 [FR] ici.
 <break time="0.7s"/>

@@ -1,0 +1,109 @@
+# Vocabulaire — La cuisine et les recettes (요리)
+# voices: Vocab=warm-mother
+
+[FR-Vocab] couper.
+<break time="0.5s"/>
+[FR-Vocab] éplucher.
+<break time="0.5s"/>
+[FR-Vocab] émincer.
+<break time="0.5s"/>
+[FR-Vocab] hacher.
+<break time="0.5s"/>
+[FR-Vocab] râper.
+<break time="0.5s"/>
+[FR-Vocab] mélanger.
+<break time="0.5s"/>
+[FR-Vocab] remuer.
+<break time="0.5s"/>
+[FR-Vocab] verser.
+<break time="0.5s"/>
+[FR-Vocab] ajouter.
+<break time="0.5s"/>
+[FR-Vocab] assaisonner.
+<break time="0.5s"/>
+[FR-Vocab] faire bouillir.
+<break time="0.5s"/>
+[FR-Vocab] faire cuire.
+<break time="0.5s"/>
+[FR-Vocab] faire frire.
+<break time="0.5s"/>
+[FR-Vocab] rôtir.
+<break time="0.5s"/>
+[FR-Vocab] griller.
+<break time="0.5s"/>
+[FR-Vocab] mijoter.
+<break time="0.5s"/>
+[FR-Vocab] cuire à la vapeur.
+<break time="0.5s"/>
+[FR-Vocab] réchauffer.
+<break time="0.5s"/>
+[FR-Vocab] couteau.
+<break time="0.5s"/>
+[FR-Vocab] casserole.
+<break time="0.5s"/>
+[FR-Vocab] poêle.
+<break time="0.5s"/>
+[FR-Vocab] four.
+<break time="0.5s"/>
+[FR-Vocab] micro-ondes.
+<break time="0.5s"/>
+[FR-Vocab] réfrigérateur.
+<break time="0.5s"/>
+[FR-Vocab] planche à découper.
+<break time="0.5s"/>
+[FR-Vocab] bol.
+<break time="0.5s"/>
+[FR-Vocab] passoire.
+<break time="0.5s"/>
+[FR-Vocab] fouet.
+<break time="0.5s"/>
+[FR-Vocab] spatule.
+<break time="0.5s"/>
+[FR-Vocab] tablier.
+<break time="0.5s"/>
+[FR-Vocab] farine.
+<break time="0.5s"/>
+[FR-Vocab] sucre.
+<break time="0.5s"/>
+[FR-Vocab] sel.
+<break time="0.5s"/>
+[FR-Vocab] poivre.
+<break time="0.5s"/>
+[FR-Vocab] huile d'olive.
+<break time="0.5s"/>
+[FR-Vocab] beurre.
+<break time="0.5s"/>
+[FR-Vocab] œufs.
+<break time="0.5s"/>
+[FR-Vocab] lait.
+<break time="0.5s"/>
+[FR-Vocab] crème.
+<break time="0.5s"/>
+[FR-Vocab] ail.
+<break time="0.5s"/>
+[FR-Vocab] oignon.
+<break time="0.5s"/>
+[FR-Vocab] herbes.
+<break time="0.5s"/>
+<break time="2.0s"/>
+
+[FR-Vocab] D'abord, épluchez les carottes.
+<break time="1.0s"/>
+[FR-Vocab] Ensuite, faites-les cuire à la vapeur pendant 10 minutes.
+<break time="1.0s"/>
+[FR-Vocab] Ajoutez du sel et du poivre selon votre goût.
+<break time="1.0s"/>
+[FR-Vocab] Laissez mijoter 20 minutes à feu doux.
+<break time="1.0s"/>
+[FR-Vocab] J'émince les oignons.
+<break time="1.0s"/>
+[FR-Vocab] Versez le lait.
+<break time="1.0s"/>
+[FR-Vocab] Mélangez bien.
+<break time="1.0s"/>
+[FR-Vocab] Préchauffez le four à 180 degrés.
+<break time="1.0s"/>
+[FR-Vocab] Hachez l'ail.
+<break time="1.0s"/>
+[FR-Vocab] Réchauffez le plat.
+<break time="1.0s"/>

@@ -1,0 +1,45 @@
+# 진단 v2 — 실제 FR→KO→FR 패턴 그대로 테스트
+# voices: FR=sANWqF1bCMzR6eyZbCGw, KO=uyVNoMrnUku1dZyVEXwD
+
+# ─── Test 1: 간호사 (괄호 없음) — 풀패턴 ───
+[FR] infirmier.
+<break time="0.5s"/>
+[KO] 간호사.
+<break time="0.7s"/>
+[FR] infirmier.
+<break time="2.0s"/>
+
+# ─── Test 2: 간호사 (괄호 있음) — 풀패턴 ───
+[FR] infirmière.
+<break time="0.5s"/>
+[KO] 간호사 (여).
+<break time="0.7s"/>
+[FR] infirmière.
+<break time="2.0s"/>
+
+# ─── Test 3: 상인 (괄호 없음) ───
+[FR] commerçant.
+<break time="0.5s"/>
+[KO] 상인.
+<break time="0.7s"/>
+[FR] commerçant.
+<break time="2.0s"/>
+
+# ─── Test 4: 상인 (괄호 있음) ───
+[FR] commerçante.
+<break time="0.5s"/>
+[KO] 상인 (여).
+<break time="0.7s"/>
+[FR] commerçante.
+<break time="2.0s"/>
+
+# ─── Test 5: "Elle est professeur" 5회 변동성 체크 ───
+[FR] Elle est professeur.
+<break time="2.0s"/>
+[FR] Elle est professeur.
+<break time="2.0s"/>
+[FR] Elle est professeur.
+<break time="2.0s"/>
+[FR] Elle est professeur.
+<break time="2.0s"/>
+[FR] Elle est professeur.

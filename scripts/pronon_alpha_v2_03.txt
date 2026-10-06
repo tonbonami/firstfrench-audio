@@ -1,0 +1,32 @@
+# 알파벳 O–T — Google Neural2-A + SSML say-as characters (2026-10 테스트 a1 채택)
+# 글자당 1번만 합성(캐시) → 같은 클립 2번 재생
+
+[FR-SSML] <say-as interpret-as="characters">O</say-as>
+<break time="0.7s"/>
+[FR-SSML] <say-as interpret-as="characters">O</say-as>
+<break time="1.2s"/>
+
+[FR-SSML] <say-as interpret-as="characters">P</say-as>
+<break time="0.7s"/>
+[FR-SSML] <say-as interpret-as="characters">P</say-as>
+<break time="1.2s"/>
+
+[FR-SSML] <say-as interpret-as="characters">Q</say-as>
+<break time="0.7s"/>
+[FR-SSML] <say-as interpret-as="characters">Q</say-as>
+<break time="1.2s"/>
+
+[FR-SSML] <say-as interpret-as="characters">R</say-as>
+<break time="0.7s"/>
+[FR-SSML] <say-as interpret-as="characters">R</say-as>
+<break time="1.2s"/>
+
+[FR-SSML] <say-as interpret-as="characters">S</say-as>
+<break time="0.7s"/>
+[FR-SSML] <say-as interpret-as="characters">S</say-as>
+<break time="1.2s"/>
+
+[FR-SSML] <say-as interpret-as="characters">T</say-as>
+<break time="0.7s"/>
+[FR-SSML] <say-as interpret-as="characters">T</say-as>
+<break time="1.2s"/>

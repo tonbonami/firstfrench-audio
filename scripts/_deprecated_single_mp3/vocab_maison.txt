@@ -1,0 +1,129 @@
+# Vocabulaire — La maison (집)
+# voices: Vocab=warm-mother
+
+[FR-Vocab] maison.
+<break time="0.5s"/>
+[FR-Vocab] appartement.
+<break time="0.5s"/>
+[FR-Vocab] studio.
+<break time="0.5s"/>
+[FR-Vocab] immeuble.
+<break time="0.5s"/>
+[FR-Vocab] logement.
+<break time="0.5s"/>
+[FR-Vocab] étage.
+<break time="0.5s"/>
+[FR-Vocab] pièce.
+<break time="0.5s"/>
+[FR-Vocab] chambre.
+<break time="0.5s"/>
+[FR-Vocab] cuisine.
+<break time="0.5s"/>
+[FR-Vocab] salon.
+<break time="0.5s"/>
+[FR-Vocab] salle de bains.
+<break time="0.5s"/>
+[FR-Vocab] toilettes.
+<break time="0.5s"/>
+[FR-Vocab] entrée.
+<break time="0.5s"/>
+[FR-Vocab] couloir.
+<break time="0.5s"/>
+[FR-Vocab] balcon.
+<break time="0.5s"/>
+[FR-Vocab] jardin.
+<break time="0.5s"/>
+[FR-Vocab] garage.
+<break time="0.5s"/>
+[FR-Vocab] canapé.
+<break time="0.5s"/>
+[FR-Vocab] fauteuil.
+<break time="0.5s"/>
+[FR-Vocab] table basse.
+<break time="0.5s"/>
+[FR-Vocab] télévision.
+<break time="0.5s"/>
+[FR-Vocab] étagère.
+<break time="0.5s"/>
+[FR-Vocab] tapis.
+<break time="0.5s"/>
+[FR-Vocab] lit.
+<break time="0.5s"/>
+[FR-Vocab] oreiller.
+<break time="0.5s"/>
+[FR-Vocab] couverture.
+<break time="0.5s"/>
+[FR-Vocab] drap.
+<break time="0.5s"/>
+[FR-Vocab] armoire.
+<break time="0.5s"/>
+[FR-Vocab] commode.
+<break time="0.5s"/>
+[FR-Vocab] réveil.
+<break time="0.5s"/>
+[FR-Vocab] réfrigérateur.
+<break time="0.5s"/>
+[FR-Vocab] four.
+<break time="0.5s"/>
+[FR-Vocab] micro-ondes.
+<break time="0.5s"/>
+[FR-Vocab] cuisinière.
+<break time="0.5s"/>
+[FR-Vocab] casserole.
+<break time="0.5s"/>
+[FR-Vocab] poêle.
+<break time="0.5s"/>
+[FR-Vocab] assiette.
+<break time="0.5s"/>
+[FR-Vocab] verre.
+<break time="0.5s"/>
+[FR-Vocab] tasse.
+<break time="0.5s"/>
+[FR-Vocab] douche.
+<break time="0.5s"/>
+[FR-Vocab] baignoire.
+<break time="0.5s"/>
+[FR-Vocab] lavabo.
+<break time="0.5s"/>
+[FR-Vocab] miroir.
+<break time="0.5s"/>
+[FR-Vocab] serviette.
+<break time="0.5s"/>
+[FR-Vocab] savon.
+<break time="0.5s"/>
+[FR-Vocab] machine à laver.
+<break time="0.5s"/>
+[FR-Vocab] aspirateur.
+<break time="0.5s"/>
+[FR-Vocab] climatiseur.
+<break time="0.5s"/>
+[FR-Vocab] lampe.
+<break time="0.5s"/>
+[FR-Vocab] loyer.
+<break time="0.5s"/>
+[FR-Vocab] propriétaire.
+<break time="0.5s"/>
+[FR-Vocab] locataire.
+<break time="0.5s"/>
+<break time="2.0s"/>
+
+[FR-Vocab] J'habite dans un appartement au troisième étage.
+<break time="1.0s"/>
+[FR-Vocab] C'est une grande maison avec un jardin.
+<break time="1.0s"/>
+[FR-Vocab] L'appartement a trois pièces.
+<break time="1.0s"/>
+[FR-Vocab] La cuisine est à côté du salon.
+<break time="1.0s"/>
+[FR-Vocab] Le lit est très confortable.
+<break time="1.0s"/>
+[FR-Vocab] Le lait est dans le réfrigérateur.
+<break time="1.0s"/>
+[FR-Vocab] Il n'y a plus de savon.
+<break time="1.0s"/>
+[FR-Vocab] La machine à laver est en panne.
+<break time="1.0s"/>
+[FR-Vocab] Le loyer est de 800 euros par mois.
+<break time="1.0s"/>
+[FR-Vocab] Nous déménageons le mois prochain.
+<break time="1.0s"/>

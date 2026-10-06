@@ -1,0 +1,81 @@
+# Vocabulaire — Les jours et les mois (요일과 달)
+# voices: Vocab=warm-mother
+
+[FR-Vocab] lundi.
+<break time="0.5s"/>
+[FR-Vocab] mardi.
+<break time="0.5s"/>
+[FR-Vocab] mercredi.
+<break time="0.5s"/>
+[FR-Vocab] jeudi.
+<break time="0.5s"/>
+[FR-Vocab] vendredi.
+<break time="0.5s"/>
+[FR-Vocab] samedi.
+<break time="0.5s"/>
+[FR-Vocab] dimanche.
+<break time="0.5s"/>
+[FR-Vocab] aujourd'hui.
+<break time="0.5s"/>
+[FR-Vocab] demain.
+<break time="0.5s"/>
+[FR-Vocab] hier.
+<break time="0.5s"/>
+[FR-Vocab] janvier.
+<break time="0.5s"/>
+[FR-Vocab] février.
+<break time="0.5s"/>
+[FR-Vocab] mars.
+<break time="0.5s"/>
+[FR-Vocab] avril.
+<break time="0.5s"/>
+[FR-Vocab] mai.
+<break time="0.5s"/>
+[FR-Vocab] juin.
+<break time="0.5s"/>
+[FR-Vocab] juillet.
+<break time="0.5s"/>
+[FR-Vocab] août.
+<break time="0.5s"/>
+[FR-Vocab] septembre.
+<break time="0.5s"/>
+[FR-Vocab] octobre.
+<break time="0.5s"/>
+[FR-Vocab] novembre.
+<break time="0.5s"/>
+[FR-Vocab] décembre.
+<break time="0.5s"/>
+[FR-Vocab] jour.
+<break time="0.5s"/>
+[FR-Vocab] semaine.
+<break time="0.5s"/>
+[FR-Vocab] mois.
+<break time="0.5s"/>
+[FR-Vocab] an.
+<break time="0.5s"/>
+[FR-Vocab] année.
+<break time="0.5s"/>
+[FR-Vocab] date.
+<break time="0.5s"/>
+<break time="2.0s"/>
+
+[FR-Vocab] Je travaille le dimanche.
+<break time="1.0s"/>
+[FR-Vocab] Mon anniversaire est en juin.
+<break time="1.0s"/>
+[FR-Vocab] Quel jour on est aujourd'hui ?
+<break time="1.0s"/>
+[FR-Vocab] Demain, c'est mardi.
+<break time="1.0s"/>
+[FR-Vocab] Je suis allé hier.
+<break time="1.0s"/>
+[FR-Vocab] Le 14 juillet est la fête nationale française.
+<break time="1.0s"/>
+[FR-Vocab] Je travaille cinq jours par semaine.
+<break time="1.0s"/>
+[FR-Vocab] Je pars en voyage le mois prochain.
+<break time="1.0s"/>
+[FR-Vocab] Elle est née en août.
+<break time="1.0s"/>
+[FR-Vocab] On se voit samedi.
+<break time="1.0s"/>

@@ -1,0 +1,166 @@
+{
+  "vetements": [
+    {
+      "block_id": "8fa830f0-9c25-435e-8a13-4bdbeaf64c77",
+      "stem": "vocab_vetements_01"
+    },
+    {
+      "block_id": "71bea195-a570-4616-9a28-cf086be335ed",
+      "stem": "vocab_vetements_02"
+    },
+    {
+      "block_id": "fe4f58a7-dd75-4b6d-9cf9-139e19b2ee5a",
+      "stem": "vocab_vetements_03"
+    },
+    {
+      "block_id": "0a230110-9f1a-42c4-8142-ffad5a4e0aa9",
+      "stem": "vocab_vetements_04"
+    },
+    {
+      "block_id": "5fc529ba-b96a-4051-abd0-39d4e289bf89",
+      "stem": "vocab_vetements_05"
+    },
+    {
+      "block_id": "a2bda132-e7b0-4762-8584-aba311ab128d",
+      "stem": "vocab_vetements_06"
+    }
+  ],
+  "couleurs": [
+    {
+      "block_id": "294f9150-b6be-45b5-ac7d-e1f11e8838c4",
+      "stem": "vocab_couleurs_01"
+    },
+    {
+      "block_id": "80bfaca2-7a73-4c0f-8ac6-a52b3502cd7f",
+      "stem": "vocab_couleurs_02"
+    },
+    {
+      "block_id": "ba859c0e-3b1c-46bd-a989-20ebab1aed49",
+      "stem": "vocab_couleurs_03"
+    },
+    {
+      "block_id": "f9f20f35-a64f-4392-97cf-716c97550461",
+      "stem": "vocab_couleurs_04"
+    }
+  ],
+  "maison": [
+    {
+      "block_id": "34831974-d8b0-4eeb-80ed-0ecab16e2bbe",
+      "stem": "vocab_maison_01"
+    },
+    {
+      "block_id": "3239b5c7-8d56-4b25-b0ac-f5883b5f0e0f",
+      "stem": "vocab_maison_02"
+    },
+    {
+      "block_id": "11d93b34-5da3-4ea1-b3fb-bcd2e73fac69",
+      "stem": "vocab_maison_03"
+    },
+    {
+      "block_id": "2bf6d9b1-07be-4475-806d-877e656446ef",
+      "stem": "vocab_maison_04"
+    },
+    {
+      "block_id": "e8315d5e-35d4-461d-a766-fa71e4dba95b",
+      "stem": "vocab_maison_05"
+    },
+    {
+      "block_id": "75665bf2-7382-4d72-8b34-fd54fc67c16a",
+      "stem": "vocab_maison_06"
+    },
+    {
+      "block_id": "b44b615f-2ac4-4a8e-b25b-11ec7cf75296",
+      "stem": "vocab_maison_07"
+    },
+    {
+      "block_id": "b2b829e4-8df3-40bc-b7fe-d97a7da05daa",
+      "stem": "vocab_maison_08"
+    },
+    {
+      "block_id": "c848e65d-11cd-4046-b57b-f466f66f7b0c",
+      "stem": "vocab_maison_09"
+    }
+  ],
+  "nourriture": [
+    {
+      "block_id": "171220b5-3430-4044-b2f3-23d906b8c0df",
+      "stem": "vocab_nourriture_01"
+    },
+    {
+      "block_id": "d1c8b4ef-190e-469c-bcc4-7b96cd6a3ee8",
+      "stem": "vocab_nourriture_02"
+    },
+    {
+      "block_id": "09f53086-82e9-40b9-be62-0ac98ae90dd8",
+      "stem": "vocab_nourriture_03"
+    },
+    {
+      "block_id": "2baba1a5-2207-49b9-a9af-b66f77f85b23",
+      "stem": "vocab_nourriture_04"
+    },
+    {
+      "block_id": "74540786-4a36-4f47-8ccd-65cb7800f75a",
+      "stem": "vocab_nourriture_05"
+    },
+    {
+      "block_id": "015d07ad-fb2a-4cd2-8773-9f71ae1eee59",
+      "stem": "vocab_nourriture_06"
+    },
+    {
+      "block_id": "b4761968-a062-4613-bd34-fd0194d00138",
+      "stem": "vocab_nourriture_07"
+    },
+    {
+      "block_id": "7818f66f-d825-4eb0-9527-4b0b189d9c86",
+      "stem": "vocab_nourriture_08"
+    },
+    {
+      "block_id": "b8969fcb-ead6-4a0d-800a-6518b7e56b07",
+      "stem": "vocab_nourriture_09"
+    },
+    {
+      "block_id": "8df3219e-84aa-47b9-a74d-7de1c142b912",
+      "stem": "vocab_nourriture_10"
+    }
+  ],
+  "jours": [
+    {
+      "block_id": "31b82896-5204-4e8a-b3ab-7c8bb2f2ebfc",
+      "stem": "vocab_jours_01"
+    },
+    {
+      "block_id": "b4c7fb9d-a1a8-4b2f-808b-48fdcca5e067",
+      "stem": "vocab_jours_02"
+    },
+    {
+      "block_id": "79603358-6bf4-4f9c-a311-8dd9d55bcd32",
+      "stem": "vocab_jours_03"
+    },
+    {
+      "block_id": "73ad1d0a-848f-4eb2-9df5-5687ba7f97af",
+      "stem": "vocab_jours_04"
+    },
+    {
+      "block_id": "09962f5d-ecef-4b77-8990-17dd806549b7",
+      "stem": "vocab_jours_05"
+    }
+  ],
+  "cuisine": [
+    {
+      "block_id": "4d57dbfe-b73b-4e43-aa76-9ba23a6a5e22",
+      "stem": "vocab_cuisine_01"
+    },
+    {
+      "block_id": "809454f1-ed3a-443c-9aa2-8be7ba680851",
+      "stem": "vocab_cuisine_02"
+    },
+    {
+      "block_id": "cfaef5c1-9bc9-42a5-bf8a-69a2bc862ff9",
+      "stem": "vocab_cuisine_03"
+    },
+    {
+      "block_id": "96f6ec12-d8d8-4ae7-aa6a-6f8a2230e62a",
+      "stem": "vocab_cuisine_04"
+    }
+  ]
+}

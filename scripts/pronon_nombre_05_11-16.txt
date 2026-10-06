@@ -1,4 +1,5 @@
-# 숫자 11~16 (FR multilingual)
+# 숫자 11~16
+# [KO] 줄은 TTS용 '소리 나는 대로' 표기 (열여섯 → 열려섯). 페이지 본문은 표준 표기 유지.
 
 [FR] onze.
 <break time="0.7s"/>
@@ -37,7 +38,7 @@
 
 [FR] seize.
 <break time="0.7s"/>
-[KO] 열여섯.
+[KO] 열려섯.
 <break time="0.5s"/>
 [FR] seize.
 <break time="1.5s"/>

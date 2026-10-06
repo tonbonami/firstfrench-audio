@@ -1,0 +1,5085 @@
+{
+  "meteo": [
+    {
+      "audio_id": "897bd9c8-befd-4f64-9444-6c98cb69d4b1",
+      "stem": "vocab_meteo_01",
+      "items": [
+        {
+          "bolds": [
+            "Il fait beau"
+          ],
+          "ko": "날씨가 좋다",
+          "raw": "Il fait beau [il fɛ bo] — 날씨가 좋다"
+        },
+        {
+          "bolds": [
+            "Il fait mauvais"
+          ],
+          "ko": "날씨가 나쁘다",
+          "raw": "Il fait mauvais [il fɛ mo.vɛ] — 날씨가 나쁘다"
+        },
+        {
+          "bolds": [
+            "Il fait chaud"
+          ],
+          "ko": "덥다",
+          "raw": "Il fait chaud [il fɛ ʃo] — 덥다"
+        },
+        {
+          "bolds": [
+            "Il fait froid"
+          ],
+          "ko": "춥다",
+          "raw": "Il fait froid [il fɛ fʁwa] — 춥다"
+        },
+        {
+          "bolds": [
+            "Il fait frais"
+          ],
+          "ko": "선선하다",
+          "raw": "Il fait frais [il fɛ fʁɛ] — 선선하다"
+        },
+        {
+          "bolds": [
+            "Il fait doux"
+          ],
+          "ko": "온화하다",
+          "raw": "Il fait doux [il fɛ du] — 온화하다"
+        }
+      ]
+    },
+    {
+      "audio_id": "f4b27b35-cca8-4cc7-8609-8e33fe9755af",
+      "stem": "vocab_meteo_02",
+      "items": [
+        {
+          "bolds": [
+            "Il y a du soleil"
+          ],
+          "ko": "햇볕이 난다",
+          "raw": "Il y a du soleil [il ja dy sɔ.lɛj] — 햇볕이 난다"
+        },
+        {
+          "bolds": [
+            "Il y a du vent"
+          ],
+          "ko": "바람이 분다",
+          "raw": "Il y a du vent [il ja dy vɑ̃] — 바람이 분다"
+        },
+        {
+          "bolds": [
+            "Il y a des nuages"
+          ],
+          "ko": "구름이 있다",
+          "raw": "Il y a des nuages [il ja de nɥaʒ] — 구름이 있다"
+        },
+        {
+          "bolds": [
+            "Il y a du brouillard"
+          ],
+          "ko": "안개가 끼다",
+          "raw": "Il y a du brouillard [il ja dy bʁu.jaʁ] — 안개가 끼다"
+        },
+        {
+          "bolds": [
+            "Il y a de l'orage"
+          ],
+          "ko": "뇌우가 친다",
+          "raw": "Il y a de l'orage [il ja də lɔ.ʁaʒ] — 뇌우가 친다"
+        },
+        {
+          "bolds": [
+            "Il pleut"
+          ],
+          "ko": "비가 온다",
+          "raw": "Il pleut [il plø] — 비가 온다"
+        },
+        {
+          "bolds": [
+            "Il neige"
+          ],
+          "ko": "눈이 온다",
+          "raw": "Il neige [il nɛʒ] — 눈이 온다"
+        },
+        {
+          "bolds": [
+            "Il gèle"
+          ],
+          "ko": "영하다",
+          "raw": "Il gèle [il ʒɛl] — 영하다"
+        }
+      ]
+    },
+    {
+      "audio_id": "87cb8bdb-f4ba-43b2-bae0-a811ff5cb409",
+      "stem": "vocab_meteo_03",
+      "items": [
+        {
+          "bolds": [
+            "soleil"
+          ],
+          "ko": "태양·햇빛",
+          "raw": "soleil [sɔ.lɛj] — 태양·햇빛"
+        },
+        {
+          "bolds": [
+            "pluie"
+          ],
+          "ko": "비",
+          "raw": "pluie [plɥi] — 비"
+        },
+        {
+          "bolds": [
+            "neige"
+          ],
+          "ko": "눈",
+          "raw": "neige [nɛʒ] — 눈"
+        },
+        {
+          "bolds": [
+            "vent"
+          ],
+          "ko": "바람",
+          "raw": "vent [vɑ̃] — 바람"
+        },
+        {
+          "bolds": [
+            "nuage"
+          ],
+          "ko": "구름",
+          "raw": "nuage [nɥaʒ] — 구름"
+        },
+        {
+          "bolds": [
+            "brouillard"
+          ],
+          "ko": "안개",
+          "raw": "brouillard [bʁu.jaʁ] — 안개"
+        },
+        {
+          "bolds": [
+            "orage"
+          ],
+          "ko": "천둥번개",
+          "raw": "orage [ɔ.ʁaʒ] — 천둥번개"
+        },
+        {
+          "bolds": [
+            "tempête"
+          ],
+          "ko": "폭풍",
+          "raw": "tempête [tɑ̃.pɛt] — 폭풍"
+        },
+        {
+          "bolds": [
+            "arc-en-ciel"
+          ],
+          "ko": "무지개",
+          "raw": "arc-en-ciel [aʁk.ɑ̃.sjɛl] — 무지개"
+        },
+        {
+          "bolds": [
+            "chaleur"
+          ],
+          "ko": "더위",
+          "raw": "chaleur [ʃa.lœʁ] — 더위"
+        },
+        {
+          "bolds": [
+            "froid"
+          ],
+          "ko": "추위",
+          "raw": "froid [fʁwa] — 추위"
+        },
+        {
+          "bolds": [
+            "température"
+          ],
+          "ko": "기온",
+          "raw": "température [tɑ̃.pe.ʁa.tyʁ] — 기온"
+        },
+        {
+          "bolds": [
+            "météo"
+          ],
+          "ko": "일기예보",
+          "raw": "météo [me.te.o] — 일기예보"
+        },
+        {
+          "bolds": [
+            "degré"
+          ],
+          "ko": "도",
+          "raw": "degré [də.ɡʁe] — 도"
+        }
+      ]
+    },
+    {
+      "audio_id": "b81dc4c6-3023-4081-b15d-0e15355337f5",
+      "stem": "vocab_meteo_04",
+      "items": [
+        {
+          "bolds": [
+            "printemps"
+          ],
+          "ko": "봄 (au printemps)",
+          "raw": "printemps [pʁɛ̃.tɑ̃] — 봄 (au printemps)"
+        },
+        {
+          "bolds": [
+            "été"
+          ],
+          "ko": "여름 (en été)",
+          "raw": "été [e.te] — 여름 (en été)"
+        },
+        {
+          "bolds": [
+            "automne"
+          ],
+          "ko": "가을 (en automne)",
+          "raw": "automne [o.tɔn] — 가을 (en automne)"
+        },
+        {
+          "bolds": [
+            "hiver"
+          ],
+          "ko": "겨울 (en hiver)",
+          "raw": "hiver [i.vɛʁ] — 겨울 (en hiver)"
+        }
+      ]
+    },
+    {
+      "audio_id": "cef6b5bc-9c6a-4b2b-8ca5-55686d5b2b2e",
+      "stem": "vocab_meteo_05",
+      "items": []
+    }
+  ],
+  "animaux": [
+    {
+      "audio_id": "168c0665-aac7-44bd-91aa-96c95677cefe",
+      "stem": "vocab_animaux_01",
+      "items": [
+        {
+          "bolds": [
+            "chien",
+            "chienne"
+          ],
+          "ko": "개",
+          "raw": "chien / chienne [ʃjɛ̃ / ʃjɛn] — 개"
+        },
+        {
+          "bolds": [
+            "chat",
+            "chatte"
+          ],
+          "ko": "고양이",
+          "raw": "chat / chatte [ʃa / ʃat] — 고양이"
+        },
+        {
+          "bolds": [
+            "lapin"
+          ],
+          "ko": "토끼",
+          "raw": "lapin [la.pɛ̃] — 토끼"
+        },
+        {
+          "bolds": [
+            "hamster"
+          ],
+          "ko": "햄스터",
+          "raw": "hamster [am.stɛʁ] — 햄스터"
+        },
+        {
+          "bolds": [
+            "poisson rouge"
+          ],
+          "ko": "금붕어",
+          "raw": "poisson rouge [pwa.sɔ̃ ʁuʒ] — 금붕어"
+        },
+        {
+          "bolds": [
+            "oiseau"
+          ],
+          "ko": "새",
+          "raw": "oiseau [wa.zo] — 새"
+        }
+      ]
+    },
+    {
+      "audio_id": "c28d308f-e365-4cb4-9b40-b0b7db233177",
+      "stem": "vocab_animaux_02",
+      "items": [
+        {
+          "bolds": [
+            "cheval"
+          ],
+          "ko": "말",
+          "raw": "cheval [ʃə.val] — 말"
+        },
+        {
+          "bolds": [
+            "vache"
+          ],
+          "ko": "소 (암)",
+          "raw": "vache [vaʃ] — 소 (암)"
+        },
+        {
+          "bolds": [
+            "bœuf"
+          ],
+          "ko": "소 (수)",
+          "raw": "bœuf [bœf] — 소 (수)"
+        },
+        {
+          "bolds": [
+            "cochon"
+          ],
+          "ko": "돼지",
+          "raw": "cochon [kɔ.ʃɔ̃] — 돼지"
+        },
+        {
+          "bolds": [
+            "mouton"
+          ],
+          "ko": "양",
+          "raw": "mouton [mu.tɔ̃] — 양"
+        },
+        {
+          "bolds": [
+            "chèvre"
+          ],
+          "ko": "염소",
+          "raw": "chèvre [ʃɛvʁ] — 염소"
+        },
+        {
+          "bolds": [
+            "poule"
+          ],
+          "ko": "닭 (암)",
+          "raw": "poule [pul] — 닭 (암)"
+        },
+        {
+          "bolds": [
+            "coq"
+          ],
+          "ko": "수탉",
+          "raw": "coq [kɔk] — 수탉"
+        },
+        {
+          "bolds": [
+            "canard"
+          ],
+          "ko": "오리",
+          "raw": "canard [ka.naʁ] — 오리"
+        }
+      ]
+    },
+    {
+      "audio_id": "898f09dc-fe5c-4233-aafe-aeb3a6ad6971",
+      "stem": "vocab_animaux_03",
+      "items": [
+        {
+          "bolds": [
+            "lion"
+          ],
+          "ko": "사자",
+          "raw": "lion [ljɔ̃] — 사자"
+        },
+        {
+          "bolds": [
+            "tigre"
+          ],
+          "ko": "호랑이",
+          "raw": "tigre [tiɡʁ] — 호랑이"
+        },
+        {
+          "bolds": [
+            "éléphant"
+          ],
+          "ko": "코끼리",
+          "raw": "éléphant [e.le.fɑ̃] — 코끼리"
+        },
+        {
+          "bolds": [
+            "girafe"
+          ],
+          "ko": "기린",
+          "raw": "girafe [ʒi.ʁaf] — 기린"
+        },
+        {
+          "bolds": [
+            "ours"
+          ],
+          "ko": "곰",
+          "raw": "ours [uʁs] — 곰"
+        },
+        {
+          "bolds": [
+            "loup"
+          ],
+          "ko": "늑대",
+          "raw": "loup [lu] — 늑대"
+        },
+        {
+          "bolds": [
+            "renard"
+          ],
+          "ko": "여우",
+          "raw": "renard [ʁə.naʁ] — 여우"
+        },
+        {
+          "bolds": [
+            "singe"
+          ],
+          "ko": "원숭이",
+          "raw": "singe [sɛ̃ʒ] — 원숭이"
+        },
+        {
+          "bolds": [
+            "serpent"
+          ],
+          "ko": "뱀",
+          "raw": "serpent [sɛʁ.pɑ̃] — 뱀"
+        },
+        {
+          "bolds": [
+            "grenouille"
+          ],
+          "ko": "개구리",
+          "raw": "grenouille [ɡʁə.nuj] — 개구리"
+        },
+        {
+          "bolds": [
+            "dauphin"
+          ],
+          "ko": "돌고래",
+          "raw": "dauphin [do.fɛ̃] — 돌고래"
+        },
+        {
+          "bolds": [
+            "pingouin"
+          ],
+          "ko": "펭귄",
+          "raw": "pingouin [pɛ̃.ɡwɛ̃] — 펭귄"
+        }
+      ]
+    },
+    {
+      "audio_id": "5984844d-923f-4554-a2db-9f742be4b602",
+      "stem": "vocab_animaux_04",
+      "items": [
+        {
+          "bolds": [
+            "abeille"
+          ],
+          "ko": "벌",
+          "raw": "abeille [a.bɛj] — 벌"
+        },
+        {
+          "bolds": [
+            "moustique"
+          ],
+          "ko": "모기",
+          "raw": "moustique [mus.tik] — 모기"
+        },
+        {
+          "bolds": [
+            "fourmi"
+          ],
+          "ko": "개미",
+          "raw": "fourmi [fuʁ.mi] — 개미"
+        },
+        {
+          "bolds": [
+            "araignée"
+          ],
+          "ko": "거미",
+          "raw": "araignée [a.ʁɛ.ɲe] — 거미"
+        },
+        {
+          "bolds": [
+            "escargot"
+          ],
+          "ko": "달팽이",
+          "raw": "escargot [ɛs.kaʁ.ɡo] — 달팽이"
+        },
+        {
+          "bolds": [
+            "papillon"
+          ],
+          "ko": "나비",
+          "raw": "papillon [pa.pi.jɔ̃] — 나비"
+        }
+      ]
+    },
+    {
+      "audio_id": "2f62df25-5697-4207-90b6-e7b88f29c203",
+      "stem": "vocab_animaux_05",
+      "items": []
+    }
+  ],
+  "travail": [],
+  "ville": [
+    {
+      "audio_id": "18738f4d-01b9-4a41-882b-7306ac4b03bb",
+      "stem": "vocab_ville_01",
+      "items": [
+        {
+          "bolds": [
+            "boulangerie"
+          ],
+          "ko": "빵집",
+          "raw": "boulangerie [bu.lɑ̃ʒ.ʁi] — 빵집"
+        },
+        {
+          "bolds": [
+            "pharmacie"
+          ],
+          "ko": "약국",
+          "raw": "pharmacie [faʁ.ma.si] — 약국"
+        },
+        {
+          "bolds": [
+            "banque"
+          ],
+          "ko": "은행",
+          "raw": "banque [bɑ̃k] — 은행"
+        },
+        {
+          "bolds": [
+            "poste"
+          ],
+          "ko": "우체국",
+          "raw": "poste [pɔst] — 우체국"
+        },
+        {
+          "bolds": [
+            "librairie"
+          ],
+          "ko": "서점",
+          "raw": "librairie [li.bʁɛ.ʁi] — 서점"
+        },
+        {
+          "bolds": [
+            "supermarché"
+          ],
+          "ko": "마트",
+          "raw": "supermarché [sy.pɛʁ.maʁ.ʃe] — 마트"
+        },
+        {
+          "bolds": [
+            "marché"
+          ],
+          "ko": "시장",
+          "raw": "marché [maʁ.ʃe] — 시장"
+        },
+        {
+          "bolds": [
+            "boucherie"
+          ],
+          "ko": "정육점",
+          "raw": "boucherie [buʃ.ʁi] — 정육점"
+        }
+      ]
+    },
+    {
+      "audio_id": "4c0b51f7-a4ad-4f83-811e-2af4a391d5df",
+      "stem": "vocab_ville_02",
+      "items": [
+        {
+          "bolds": [
+            "bibliothèque"
+          ],
+          "ko": "도서관",
+          "raw": "bibliothèque [bi.bli.jɔ.tɛk] — 도서관"
+        },
+        {
+          "bolds": [
+            "cinéma"
+          ],
+          "ko": "영화관",
+          "raw": "cinéma [si.ne.ma] — 영화관"
+        },
+        {
+          "bolds": [
+            "musée"
+          ],
+          "ko": "박물관",
+          "raw": "musée [my.ze] — 박물관"
+        },
+        {
+          "bolds": [
+            "théâtre"
+          ],
+          "ko": "극장",
+          "raw": "théâtre [te.atʁ] — 극장"
+        },
+        {
+          "bolds": [
+            "parc"
+          ],
+          "ko": "공원",
+          "raw": "parc [paʁk] — 공원"
+        },
+        {
+          "bolds": [
+            "stade"
+          ],
+          "ko": "경기장",
+          "raw": "stade [stad] — 경기장"
+        },
+        {
+          "bolds": [
+            "piscine"
+          ],
+          "ko": "수영장",
+          "raw": "piscine [pi.sin] — 수영장"
+        },
+        {
+          "bolds": [
+            "restaurant"
+          ],
+          "ko": "레스토랑",
+          "raw": "restaurant [ʁɛs.to.ʁɑ̃] — 레스토랑"
+        },
+        {
+          "bolds": [
+            "café"
+          ],
+          "ko": "카페",
+          "raw": "café [ka.fe] — 카페"
+        }
+      ]
+    },
+    {
+      "audio_id": "cd8a9a31-f0c2-4429-917e-c81d0086783d",
+      "stem": "vocab_ville_03",
+      "items": [
+        {
+          "bolds": [
+            "église"
+          ],
+          "ko": "교회",
+          "raw": "église [e.ɡliz] — 교회"
+        },
+        {
+          "bolds": [
+            "place"
+          ],
+          "ko": "광장",
+          "raw": "place [plas] — 광장"
+        },
+        {
+          "bolds": [
+            "aéroport"
+          ],
+          "ko": "공항",
+          "raw": "aéroport [a.e.ʁɔ.pɔʁ] — 공항"
+        },
+        {
+          "bolds": [
+            "hôtel"
+          ],
+          "ko": "호텔",
+          "raw": "hôtel [o.tɛl] — 호텔"
+        },
+        {
+          "bolds": [
+            "gare"
+          ],
+          "ko": "기차역",
+          "raw": "gare [ɡaʁ] — 기차역"
+        },
+        {
+          "bolds": [
+            "hôpital"
+          ],
+          "ko": "병원",
+          "raw": "hôpital [o.pi.tal] — 병원"
+        },
+        {
+          "bolds": [
+            "école"
+          ],
+          "ko": "학교",
+          "raw": "école [e.kɔl] — 학교"
+        },
+        {
+          "bolds": [
+            "mairie"
+          ],
+          "ko": "시청·구청",
+          "raw": "mairie [mɛ.ʁi] — 시청·구청"
+        }
+      ]
+    },
+    {
+      "audio_id": "8a5b2b1b-8c86-46b6-972d-4051bc8ddecc",
+      "stem": "vocab_ville_04",
+      "items": [
+        {
+          "bolds": [
+            "à droite (de)"
+          ],
+          "ko": "오른쪽에",
+          "raw": "à droite (de) [a dʁwat] — 오른쪽에"
+        },
+        {
+          "bolds": [
+            "à gauche (de)"
+          ],
+          "ko": "왼쪽에",
+          "raw": "à gauche (de) [a ɡoʃ] — 왼쪽에"
+        },
+        {
+          "bolds": [
+            "en face de"
+          ],
+          "ko": "맞은편에",
+          "raw": "en face de [ɑ̃ fas də] — 맞은편에"
+        },
+        {
+          "bolds": [
+            "près de"
+          ],
+          "ko": "가까이에",
+          "raw": "près de [pʁɛ də] — 가까이에"
+        },
+        {
+          "bolds": [
+            "loin de"
+          ],
+          "ko": "멀리에",
+          "raw": "loin de [lwɛ̃ də] — 멀리에"
+        },
+        {
+          "bolds": [
+            "entre"
+          ],
+          "ko": "사이에",
+          "raw": "entre [ɑ̃tʁ] — 사이에"
+        },
+        {
+          "bolds": [
+            "au coin de"
+          ],
+          "ko": "모퉁이에",
+          "raw": "au coin de [o kwɛ̃ də] — 모퉁이에"
+        },
+        {
+          "bolds": [
+            "devant / derrière"
+          ],
+          "ko": "앞·뒤",
+          "raw": "devant / derrière [də.vɑ̃ / dɛ.ʁjɛʁ] — 앞·뒤"
+        }
+      ]
+    },
+    {
+      "audio_id": "0738952e-f716-4953-863e-d1a90d6c6196",
+      "stem": "vocab_ville_05",
+      "items": []
+    }
+  ],
+  "technologie": [
+    {
+      "audio_id": "5445678e-40b2-4216-9a73-ede3d445dd2e",
+      "stem": "vocab_technologie_01",
+      "items": [
+        {
+          "bolds": [
+            "téléphone (portable)"
+          ],
+          "ko": "휴대폰",
+          "raw": "téléphone (portable) [te.le.fɔn pɔʁ.tabl] — 휴대폰"
+        },
+        {
+          "bolds": [
+            "smartphone"
+          ],
+          "ko": "스마트폰",
+          "raw": "smartphone [smaʁt.fɔn] — 스마트폰"
+        },
+        {
+          "bolds": [
+            "ordinateur"
+          ],
+          "ko": "컴퓨터",
+          "raw": "ordinateur [ɔʁ.di.na.tœʁ] — 컴퓨터"
+        },
+        {
+          "bolds": [
+            "ordinateur portable"
+          ],
+          "ko": "노트북",
+          "raw": "ordinateur portable [ɔʁ.di.na.tœʁ pɔʁ.tabl] — 노트북"
+        },
+        {
+          "bolds": [
+            "tablette"
+          ],
+          "ko": "태블릿",
+          "raw": "tablette [ta.blɛt] — 태블릿"
+        },
+        {
+          "bolds": [
+            "écran"
+          ],
+          "ko": "화면",
+          "raw": "écran [e.kʁɑ̃] — 화면"
+        },
+        {
+          "bolds": [
+            "clavier"
+          ],
+          "ko": "키보드",
+          "raw": "clavier [kla.vje] — 키보드"
+        },
+        {
+          "bolds": [
+            "souris"
+          ],
+          "ko": "마우스",
+          "raw": "souris [su.ʁi] — 마우스"
+        },
+        {
+          "bolds": [
+            "imprimante"
+          ],
+          "ko": "프린터",
+          "raw": "imprimante [ɛ̃.pʁi.mɑ̃t] — 프린터"
+        },
+        {
+          "bolds": [
+            "écouteurs"
+          ],
+          "ko": "이어폰 (복수형)",
+          "raw": "écouteurs [e.ku.tœʁ] — 이어폰 (복수형)"
+        },
+        {
+          "bolds": [
+            "enceintes"
+          ],
+          "ko": "스피커 (복수형)",
+          "raw": "enceintes [ɑ̃.sɛ̃t] — 스피커 (복수형)"
+        },
+        {
+          "bolds": [
+            "caméra"
+          ],
+          "ko": "카메라",
+          "raw": "caméra [ka.me.ʁa] — 카메라"
+        },
+        {
+          "bolds": [
+            "batterie"
+          ],
+          "ko": "배터리",
+          "raw": "batterie [bat.ʁi] — 배터리"
+        },
+        {
+          "bolds": [
+            "chargeur"
+          ],
+          "ko": "충전기",
+          "raw": "chargeur [ʃaʁ.ʒœʁ] — 충전기"
+        }
+      ]
+    },
+    {
+      "audio_id": "ed4c6365-8c9a-4e31-ab59-ce3ee9ca3f74",
+      "stem": "vocab_technologie_02",
+      "items": [
+        {
+          "bolds": [
+            "Internet"
+          ],
+          "ko": "인터넷",
+          "raw": "Internet [ɛ̃.tɛʁ.nɛt] — 인터넷"
+        },
+        {
+          "bolds": [
+            "réseau"
+          ],
+          "ko": "네트워크",
+          "raw": "réseau [ʁe.zo] — 네트워크"
+        },
+        {
+          "bolds": [
+            "Wi-Fi"
+          ],
+          "ko": "와이파이",
+          "raw": "Wi-Fi [wi.fi] — 와이파이"
+        },
+        {
+          "bolds": [
+            "site web"
+          ],
+          "ko": "웹사이트",
+          "raw": "site web [sit wɛb] — 웹사이트"
+        },
+        {
+          "bolds": [
+            "application"
+          ],
+          "ko": "앱",
+          "raw": "application [a.pli.ka.sjɔ̃] — 앱"
+        },
+        {
+          "bolds": [
+            "mot de passe"
+          ],
+          "ko": "비밀번호",
+          "raw": "mot de passe [mo də pas] — 비밀번호"
+        },
+        {
+          "bolds": [
+            "compte"
+          ],
+          "ko": "계정",
+          "raw": "compte [kɔ̃t] — 계정"
+        },
+        {
+          "bolds": [
+            "profil"
+          ],
+          "ko": "프로필",
+          "raw": "profil [pʁɔ.fil] — 프로필"
+        },
+        {
+          "bolds": [
+            "réseaux sociaux"
+          ],
+          "ko": "SNS (복수형)",
+          "raw": "réseaux sociaux [ʁe.zo sɔ.sjo] — SNS (복수형)"
+        },
+        {
+          "bolds": [
+            "messagerie"
+          ],
+          "ko": "메신저",
+          "raw": "messagerie [me.sa.ʒə.ʁi] — 메신저"
+        },
+        {
+          "bolds": [
+            "e-mail"
+          ],
+          "ko": "이메일",
+          "raw": "e-mail [i.mɛl] — 이메일"
+        },
+        {
+          "bolds": [
+            "vidéoconférence"
+          ],
+          "ko": "화상회의",
+          "raw": "vidéoconférence [vi.de.o.kɔ̃.fe.ʁɑ̃s] — 화상회의"
+        },
+        {
+          "bolds": [
+            "notification"
+          ],
+          "ko": "알림",
+          "raw": "notification [nɔ.ti.fi.ka.sjɔ̃] — 알림"
+        }
+      ]
+    },
+    {
+      "audio_id": "56e48c76-7412-4812-88f3-5b31d4be1cf1",
+      "stem": "vocab_technologie_03",
+      "items": [
+        {
+          "bolds": [
+            "télécharger"
+          ],
+          "ko": "다운로드하다",
+          "raw": "télécharger [te.le.ʃaʁ.ʒe] — 다운로드하다"
+        },
+        {
+          "bolds": [
+            "envoyer"
+          ],
+          "ko": "보내다",
+          "raw": "envoyer [ɑ̃.vwa.je] — 보내다"
+        },
+        {
+          "bolds": [
+            "partager"
+          ],
+          "ko": "공유하다",
+          "raw": "partager [paʁ.ta.ʒe] — 공유하다"
+        },
+        {
+          "bolds": [
+            "publier"
+          ],
+          "ko": "게시하다",
+          "raw": "publier [py.bli.je] — 게시하다"
+        },
+        {
+          "bolds": [
+            "s'abonner à"
+          ],
+          "ko": "구독하다",
+          "raw": "s'abonner à [sa.bɔ.ne a] — 구독하다"
+        },
+        {
+          "bolds": [
+            "se connecter"
+          ],
+          "ko": "로그인하다",
+          "raw": "se connecter [sə kɔ.nɛk.te] — 로그인하다"
+        },
+        {
+          "bolds": [
+            "se déconnecter"
+          ],
+          "ko": "로그아웃하다",
+          "raw": "se déconnecter [sə de.kɔ.nɛk.te] — 로그아웃하다"
+        },
+        {
+          "bolds": [
+            "cliquer sur"
+          ],
+          "ko": "클릭하다",
+          "raw": "cliquer sur [kli.ke syʁ] — 클릭하다"
+        },
+        {
+          "bolds": [
+            "faire défiler"
+          ],
+          "ko": "스크롤하다",
+          "raw": "faire défiler [fɛʁ de.fi.le] — 스크롤하다"
+        }
+      ]
+    },
+    {
+      "audio_id": "c820d425-dbb8-4c3d-b8c0-53274e487b14",
+      "stem": "vocab_technologie_04",
+      "items": [
+        {
+          "bolds": [
+            "télévision"
+          ],
+          "ko": "텔레비전",
+          "raw": "télévision [te.le.vi.zjɔ̃] — 텔레비전"
+        },
+        {
+          "bolds": [
+            "radio"
+          ],
+          "ko": "라디오",
+          "raw": "radio [ʁa.djo] — 라디오"
+        },
+        {
+          "bolds": [
+            "journal"
+          ],
+          "ko": "신문",
+          "raw": "journal [ʒuʁ.nal] — 신문"
+        },
+        {
+          "bolds": [
+            "magazine"
+          ],
+          "ko": "잡지",
+          "raw": "magazine [ma.ɡa.zin] — 잡지"
+        },
+        {
+          "bolds": [
+            "podcast"
+          ],
+          "ko": "팟캐스트",
+          "raw": "podcast [pɔd.kast] — 팟캐스트"
+        },
+        {
+          "bolds": [
+            "série"
+          ],
+          "ko": "드라마",
+          "raw": "série [se.ʁi] — 드라마"
+        },
+        {
+          "bolds": [
+            "documentaire"
+          ],
+          "ko": "다큐멘터리",
+          "raw": "documentaire [dɔ.ky.mɑ̃.tɛʁ] — 다큐멘터리"
+        },
+        {
+          "bolds": [
+            "publicité"
+          ],
+          "ko": "광고",
+          "raw": "publicité [py.bli.si.te] — 광고"
+        },
+        {
+          "bolds": [
+            "chaîne"
+          ],
+          "ko": "채널",
+          "raw": "chaîne [ʃɛn] — 채널"
+        }
+      ]
+    },
+    {
+      "audio_id": "b78120e7-e195-4b48-9bd8-35f6cbc59bd7",
+      "stem": "vocab_technologie_05",
+      "items": []
+    }
+  ],
+  "nature": [
+    {
+      "audio_id": "17d594d2-8963-4ddb-b335-f7c7e8b2ba9e",
+      "stem": "vocab_nature_01",
+      "items": [
+        {
+          "bolds": [
+            "montagne"
+          ],
+          "ko": "산",
+          "raw": "montagne [mɔ̃.taɲ] — 산"
+        },
+        {
+          "bolds": [
+            "colline"
+          ],
+          "ko": "언덕",
+          "raw": "colline [kɔ.lin] — 언덕"
+        },
+        {
+          "bolds": [
+            "forêt"
+          ],
+          "ko": "숲",
+          "raw": "forêt [fɔ.ʁɛ] — 숲"
+        },
+        {
+          "bolds": [
+            "bois"
+          ],
+          "ko": "작은 숲",
+          "raw": "bois [bwa] — 작은 숲"
+        },
+        {
+          "bolds": [
+            "plaine"
+          ],
+          "ko": "평야",
+          "raw": "plaine [plɛn] — 평야"
+        },
+        {
+          "bolds": [
+            "désert"
+          ],
+          "ko": "사막",
+          "raw": "désert [de.zɛʁ] — 사막"
+        },
+        {
+          "bolds": [
+            "plage"
+          ],
+          "ko": "해변",
+          "raw": "plage [plaʒ] — 해변"
+        },
+        {
+          "bolds": [
+            "côte"
+          ],
+          "ko": "해안",
+          "raw": "côte [kot] — 해안"
+        },
+        {
+          "bolds": [
+            "falaise"
+          ],
+          "ko": "절벽",
+          "raw": "falaise [fa.lɛz] — 절벽"
+        },
+        {
+          "bolds": [
+            "île"
+          ],
+          "ko": "섬",
+          "raw": "île [il] — 섬"
+        },
+        {
+          "bolds": [
+            "vallée"
+          ],
+          "ko": "계곡",
+          "raw": "vallée [va.le] — 계곡"
+        },
+        {
+          "bolds": [
+            "prairie"
+          ],
+          "ko": "초원",
+          "raw": "prairie [pʁɛ.ʁi] — 초원"
+        },
+        {
+          "bolds": [
+            "volcan"
+          ],
+          "ko": "화산",
+          "raw": "volcan [vɔl.kɑ̃] — 화산"
+        }
+      ]
+    },
+    {
+      "audio_id": "ff263124-78c3-4253-8c84-94f3c7fc2b25",
+      "stem": "vocab_nature_02",
+      "items": [
+        {
+          "bolds": [
+            "rivière"
+          ],
+          "ko": "강 (내륙)",
+          "raw": "rivière [ʁi.vjɛʁ] — 강 (내륙)"
+        },
+        {
+          "bolds": [
+            "fleuve"
+          ],
+          "ko": "강 (바다로)",
+          "raw": "fleuve [flœv] — 강 (바다로)"
+        },
+        {
+          "bolds": [
+            "lac"
+          ],
+          "ko": "호수",
+          "raw": "lac [lak] — 호수"
+        },
+        {
+          "bolds": [
+            "océan"
+          ],
+          "ko": "대양",
+          "raw": "océan [ɔ.se.ɑ̃] — 대양"
+        },
+        {
+          "bolds": [
+            "mer"
+          ],
+          "ko": "바다",
+          "raw": "mer [mɛʁ] — 바다"
+        },
+        {
+          "bolds": [
+            "cascade"
+          ],
+          "ko": "폭포",
+          "raw": "cascade [kas.kad] — 폭포"
+        }
+      ]
+    },
+    {
+      "audio_id": "735610e3-fccc-49e5-9ddf-6afc76af0f89",
+      "stem": "vocab_nature_03",
+      "items": [
+        {
+          "bolds": [
+            "arbre"
+          ],
+          "ko": "나무",
+          "raw": "arbre [aʁbʁ] — 나무"
+        },
+        {
+          "bolds": [
+            "fleur"
+          ],
+          "ko": "꽃",
+          "raw": "fleur [flœʁ] — 꽃"
+        },
+        {
+          "bolds": [
+            "herbe"
+          ],
+          "ko": "풀",
+          "raw": "herbe [ɛʁb] — 풀"
+        },
+        {
+          "bolds": [
+            "feuille"
+          ],
+          "ko": "잎",
+          "raw": "feuille [fœj] — 잎"
+        },
+        {
+          "bolds": [
+            "branche"
+          ],
+          "ko": "가지",
+          "raw": "branche [bʁɑ̃ʃ] — 가지"
+        },
+        {
+          "bolds": [
+            "racine"
+          ],
+          "ko": "뿌리",
+          "raw": "racine [ʁa.sin] — 뿌리"
+        },
+        {
+          "bolds": [
+            "champignon"
+          ],
+          "ko": "버섯",
+          "raw": "champignon [ʃɑ̃.pi.ɲɔ̃] — 버섯"
+        },
+        {
+          "bolds": [
+            "rose"
+          ],
+          "ko": "장미",
+          "raw": "rose [ʁoz] — 장미"
+        },
+        {
+          "bolds": [
+            "chêne"
+          ],
+          "ko": "참나무",
+          "raw": "chêne [ʃɛn] — 참나무"
+        },
+        {
+          "bolds": [
+            "sapin"
+          ],
+          "ko": "전나무",
+          "raw": "sapin [sa.pɛ̃] — 전나무"
+        }
+      ]
+    },
+    {
+      "audio_id": "06db1af1-0c33-48e5-ba8f-3a2dafbbd3de",
+      "stem": "vocab_nature_04",
+      "items": [
+        {
+          "bolds": [
+            "soleil"
+          ],
+          "ko": "해",
+          "raw": "soleil [sɔ.lɛj] — 해"
+        },
+        {
+          "bolds": [
+            "lune"
+          ],
+          "ko": "달",
+          "raw": "lune [lyn] — 달"
+        },
+        {
+          "bolds": [
+            "étoiles"
+          ],
+          "ko": "별 (복수형)",
+          "raw": "étoiles [e.twal] — 별 (복수형)"
+        },
+        {
+          "bolds": [
+            "ciel"
+          ],
+          "ko": "하늘",
+          "raw": "ciel [sjɛl] — 하늘"
+        },
+        {
+          "bolds": [
+            "foudre"
+          ],
+          "ko": "번개",
+          "raw": "foudre [fudʁ] — 번개"
+        },
+        {
+          "bolds": [
+            "tonnerre"
+          ],
+          "ko": "천둥",
+          "raw": "tonnerre [tɔ.nɛʁ] — 천둥"
+        },
+        {
+          "bolds": [
+            "tempête"
+          ],
+          "ko": "폭풍",
+          "raw": "tempête [tɑ̃.pɛt] — 폭풍"
+        },
+        {
+          "bolds": [
+            "arc-en-ciel"
+          ],
+          "ko": "무지개",
+          "raw": "arc-en-ciel [aʁk.ɑ̃.sjɛl] — 무지개"
+        },
+        {
+          "bolds": [
+            "sécheresse"
+          ],
+          "ko": "가뭄",
+          "raw": "sécheresse [se.ʃʁɛs] — 가뭄"
+        },
+        {
+          "bolds": [
+            "inondation"
+          ],
+          "ko": "홍수",
+          "raw": "inondation [i.nɔ̃.da.sjɔ̃] — 홍수"
+        }
+      ]
+    },
+    {
+      "audio_id": "4ad75bf1-a96d-4d68-8d97-3e0b4448a54c",
+      "stem": "vocab_nature_05",
+      "items": []
+    }
+  ],
+  "pays": [
+    {
+      "audio_id": "45550236-ea0f-4449-99bb-577457c9f2bc",
+      "stem": "vocab_pays_01",
+      "items": [
+        {
+          "bolds": [
+            "Corée du Sud"
+          ],
+          "ko": "한국",
+          "raw": "Corée du Sud [kɔ.ʁe dy syd] — 한국"
+        },
+        {
+          "bolds": [
+            "France"
+          ],
+          "ko": "프랑스",
+          "raw": "France [fʁɑ̃s] — 프랑스"
+        },
+        {
+          "bolds": [
+            "Japon"
+          ],
+          "ko": "일본",
+          "raw": "Japon [ʒa.pɔ̃] — 일본"
+        },
+        {
+          "bolds": [
+            "Chine"
+          ],
+          "ko": "중국",
+          "raw": "Chine [ʃin] — 중국"
+        },
+        {
+          "bolds": [
+            "États-Unis"
+          ],
+          "ko": "미국 (복수형)",
+          "raw": "États-Unis [e.ta.zy.ni] — 미국 (복수형)"
+        },
+        {
+          "bolds": [
+            "Royaume-Uni"
+          ],
+          "ko": "영국",
+          "raw": "Royaume-Uni [ʁwa.jom.y.ni] — 영국"
+        },
+        {
+          "bolds": [
+            "Allemagne"
+          ],
+          "ko": "독일",
+          "raw": "Allemagne [al.maɲ] — 독일"
+        },
+        {
+          "bolds": [
+            "Italie"
+          ],
+          "ko": "이탈리아",
+          "raw": "Italie [i.ta.li] — 이탈리아"
+        },
+        {
+          "bolds": [
+            "Espagne"
+          ],
+          "ko": "스페인",
+          "raw": "Espagne [ɛs.paɲ] — 스페인"
+        },
+        {
+          "bolds": [
+            "Portugal"
+          ],
+          "ko": "포르투갈",
+          "raw": "Portugal [pɔʁ.ty.ɡal] — 포르투갈"
+        },
+        {
+          "bolds": [
+            "Brésil"
+          ],
+          "ko": "브라질",
+          "raw": "Brésil [bʁe.zil] — 브라질"
+        },
+        {
+          "bolds": [
+            "Russie"
+          ],
+          "ko": "러시아",
+          "raw": "Russie [ʁy.si] — 러시아"
+        },
+        {
+          "bolds": [
+            "Canada"
+          ],
+          "ko": "캐나다",
+          "raw": "Canada [ka.na.da] — 캐나다"
+        },
+        {
+          "bolds": [
+            "Belgique"
+          ],
+          "ko": "벨기에",
+          "raw": "Belgique [bɛl.ʒik] — 벨기에"
+        },
+        {
+          "bolds": [
+            "Suisse"
+          ],
+          "ko": "스위스",
+          "raw": "Suisse [sɥis] — 스위스"
+        }
+      ]
+    },
+    {
+      "audio_id": "df7283a0-f366-4942-add9-01fc6abe369e",
+      "stem": "vocab_pays_02",
+      "items": [
+        {
+          "bolds": [
+            "coréen",
+            "coréenne"
+          ],
+          "ko": "한국인",
+          "raw": "coréen / coréenne [kɔ.ʁe.ɛ̃ / kɔ.ʁe.ɛn] — 한국인"
+        },
+        {
+          "bolds": [
+            "français",
+            "française"
+          ],
+          "ko": "프랑스인",
+          "raw": "français / française [fʁɑ̃.sɛ / fʁɑ̃.sɛz] — 프랑스인"
+        },
+        {
+          "bolds": [
+            "japonais",
+            "japonaise"
+          ],
+          "ko": "일본인",
+          "raw": "japonais / japonaise [ʒa.pɔ.nɛ / ʒa.pɔ.nɛz] — 일본인"
+        },
+        {
+          "bolds": [
+            "chinois",
+            "chinoise"
+          ],
+          "ko": "중국인",
+          "raw": "chinois / chinoise [ʃi.nwa / ʃi.nwaz] — 중국인"
+        },
+        {
+          "bolds": [
+            "américain",
+            "américaine"
+          ],
+          "ko": "미국인",
+          "raw": "américain / américaine [a.me.ʁi.kɛ̃ / a.me.ʁi.kɛn] — 미국인"
+        },
+        {
+          "bolds": [
+            "britannique"
+          ],
+          "ko": "영국인 (남녀 동일)",
+          "raw": "britannique [bʁi.ta.nik] — 영국인 (남녀 동일)"
+        },
+        {
+          "bolds": [
+            "allemand",
+            "allemande"
+          ],
+          "ko": "독일인",
+          "raw": "allemand / allemande [al.mɑ̃ / al.mɑ̃d] — 독일인"
+        },
+        {
+          "bolds": [
+            "italien",
+            "italienne"
+          ],
+          "ko": "이탈리아인",
+          "raw": "italien / italienne [i.ta.ljɛ̃ / i.ta.ljɛn] — 이탈리아인"
+        },
+        {
+          "bolds": [
+            "espagnol",
+            "espagnole"
+          ],
+          "ko": "스페인인",
+          "raw": "espagnol / espagnole [ɛs.pa.ɲɔl] — 스페인인"
+        },
+        {
+          "bolds": [
+            "belge"
+          ],
+          "ko": "벨기에인 (남녀 동일)",
+          "raw": "belge [bɛlʒ] — 벨기에인 (남녀 동일)"
+        },
+        {
+          "bolds": [
+            "suisse"
+          ],
+          "ko": "스위스인 (남녀 동일)",
+          "raw": "suisse [sɥis] — 스위스인 (남녀 동일)"
+        },
+        {
+          "bolds": [
+            "russe"
+          ],
+          "ko": "러시아인 (남녀 동일)",
+          "raw": "russe [ʁys] — 러시아인 (남녀 동일)"
+        }
+      ]
+    },
+    {
+      "audio_id": "9d899310-d6c6-4873-ac14-d745179df9ba",
+      "stem": "vocab_pays_03",
+      "items": [
+        {
+          "bolds": [
+            "Europe"
+          ],
+          "ko": "유럽",
+          "raw": "Europe [ø.ʁɔp] — 유럽"
+        },
+        {
+          "bolds": [
+            "Asie"
+          ],
+          "ko": "아시아",
+          "raw": "Asie [a.zi] — 아시아"
+        },
+        {
+          "bolds": [
+            "Afrique"
+          ],
+          "ko": "아프리카",
+          "raw": "Afrique [a.fʁik] — 아프리카"
+        },
+        {
+          "bolds": [
+            "Amérique du Nord"
+          ],
+          "ko": "북아메리카",
+          "raw": "Amérique du Nord [a.me.ʁik dy nɔʁ] — 북아메리카"
+        },
+        {
+          "bolds": [
+            "Amérique du Sud"
+          ],
+          "ko": "남아메리카",
+          "raw": "Amérique du Sud [a.me.ʁik dy syd] — 남아메리카"
+        },
+        {
+          "bolds": [
+            "Océanie"
+          ],
+          "ko": "오세아니아",
+          "raw": "Océanie [ɔ.se.a.ni] — 오세아니아"
+        },
+        {
+          "bolds": [
+            "Moyen-Orient"
+          ],
+          "ko": "중동",
+          "raw": "Moyen-Orient [mwa.jɛ̃.nɔ.ʁjɑ̃] — 중동"
+        }
+      ]
+    },
+    {
+      "audio_id": "f3f45714-4791-4d3f-8bed-91b5ec539bf3",
+      "stem": "vocab_pays_04",
+      "items": [
+        {
+          "bolds": [
+            "en + 여성 나라"
+          ],
+          "ko": "",
+          "raw": "en + 여성 나라 : en France, en Corée"
+        },
+        {
+          "bolds": [
+            "au + 남성 나라"
+          ],
+          "ko": "",
+          "raw": "au + 남성 나라 : au Japon, au Canada"
+        },
+        {
+          "bolds": [
+            "aux + 복수 나라"
+          ],
+          "ko": "",
+          "raw": "aux + 복수 나라 : aux États-Unis"
+        },
+        {
+          "bolds": [
+            "à + 도시"
+          ],
+          "ko": "",
+          "raw": "à + 도시 : à Paris, à Séoul"
+        }
+      ]
+    },
+    {
+      "audio_id": "195afb11-41e4-4c4d-84c0-d7e41d0fb59a",
+      "stem": "vocab_pays_05",
+      "items": []
+    }
+  ],
+  "ecole": [
+    {
+      "audio_id": "0c6d5844-26c5-40e0-a7a9-0c56ed1ba4a0",
+      "stem": "vocab_ecole_01",
+      "items": [
+        {
+          "bolds": [
+            "école"
+          ],
+          "ko": "학교 (초등)",
+          "raw": "école [e.kɔl] — 학교 (초등)"
+        },
+        {
+          "bolds": [
+            "collège"
+          ],
+          "ko": "중학교",
+          "raw": "collège [kɔ.lɛʒ] — 중학교"
+        },
+        {
+          "bolds": [
+            "lycée"
+          ],
+          "ko": "고등학교",
+          "raw": "lycée [li.se] — 고등학교"
+        },
+        {
+          "bolds": [
+            "université"
+          ],
+          "ko": "대학교",
+          "raw": "université [y.ni.vɛʁ.si.te] — 대학교"
+        },
+        {
+          "bolds": [
+            "fac"
+          ],
+          "ko": "대학교 (구어)",
+          "raw": "fac [fak] — 대학교 (구어)"
+        },
+        {
+          "bolds": [
+            "salle de classe"
+          ],
+          "ko": "교실",
+          "raw": "salle de classe [sal də klas] — 교실"
+        },
+        {
+          "bolds": [
+            "cantine"
+          ],
+          "ko": "학교 식당",
+          "raw": "cantine [kɑ̃.tin] — 학교 식당"
+        },
+        {
+          "bolds": [
+            "couloir"
+          ],
+          "ko": "복도",
+          "raw": "couloir [ku.lwaʁ] — 복도"
+        },
+        {
+          "bolds": [
+            "récréation"
+          ],
+          "ko": "쉬는 시간",
+          "raw": "récréation [ʁe.kʁe.a.sjɔ̃] — 쉬는 시간"
+        },
+        {
+          "bolds": [
+            "cours"
+          ],
+          "ko": "수업",
+          "raw": "cours [kuʁ] — 수업"
+        }
+      ]
+    },
+    {
+      "audio_id": "49e43a1b-976d-4a3e-acb5-84b978614151",
+      "stem": "vocab_ecole_02",
+      "items": [
+        {
+          "bolds": [
+            "professeur"
+          ],
+          "ko": "선생님",
+          "raw": "professeur [pʁɔ.fɛ.sœʁ] — 선생님"
+        },
+        {
+          "bolds": [
+            "élève"
+          ],
+          "ko": "학생 (초중고, 남녀 동일)",
+          "raw": "élève [e.lɛv] — 학생 (초중고, 남녀 동일)"
+        },
+        {
+          "bolds": [
+            "étudiant",
+            "étudiante"
+          ],
+          "ko": "학생 (대학)",
+          "raw": "étudiant / étudiante [e.ty.djɑ̃ / e.ty.djɑ̃t] — 학생 (대학)"
+        },
+        {
+          "bolds": [
+            "directeur",
+            "directrice"
+          ],
+          "ko": "교장",
+          "raw": "directeur / directrice [di.ʁɛk.tœʁ / di.ʁɛk.tʁis] — 교장"
+        }
+      ]
+    },
+    {
+      "audio_id": "784d6195-444c-4045-b18f-9f090bebac70",
+      "stem": "vocab_ecole_03",
+      "items": [
+        {
+          "bolds": [
+            "cahier"
+          ],
+          "ko": "공책",
+          "raw": "cahier [ka.je] — 공책"
+        },
+        {
+          "bolds": [
+            "livre"
+          ],
+          "ko": "책·교과서",
+          "raw": "livre [livʁ] — 책·교과서"
+        },
+        {
+          "bolds": [
+            "stylo"
+          ],
+          "ko": "볼펜",
+          "raw": "stylo [sti.lo] — 볼펜"
+        },
+        {
+          "bolds": [
+            "crayon"
+          ],
+          "ko": "연필",
+          "raw": "crayon [kʁɛ.jɔ̃] — 연필"
+        },
+        {
+          "bolds": [
+            "règle"
+          ],
+          "ko": "자",
+          "raw": "règle [ʁɛɡl] — 자"
+        },
+        {
+          "bolds": [
+            "gomme"
+          ],
+          "ko": "지우개",
+          "raw": "gomme [ɡɔm] — 지우개"
+        },
+        {
+          "bolds": [
+            "sac à dos"
+          ],
+          "ko": "백팩",
+          "raw": "sac à dos [sak a do] — 백팩"
+        },
+        {
+          "bolds": [
+            "cartable"
+          ],
+          "ko": "책가방",
+          "raw": "cartable [kaʁ.tabl] — 책가방"
+        },
+        {
+          "bolds": [
+            "tableau"
+          ],
+          "ko": "칠판",
+          "raw": "tableau [ta.blo] — 칠판"
+        },
+        {
+          "bolds": [
+            "bureau"
+          ],
+          "ko": "책상",
+          "raw": "bureau [by.ʁo] — 책상"
+        }
+      ]
+    },
+    {
+      "audio_id": "79eaaa5d-b3ed-44e1-9374-53f36f9869be",
+      "stem": "vocab_ecole_04",
+      "items": [
+        {
+          "bolds": [
+            "mathématiques"
+          ],
+          "ko": "수학 (복수형, les maths)",
+          "raw": "mathématiques [ma.te.ma.tik] — 수학 (복수형, les maths)"
+        },
+        {
+          "bolds": [
+            "français"
+          ],
+          "ko": "프랑스어",
+          "raw": "français [fʁɑ̃.sɛ] — 프랑스어"
+        },
+        {
+          "bolds": [
+            "anglais"
+          ],
+          "ko": "영어",
+          "raw": "anglais [ɑ̃.ɡlɛ] — 영어"
+        },
+        {
+          "bolds": [
+            "histoire"
+          ],
+          "ko": "역사",
+          "raw": "histoire [is.twaʁ] — 역사"
+        },
+        {
+          "bolds": [
+            "géographie"
+          ],
+          "ko": "지리",
+          "raw": "géographie [ʒe.o.ɡʁa.fi] — 지리"
+        },
+        {
+          "bolds": [
+            "sciences"
+          ],
+          "ko": "과학 (복수형)",
+          "raw": "sciences [sjɑ̃s] — 과학 (복수형)"
+        },
+        {
+          "bolds": [
+            "éducation physique"
+          ],
+          "ko": "체육",
+          "raw": "éducation physique [e.dy.ka.sjɔ̃ fi.zik] — 체육"
+        },
+        {
+          "bolds": [
+            "musique"
+          ],
+          "ko": "음악",
+          "raw": "musique [my.zik] — 음악"
+        },
+        {
+          "bolds": [
+            "philosophie"
+          ],
+          "ko": "철학",
+          "raw": "philosophie [fi.lɔ.zɔ.fi] — 철학"
+        }
+      ]
+    },
+    {
+      "audio_id": "d8f19223-e4ac-474f-aa55-0b96b55b18c0",
+      "stem": "vocab_ecole_05",
+      "items": [
+        {
+          "bolds": [
+            "étudier"
+          ],
+          "ko": "공부하다",
+          "raw": "étudier [e.ty.dje] — 공부하다"
+        },
+        {
+          "bolds": [
+            "apprendre"
+          ],
+          "ko": "배우다",
+          "raw": "apprendre [a.pʁɑ̃dʁ] — 배우다"
+        },
+        {
+          "bolds": [
+            "réviser"
+          ],
+          "ko": "복습하다",
+          "raw": "réviser [ʁe.vi.ze] — 복습하다"
+        },
+        {
+          "bolds": [
+            "passer un examen"
+          ],
+          "ko": "시험을 보다",
+          "raw": "passer un examen [pa.se ɛ̃ ɛɡ.za.mɛ̃] — 시험을 보다"
+        },
+        {
+          "bolds": [
+            "réussir"
+          ],
+          "ko": "합격하다",
+          "raw": "réussir [ʁe.y.siʁ] — 합격하다"
+        },
+        {
+          "bolds": [
+            "échouer"
+          ],
+          "ko": "떨어지다",
+          "raw": "échouer [e.ʃwe] — 떨어지다"
+        },
+        {
+          "bolds": [
+            "rendre un devoir"
+          ],
+          "ko": "과제 제출하다",
+          "raw": "rendre un devoir [ʁɑ̃dʁ ɛ̃ də.vwaʁ] — 과제 제출하다"
+        },
+        {
+          "bolds": [
+            "prendre des notes"
+          ],
+          "ko": "필기하다",
+          "raw": "prendre des notes [pʁɑ̃dʁ de nɔt] — 필기하다"
+        },
+        {
+          "bolds": [
+            "lever la main"
+          ],
+          "ko": "손 들다",
+          "raw": "lever la main [lə.ve la mɛ̃] — 손 들다"
+        },
+        {
+          "bolds": [
+            "sécher un cours"
+          ],
+          "ko": "수업 빠지다",
+          "raw": "sécher un cours [se.ʃe ɛ̃ kuʁ] — 수업 빠지다"
+        }
+      ]
+    },
+    {
+      "audio_id": "c8030c48-ad77-48cb-b7c8-e5f84459bfeb",
+      "stem": "vocab_ecole_06",
+      "items": []
+    }
+  ],
+  "bureau": [
+    {
+      "audio_id": "afa98ae4-6700-4326-9637-8677492895a0",
+      "stem": "vocab_bureau_01",
+      "items": [
+        {
+          "bolds": [
+            "ordinateur"
+          ],
+          "ko": "컴퓨터",
+          "raw": "ordinateur [ɔʁ.di.na.tœʁ] — 컴퓨터"
+        },
+        {
+          "bolds": [
+            "ordinateur portable"
+          ],
+          "ko": "노트북",
+          "raw": "ordinateur portable [ɔʁ.di.na.tœʁ pɔʁ.tabl] — 노트북"
+        },
+        {
+          "bolds": [
+            "moniteur"
+          ],
+          "ko": "모니터",
+          "raw": "moniteur [mɔ.ni.tœʁ] — 모니터"
+        },
+        {
+          "bolds": [
+            "souris"
+          ],
+          "ko": "마우스",
+          "raw": "souris [su.ʁi] — 마우스"
+        },
+        {
+          "bolds": [
+            "clavier"
+          ],
+          "ko": "키보드",
+          "raw": "clavier [kla.vje] — 키보드"
+        },
+        {
+          "bolds": [
+            "imprimante"
+          ],
+          "ko": "프린터",
+          "raw": "imprimante [ɛ̃.pʁi.mɑ̃t] — 프린터"
+        }
+      ]
+    },
+    {
+      "audio_id": "223e0127-0e7f-4f9e-af72-a032d22df8a3",
+      "stem": "vocab_bureau_02",
+      "items": [
+        {
+          "bolds": [
+            "email"
+          ],
+          "ko": "이메일",
+          "raw": "email [i.mɛl] — 이메일"
+        },
+        {
+          "bolds": [
+            "internet"
+          ],
+          "ko": "인터넷",
+          "raw": "internet [ɛ̃.tɛʁ.nɛt] — 인터넷"
+        },
+        {
+          "bolds": [
+            "mot de passe"
+          ],
+          "ko": "비밀번호",
+          "raw": "mot de passe [mo də pas] — 비밀번호"
+        },
+        {
+          "bolds": [
+            "fax"
+          ],
+          "ko": "팩스",
+          "raw": "fax [faks] — 팩스"
+        },
+        {
+          "bolds": [
+            "téléphone"
+          ],
+          "ko": "전화",
+          "raw": "téléphone [te.le.fɔn] — 전화"
+        }
+      ]
+    },
+    {
+      "audio_id": "1471621b-1b45-416f-b7e1-e301bcb4345d",
+      "stem": "vocab_bureau_03",
+      "items": [
+        {
+          "bolds": [
+            "bureau"
+          ],
+          "ko": "책상·사무실",
+          "raw": "bureau [by.ʁo] — 책상·사무실"
+        },
+        {
+          "bolds": [
+            "chaise tournante"
+          ],
+          "ko": "회전의자",
+          "raw": "chaise tournante [ʃɛz tuʁ.nɑ̃t] — 회전의자"
+        },
+        {
+          "bolds": [
+            "tiroir"
+          ],
+          "ko": "서랍",
+          "raw": "tiroir [ti.ʁwaʁ] — 서랍"
+        },
+        {
+          "bolds": [
+            "carte de visite"
+          ],
+          "ko": "명함",
+          "raw": "carte de visite [kaʁt də vi.zit] — 명함"
+        },
+        {
+          "bolds": [
+            "document"
+          ],
+          "ko": "문서",
+          "raw": "document [dɔ.ky.mɑ̃] — 문서"
+        },
+        {
+          "bolds": [
+            "dossier"
+          ],
+          "ko": "서류·폴더",
+          "raw": "dossier [do.sje] — 서류·폴더"
+        }
+      ]
+    },
+    {
+      "audio_id": "4890e864-99aa-4a5e-96b8-57074f668e8c",
+      "stem": "vocab_bureau_04",
+      "items": [
+        {
+          "bolds": [
+            "réunion"
+          ],
+          "ko": "회의",
+          "raw": "réunion [ʁe.y.njɔ̃] — 회의"
+        },
+        {
+          "bolds": [
+            "pause"
+          ],
+          "ko": "휴식",
+          "raw": "pause [poz] — 휴식"
+        },
+        {
+          "bolds": [
+            "tâche"
+          ],
+          "ko": "업무·과제",
+          "raw": "tâche [taʃ] — 업무·과제"
+        },
+        {
+          "bolds": [
+            "rapport"
+          ],
+          "ko": "보고서",
+          "raw": "rapport [ʁa.pɔʁ] — 보고서"
+        }
+      ]
+    },
+    {
+      "audio_id": "58840d63-2d7f-4440-9032-26c02aab0d87",
+      "stem": "vocab_bureau_05",
+      "items": []
+    }
+  ],
+  "transports": [
+    {
+      "audio_id": "7e83e4fd-5b7d-4570-91a0-aa1c9774ff58",
+      "stem": "vocab_transports_01",
+      "items": [
+        {
+          "bolds": [
+            "voiture"
+          ],
+          "ko": "자동차",
+          "raw": "voiture [vwa.tyʁ] — 자동차"
+        },
+        {
+          "bolds": [
+            "bus"
+          ],
+          "ko": "버스",
+          "raw": "bus [bys] — 버스"
+        },
+        {
+          "bolds": [
+            "métro"
+          ],
+          "ko": "지하철",
+          "raw": "métro [me.tʁo] — 지하철"
+        },
+        {
+          "bolds": [
+            "train"
+          ],
+          "ko": "기차",
+          "raw": "train [tʁɛ̃] — 기차"
+        },
+        {
+          "bolds": [
+            "tramway"
+          ],
+          "ko": "트램",
+          "raw": "tramway [tʁam.wɛ] — 트램"
+        },
+        {
+          "bolds": [
+            "taxi"
+          ],
+          "ko": "택시",
+          "raw": "taxi [tak.si] — 택시"
+        },
+        {
+          "bolds": [
+            "vélo"
+          ],
+          "ko": "자전거",
+          "raw": "vélo [ve.lo] — 자전거"
+        },
+        {
+          "bolds": [
+            "moto"
+          ],
+          "ko": "오토바이",
+          "raw": "moto [mɔ.to] — 오토바이"
+        },
+        {
+          "bolds": [
+            "avion"
+          ],
+          "ko": "비행기",
+          "raw": "avion [a.vjɔ̃] — 비행기"
+        },
+        {
+          "bolds": [
+            "bateau"
+          ],
+          "ko": "배",
+          "raw": "bateau [ba.to] — 배"
+        }
+      ]
+    },
+    {
+      "audio_id": "3f54cff8-5ae0-4079-9626-dd1f55a1910f",
+      "stem": "vocab_transports_02",
+      "items": [
+        {
+          "bolds": [
+            "gare"
+          ],
+          "ko": "기차역",
+          "raw": "gare [ɡaʁ] — 기차역"
+        },
+        {
+          "bolds": [
+            "station"
+          ],
+          "ko": "역 (지하철)",
+          "raw": "station [sta.sjɔ̃] — 역 (지하철)"
+        },
+        {
+          "bolds": [
+            "arrêt"
+          ],
+          "ko": "정류장",
+          "raw": "arrêt [a.ʁɛ] — 정류장"
+        },
+        {
+          "bolds": [
+            "aéroport"
+          ],
+          "ko": "공항",
+          "raw": "aéroport [a.e.ʁɔ.pɔʁ] — 공항"
+        },
+        {
+          "bolds": [
+            "port"
+          ],
+          "ko": "항구",
+          "raw": "port [pɔʁ] — 항구"
+        },
+        {
+          "bolds": [
+            "quai"
+          ],
+          "ko": "플랫폼",
+          "raw": "quai [kɛ] — 플랫폼"
+        },
+        {
+          "bolds": [
+            "sortie"
+          ],
+          "ko": "출구",
+          "raw": "sortie [sɔʁ.ti] — 출구"
+        },
+        {
+          "bolds": [
+            "entrée"
+          ],
+          "ko": "입구",
+          "raw": "entrée [ɑ̃.tʁe] — 입구"
+        }
+      ]
+    },
+    {
+      "audio_id": "fae2a704-f99a-4e15-898a-93394de44f8f",
+      "stem": "vocab_transports_03",
+      "items": [
+        {
+          "bolds": [
+            "billet"
+          ],
+          "ko": "표·티켓",
+          "raw": "billet [bi.jɛ] — 표·티켓"
+        },
+        {
+          "bolds": [
+            "ticket"
+          ],
+          "ko": "승차권",
+          "raw": "ticket [ti.kɛ] — 승차권"
+        },
+        {
+          "bolds": [
+            "abonnement"
+          ],
+          "ko": "정기권",
+          "raw": "abonnement [a.bɔn.mɑ̃] — 정기권"
+        },
+        {
+          "bolds": [
+            "pass"
+          ],
+          "ko": "패스·교통카드",
+          "raw": "pass [pas] — 패스·교통카드"
+        },
+        {
+          "bolds": [
+            "correspondance"
+          ],
+          "ko": "환승",
+          "raw": "correspondance [kɔ.ʁɛs.pɔ̃.dɑ̃s] — 환승"
+        },
+        {
+          "bolds": [
+            "ligne"
+          ],
+          "ko": "노선",
+          "raw": "ligne [liɲ] — 노선"
+        },
+        {
+          "bolds": [
+            "trajet"
+          ],
+          "ko": "경로·구간",
+          "raw": "trajet [tʁa.ʒɛ] — 경로·구간"
+        }
+      ]
+    },
+    {
+      "audio_id": "3cc6c8d0-50a6-4af7-b13b-25a6d48d04cf",
+      "stem": "vocab_transports_04",
+      "items": [
+        {
+          "bolds": [
+            "permis de conduire"
+          ],
+          "ko": "운전면허",
+          "raw": "permis de conduire [pɛʁ.mi də kɔ̃.dɥiʁ] — 운전면허"
+        },
+        {
+          "bolds": [
+            "volant"
+          ],
+          "ko": "핸들",
+          "raw": "volant [vɔ.lɑ̃] — 핸들"
+        },
+        {
+          "bolds": [
+            "essence"
+          ],
+          "ko": "휘발유",
+          "raw": "essence [e.sɑ̃s] — 휘발유"
+        },
+        {
+          "bolds": [
+            "gasoil"
+          ],
+          "ko": "경유",
+          "raw": "gasoil [ɡa.zɔl] — 경유"
+        },
+        {
+          "bolds": [
+            "station-service"
+          ],
+          "ko": "주유소",
+          "raw": "station-service [sta.sjɔ̃ sɛʁ.vis] — 주유소"
+        },
+        {
+          "bolds": [
+            "parking"
+          ],
+          "ko": "주차장",
+          "raw": "parking [paʁ.kiŋ] — 주차장"
+        },
+        {
+          "bolds": [
+            "feu"
+          ],
+          "ko": "신호등",
+          "raw": "feu [fø] — 신호등"
+        },
+        {
+          "bolds": [
+            "rond-point"
+          ],
+          "ko": "로터리",
+          "raw": "rond-point [ʁɔ̃.pwɛ̃] — 로터리"
+        }
+      ]
+    },
+    {
+      "audio_id": "acb7cace-ddb7-4ac5-bc21-886d7fa3375e",
+      "stem": "vocab_transports_05",
+      "items": [
+        {
+          "bolds": [
+            "à gauche"
+          ],
+          "ko": "왼쪽으로",
+          "raw": "à gauche [a ɡoʃ] — 왼쪽으로"
+        },
+        {
+          "bolds": [
+            "à droite"
+          ],
+          "ko": "오른쪽으로",
+          "raw": "à droite [a dʁwat] — 오른쪽으로"
+        },
+        {
+          "bolds": [
+            "tout droit"
+          ],
+          "ko": "직진",
+          "raw": "tout droit [tu dʁwa] — 직진"
+        },
+        {
+          "bolds": [
+            "en face de"
+          ],
+          "ko": "~의 맞은편에",
+          "raw": "en face de [ɑ̃ fas də] — ~의 맞은편에"
+        },
+        {
+          "bolds": [
+            "à côté de"
+          ],
+          "ko": "~의 옆에",
+          "raw": "à côté de [a ko.te də] — ~의 옆에"
+        },
+        {
+          "bolds": [
+            "au coin de"
+          ],
+          "ko": "~의 모퉁이에",
+          "raw": "au coin de [o kwɛ̃ də] — ~의 모퉁이에"
+        },
+        {
+          "bolds": [
+            "loin"
+          ],
+          "ko": "멀리",
+          "raw": "loin [lwɛ̃] — 멀리"
+        },
+        {
+          "bolds": [
+            "près"
+          ],
+          "ko": "가까이",
+          "raw": "près [pʁɛ] — 가까이"
+        }
+      ]
+    },
+    {
+      "audio_id": "da1ca77c-497c-4ead-a4b7-91a18e3b857f",
+      "stem": "vocab_transports_06",
+      "items": [
+        {
+          "bolds": [
+            "aller"
+          ],
+          "ko": "가다",
+          "raw": "aller [a.le] — 가다"
+        },
+        {
+          "bolds": [
+            "venir"
+          ],
+          "ko": "오다",
+          "raw": "venir [və.niʁ] — 오다"
+        },
+        {
+          "bolds": [
+            "prendre"
+          ],
+          "ko": "타다 (교통수단)",
+          "raw": "prendre [pʁɑ̃dʁ] — 타다 (교통수단)"
+        },
+        {
+          "bolds": [
+            "monter"
+          ],
+          "ko": "타다·올라가다",
+          "raw": "monter [mɔ̃.te] — 타다·올라가다"
+        },
+        {
+          "bolds": [
+            "descendre"
+          ],
+          "ko": "내리다·내려가다",
+          "raw": "descendre [de.sɑ̃dʁ] — 내리다·내려가다"
+        },
+        {
+          "bolds": [
+            "conduire"
+          ],
+          "ko": "운전하다",
+          "raw": "conduire [kɔ̃.dɥiʁ] — 운전하다"
+        },
+        {
+          "bolds": [
+            "marcher"
+          ],
+          "ko": "걷다",
+          "raw": "marcher [maʁ.ʃe] — 걷다"
+        },
+        {
+          "bolds": [
+            "traverser"
+          ],
+          "ko": "건너다",
+          "raw": "traverser [tʁa.vɛʁ.se] — 건너다"
+        }
+      ]
+    },
+    {
+      "audio_id": "40d45c01-a9a9-48e4-bb17-1f1bd2f360d2",
+      "stem": "vocab_transports_07",
+      "items": []
+    }
+  ],
+  "voyage": [
+    {
+      "audio_id": "59515cef-217c-4451-a526-c6cd8f139102",
+      "stem": "vocab_voyage_01",
+      "items": [
+        {
+          "bolds": [
+            "aéroport"
+          ],
+          "ko": "공항",
+          "raw": "aéroport [a.e.ʁɔ.pɔʁ] — 공항"
+        },
+        {
+          "bolds": [
+            "vol"
+          ],
+          "ko": "항공편",
+          "raw": "vol [vɔl] — 항공편"
+        },
+        {
+          "bolds": [
+            "billet d'avion"
+          ],
+          "ko": "항공권",
+          "raw": "billet d'avion [bi.jɛ da.vjɔ̃] — 항공권"
+        },
+        {
+          "bolds": [
+            "passeport"
+          ],
+          "ko": "여권",
+          "raw": "passeport [pas.pɔʁ] — 여권"
+        },
+        {
+          "bolds": [
+            "valise"
+          ],
+          "ko": "여행 가방",
+          "raw": "valise [va.liz] — 여행 가방"
+        },
+        {
+          "bolds": [
+            "bagage à main"
+          ],
+          "ko": "기내 수하물",
+          "raw": "bagage à main [ba.ɡaʒ a mɛ̃] — 기내 수하물"
+        },
+        {
+          "bolds": [
+            "enregistrement"
+          ],
+          "ko": "체크인",
+          "raw": "enregistrement [ɑ̃.ʁə.ʒis.tʁə.mɑ̃] — 체크인"
+        },
+        {
+          "bolds": [
+            "carte d'embarquement"
+          ],
+          "ko": "탑승권",
+          "raw": "carte d'embarquement [kaʁt dɑ̃.baʁ.kə.mɑ̃] — 탑승권"
+        },
+        {
+          "bolds": [
+            "douane"
+          ],
+          "ko": "세관",
+          "raw": "douane [dwan] — 세관"
+        },
+        {
+          "bolds": [
+            "arrivée"
+          ],
+          "ko": "도착",
+          "raw": "arrivée [a.ʁi.ve] — 도착"
+        },
+        {
+          "bolds": [
+            "départ"
+          ],
+          "ko": "출발",
+          "raw": "départ [de.paʁ] — 출발"
+        },
+        {
+          "bolds": [
+            "escale"
+          ],
+          "ko": "경유",
+          "raw": "escale [ɛs.kal] — 경유"
+        },
+        {
+          "bolds": [
+            "retard"
+          ],
+          "ko": "연착",
+          "raw": "retard [ʁə.taʁ] — 연착"
+        }
+      ]
+    },
+    {
+      "audio_id": "c3c21af7-e2e3-42ba-ac5b-bfd7486e8554",
+      "stem": "vocab_voyage_02",
+      "items": [
+        {
+          "bolds": [
+            "chambre"
+          ],
+          "ko": "객실",
+          "raw": "chambre [ʃɑ̃bʁ] — 객실"
+        },
+        {
+          "bolds": [
+            "réservation"
+          ],
+          "ko": "예약",
+          "raw": "réservation [ʁe.zɛʁ.va.sjɔ̃] — 예약"
+        },
+        {
+          "bolds": [
+            "réception"
+          ],
+          "ko": "프런트",
+          "raw": "réception [ʁe.sɛp.sjɔ̃] — 프런트"
+        },
+        {
+          "bolds": [
+            "petit déjeuner"
+          ],
+          "ko": "조식",
+          "raw": "petit déjeuner [pə.ti de.ʒœ.ne] — 조식"
+        },
+        {
+          "bolds": [
+            "clé"
+          ],
+          "ko": "열쇠",
+          "raw": "clé [kle] — 열쇠"
+        },
+        {
+          "bolds": [
+            "carte"
+          ],
+          "ko": "카드키",
+          "raw": "carte [kaʁt] — 카드키"
+        },
+        {
+          "bolds": [
+            "ascenseur"
+          ],
+          "ko": "엘리베이터",
+          "raw": "ascenseur [a.sɑ̃.sœʁ] — 엘리베이터"
+        }
+      ]
+    },
+    {
+      "audio_id": "21f19b2c-d4ab-409f-b326-8fe82841d5bf",
+      "stem": "vocab_voyage_03",
+      "items": [
+        {
+          "bolds": [
+            "train"
+          ],
+          "ko": "기차",
+          "raw": "train [tʁɛ̃] — 기차"
+        },
+        {
+          "bolds": [
+            "métro"
+          ],
+          "ko": "지하철",
+          "raw": "métro [me.tʁo] — 지하철"
+        },
+        {
+          "bolds": [
+            "bus"
+          ],
+          "ko": "버스",
+          "raw": "bus [bys] — 버스"
+        },
+        {
+          "bolds": [
+            "taxi"
+          ],
+          "ko": "택시",
+          "raw": "taxi [tak.si] — 택시"
+        },
+        {
+          "bolds": [
+            "aller simple"
+          ],
+          "ko": "편도",
+          "raw": "aller simple [a.le sɛ̃pl] — 편도"
+        },
+        {
+          "bolds": [
+            "aller-retour"
+          ],
+          "ko": "왕복",
+          "raw": "aller-retour [a.le ʁə.tuʁ] — 왕복"
+        },
+        {
+          "bolds": [
+            "quai"
+          ],
+          "ko": "승강장",
+          "raw": "quai [kɛ] — 승강장"
+        },
+        {
+          "bolds": [
+            "correspondance"
+          ],
+          "ko": "환승",
+          "raw": "correspondance [kɔ.ʁɛs.pɔ̃.dɑ̃s] — 환승"
+        },
+        {
+          "bolds": [
+            "arrêt"
+          ],
+          "ko": "정류장",
+          "raw": "arrêt [a.ʁɛ] — 정류장"
+        }
+      ]
+    },
+    {
+      "audio_id": "741e2e3e-481f-4861-bc0c-4b40870f2192",
+      "stem": "vocab_voyage_04",
+      "items": [
+        {
+          "bolds": [
+            "voyage"
+          ],
+          "ko": "여행",
+          "raw": "voyage [vwa.jaʒ] — 여행"
+        },
+        {
+          "bolds": [
+            "touriste"
+          ],
+          "ko": "관광객 (남녀 동일)",
+          "raw": "touriste [tu.ʁist] — 관광객 (남녀 동일)"
+        },
+        {
+          "bolds": [
+            "carte"
+          ],
+          "ko": "지도",
+          "raw": "carte [kaʁt] — 지도"
+        },
+        {
+          "bolds": [
+            "guide"
+          ],
+          "ko": "가이드·안내서",
+          "raw": "guide [ɡid] — 가이드·안내서"
+        },
+        {
+          "bolds": [
+            "monument"
+          ],
+          "ko": "기념물",
+          "raw": "monument [mɔ.ny.mɑ̃] — 기념물"
+        },
+        {
+          "bolds": [
+            "musée"
+          ],
+          "ko": "박물관",
+          "raw": "musée [my.ze] — 박물관"
+        },
+        {
+          "bolds": [
+            "plage"
+          ],
+          "ko": "해변",
+          "raw": "plage [plaʒ] — 해변"
+        },
+        {
+          "bolds": [
+            "montagne"
+          ],
+          "ko": "산",
+          "raw": "montagne [mɔ̃.taɲ] — 산"
+        }
+      ]
+    },
+    {
+      "audio_id": "f9d9b29c-1e54-4547-8e99-a078f71298d4",
+      "stem": "vocab_voyage_05",
+      "items": []
+    }
+  ],
+  "achats": [
+    {
+      "audio_id": "09975b34-e373-44ba-bd0b-7dfd914aa4a1",
+      "stem": "vocab_achats_01",
+      "items": [
+        {
+          "bolds": [
+            "boulangerie"
+          ],
+          "ko": "빵집",
+          "raw": "boulangerie [bu.lɑ̃ʒ.ʁi] — 빵집"
+        },
+        {
+          "bolds": [
+            "boucherie"
+          ],
+          "ko": "정육점",
+          "raw": "boucherie [buʃ.ʁi] — 정육점"
+        },
+        {
+          "bolds": [
+            "poissonnerie"
+          ],
+          "ko": "생선가게",
+          "raw": "poissonnerie [pwa.sɔn.ʁi] — 생선가게"
+        },
+        {
+          "bolds": [
+            "fromagerie"
+          ],
+          "ko": "치즈가게",
+          "raw": "fromagerie [fʁɔ.maʒ.ʁi] — 치즈가게"
+        },
+        {
+          "bolds": [
+            "pharmacie"
+          ],
+          "ko": "약국",
+          "raw": "pharmacie [faʁ.ma.si] — 약국"
+        },
+        {
+          "bolds": [
+            "fleuriste"
+          ],
+          "ko": "꽃집",
+          "raw": "fleuriste [flœ.ʁist] — 꽃집"
+        },
+        {
+          "bolds": [
+            "librairie"
+          ],
+          "ko": "서점",
+          "raw": "librairie [li.bʁɛ.ʁi] — 서점"
+        },
+        {
+          "bolds": [
+            "grand magasin"
+          ],
+          "ko": "백화점",
+          "raw": "grand magasin [ɡʁɑ̃ ma.ɡa.zɛ̃] — 백화점"
+        },
+        {
+          "bolds": [
+            "supermarché"
+          ],
+          "ko": "마트",
+          "raw": "supermarché [sy.pɛʁ.maʁ.ʃe] — 마트"
+        }
+      ]
+    },
+    {
+      "audio_id": "48fbf10d-c177-43bd-ba12-6196d66d946b",
+      "stem": "vocab_achats_02",
+      "items": [
+        {
+          "bolds": [
+            "réduction"
+          ],
+          "ko": "할인",
+          "raw": "réduction [ʁe.dyk.sjɔ̃] — 할인"
+        },
+        {
+          "bolds": [
+            "caisse"
+          ],
+          "ko": "계산대",
+          "raw": "caisse [kɛs] — 계산대"
+        },
+        {
+          "bolds": [
+            "remboursement"
+          ],
+          "ko": "환불",
+          "raw": "remboursement [ʁɑ̃.buʁ.sə.mɑ̃] — 환불"
+        },
+        {
+          "bolds": [
+            "taille"
+          ],
+          "ko": "옷 사이즈",
+          "raw": "taille [taj] — 옷 사이즈"
+        },
+        {
+          "bolds": [
+            "panier"
+          ],
+          "ko": "장바구니",
+          "raw": "panier [pa.nje] — 장바구니"
+        },
+        {
+          "bolds": [
+            "chariot"
+          ],
+          "ko": "카트",
+          "raw": "chariot [ʃa.ʁjo] — 카트"
+        },
+        {
+          "bolds": [
+            "espèces"
+          ],
+          "ko": "현금 (복수형)",
+          "raw": "espèces [ɛs.pɛs] — 현금 (복수형)"
+        },
+        {
+          "bolds": [
+            "ticket de caisse"
+          ],
+          "ko": "영수증",
+          "raw": "ticket de caisse [ti.kɛ də kɛs] — 영수증"
+        },
+        {
+          "bolds": [
+            "monnaie"
+          ],
+          "ko": "잔돈·거스름돈",
+          "raw": "monnaie [mɔ.nɛ] — 잔돈·거스름돈"
+        },
+        {
+          "bolds": [
+            "carte (bancaire)"
+          ],
+          "ko": "카드",
+          "raw": "carte (bancaire) [kaʁt] — 카드"
+        }
+      ]
+    },
+    {
+      "audio_id": "a295cde7-9be4-4c2a-b944-5bcde77b4fe2",
+      "stem": "vocab_achats_03",
+      "items": [
+        {
+          "bolds": [
+            "coûter"
+          ],
+          "ko": "~의 가격이다",
+          "raw": "coûter [ku.te] — ~의 가격이다"
+        },
+        {
+          "bolds": [
+            "valoir"
+          ],
+          "ko": "~의 가치가 있다",
+          "raw": "valoir [va.lwaʁ] — ~의 가치가 있다"
+        },
+        {
+          "bolds": [
+            "payer"
+          ],
+          "ko": "지불하다",
+          "raw": "payer [pɛ.je] — 지불하다"
+        },
+        {
+          "bolds": [
+            "dépenser"
+          ],
+          "ko": "소비하다",
+          "raw": "dépenser [de.pɑ̃.se] — 소비하다"
+        },
+        {
+          "bolds": [
+            "économiser"
+          ],
+          "ko": "절약하다",
+          "raw": "économiser [e.kɔ.nɔ.mi.ze] — 절약하다"
+        },
+        {
+          "bolds": [
+            "rembourser"
+          ],
+          "ko": "환불하다",
+          "raw": "rembourser [ʁɑ̃.buʁ.se] — 환불하다"
+        },
+        {
+          "bolds": [
+            "acheter"
+          ],
+          "ko": "사다",
+          "raw": "acheter [aʃ.te] — 사다"
+        },
+        {
+          "bolds": [
+            "vendre"
+          ],
+          "ko": "팔다",
+          "raw": "vendre [vɑ̃dʁ] — 팔다"
+        },
+        {
+          "bolds": [
+            "chercher"
+          ],
+          "ko": "찾다",
+          "raw": "chercher [ʃɛʁ.ʃe] — 찾다"
+        },
+        {
+          "bolds": [
+            "essayer"
+          ],
+          "ko": "입어보다·시도하다",
+          "raw": "essayer [e.sɛ.je] — 입어보다·시도하다"
+        }
+      ]
+    },
+    {
+      "audio_id": "77109205-dc4d-49b8-9cf4-327fc72d379c",
+      "stem": "vocab_achats_04",
+      "items": []
+    }
+  ],
+  "emotions": [
+    {
+      "audio_id": "7262a1c9-7df6-4ea8-ae04-6d70f54bba95",
+      "stem": "vocab_emotions_01",
+      "items": [
+        {
+          "bolds": [
+            "heureux",
+            "heureuse"
+          ],
+          "ko": "행복한",
+          "raw": "heureux / heureuse [œ.ʁø / œ.ʁøz] — 행복한"
+        },
+        {
+          "bolds": [
+            "content",
+            "contente"
+          ],
+          "ko": "만족한·기쁜",
+          "raw": "content / contente [kɔ̃.tɑ̃ / kɔ̃.tɑ̃t] — 만족한·기쁜"
+        },
+        {
+          "bolds": [
+            "joyeux",
+            "joyeuse"
+          ],
+          "ko": "즐거운",
+          "raw": "joyeux / joyeuse [ʒwa.jø / ʒwa.jøz] — 즐거운"
+        },
+        {
+          "bolds": [
+            "enthousiaste"
+          ],
+          "ko": "열정적인 (남녀 동일)",
+          "raw": "enthousiaste [ɑ̃.tu.zjast] — 열정적인 (남녀 동일)"
+        },
+        {
+          "bolds": [
+            "calme"
+          ],
+          "ko": "차분한 (남녀 동일)",
+          "raw": "calme [kalm] — 차분한 (남녀 동일)"
+        },
+        {
+          "bolds": [
+            "fier",
+            "fière"
+          ],
+          "ko": "자랑스러운",
+          "raw": "fier / fière [fjɛʁ] — 자랑스러운"
+        },
+        {
+          "bolds": [
+            "soulagé",
+            "soulagée"
+          ],
+          "ko": "안도한",
+          "raw": "soulagé / soulagée [su.la.ʒe] — 안도한"
+        },
+        {
+          "bolds": [
+            "amoureux",
+            "amoureuse"
+          ],
+          "ko": "사랑에 빠진",
+          "raw": "amoureux / amoureuse [a.mu.ʁø / a.mu.ʁøz] — 사랑에 빠진"
+        },
+        {
+          "bolds": [
+            "reconnaissant",
+            "reconnaissante"
+          ],
+          "ko": "감사하는",
+          "raw": "reconnaissant / reconnaissante [ʁə.kɔ.nɛ.sɑ̃ / ʁə.kɔ.nɛ.sɑ̃t] — 감사하는"
+        }
+      ]
+    },
+    {
+      "audio_id": "bdbc6635-8ac7-4447-884f-af9bbedb79ff",
+      "stem": "vocab_emotions_02",
+      "items": [
+        {
+          "bolds": [
+            "triste"
+          ],
+          "ko": "슬픈 (남녀 동일)",
+          "raw": "triste [tʁist] — 슬픈 (남녀 동일)"
+        },
+        {
+          "bolds": [
+            "fatigué",
+            "fatiguée"
+          ],
+          "ko": "피곤한",
+          "raw": "fatigué / fatiguée [fa.ti.ɡe] — 피곤한"
+        },
+        {
+          "bolds": [
+            "stressé",
+            "stressée"
+          ],
+          "ko": "스트레스받는",
+          "raw": "stressé / stressée [stʁɛ.se] — 스트레스받는"
+        },
+        {
+          "bolds": [
+            "inquiet",
+            "inquiète"
+          ],
+          "ko": "걱정스러운",
+          "raw": "inquiet / inquiète [ɛ̃.kjɛ / ɛ̃.kjɛt] — 걱정스러운"
+        },
+        {
+          "bolds": [
+            "en colère"
+          ],
+          "ko": "화난",
+          "raw": "en colère [ɑ̃ kɔ.lɛʁ] — 화난"
+        },
+        {
+          "bolds": [
+            "déçu",
+            "déçue"
+          ],
+          "ko": "실망한",
+          "raw": "déçu / déçue [de.sy] — 실망한"
+        },
+        {
+          "bolds": [
+            "jaloux",
+            "jalouse"
+          ],
+          "ko": "질투하는",
+          "raw": "jaloux / jalouse [ʒa.lu / ʒa.luz] — 질투하는"
+        },
+        {
+          "bolds": [
+            "embarrassé",
+            "embarrassée"
+          ],
+          "ko": "당황한·부끄러운",
+          "raw": "embarrassé / embarrassée [ɑ̃.ba.ʁa.se] — 당황한·부끄러운"
+        },
+        {
+          "bolds": [
+            "ennuyé",
+            "ennuyée"
+          ],
+          "ko": "지루한",
+          "raw": "ennuyé / ennuyée [ɑ̃.nɥi.je] — 지루한"
+        },
+        {
+          "bolds": [
+            "effrayé",
+            "effrayée"
+          ],
+          "ko": "무서운",
+          "raw": "effrayé / effrayée [e.fʁɛ.je] — 무서운"
+        },
+        {
+          "bolds": [
+            "déprimé",
+            "déprimée"
+          ],
+          "ko": "우울한",
+          "raw": "déprimé / déprimée [de.pʁi.me] — 우울한"
+        },
+        {
+          "bolds": [
+            "énervé",
+            "énervée"
+          ],
+          "ko": "짜증난",
+          "raw": "énervé / énervée [e.nɛʁ.ve] — 짜증난"
+        }
+      ]
+    },
+    {
+      "audio_id": "5676cf50-320c-4caf-99f2-47b711ffa34a",
+      "stem": "vocab_emotions_03",
+      "items": [
+        {
+          "bolds": [
+            "avoir peur (de)"
+          ],
+          "ko": "두렵다",
+          "raw": "avoir peur (de) [a.vwaʁ pœʁ] — 두렵다"
+        },
+        {
+          "bolds": [
+            "avoir honte (de)"
+          ],
+          "ko": "부끄럽다",
+          "raw": "avoir honte (de) [a.vwaʁ ɔ̃t] — 부끄럽다"
+        },
+        {
+          "bolds": [
+            "avoir envie (de)"
+          ],
+          "ko": "~하고 싶다",
+          "raw": "avoir envie (de) [a.vwaʁ ɑ̃.vi] — ~하고 싶다"
+        },
+        {
+          "bolds": [
+            "avoir l'air + adj"
+          ],
+          "ko": "~처럼 보이다",
+          "raw": "avoir l'air + adj [a.vwaʁ lɛʁ] — ~처럼 보이다"
+        },
+        {
+          "bolds": [
+            "avoir du mal à"
+          ],
+          "ko": "~하기 힘들다",
+          "raw": "avoir du mal à [a.vwaʁ dy mal a] — ~하기 힘들다"
+        }
+      ]
+    },
+    {
+      "audio_id": "a84923aa-db95-423c-a26d-737aec18be10",
+      "stem": "vocab_emotions_04",
+      "items": []
+    }
+  ],
+  "sante": [
+    {
+      "audio_id": "01d59958-209f-406d-9e9b-5a41da954062",
+      "stem": "vocab_sante_01",
+      "items": [
+        {
+          "bolds": [
+            "avoir mal à la tête"
+          ],
+          "ko": "머리가 아프다",
+          "raw": "avoir mal à la tête [a.vwaʁ mal a la tɛt] — 머리가 아프다"
+        },
+        {
+          "bolds": [
+            "avoir mal au ventre"
+          ],
+          "ko": "배가 아프다",
+          "raw": "avoir mal au ventre [a.vwaʁ mal o vɑ̃tʁ] — 배가 아프다"
+        },
+        {
+          "bolds": [
+            "avoir mal à la gorge"
+          ],
+          "ko": "목이 아프다",
+          "raw": "avoir mal à la gorge [a.vwaʁ mal a la ɡɔʁʒ] — 목이 아프다"
+        },
+        {
+          "bolds": [
+            "avoir mal au dos"
+          ],
+          "ko": "등이 아프다",
+          "raw": "avoir mal au dos [a.vwaʁ mal o do] — 등이 아프다"
+        },
+        {
+          "bolds": [
+            "avoir de la fièvre"
+          ],
+          "ko": "열이 있다",
+          "raw": "avoir de la fièvre [a.vwaʁ də la fjɛvʁ] — 열이 있다"
+        },
+        {
+          "bolds": [
+            "avoir le nez qui coule"
+          ],
+          "ko": "콧물이 나다",
+          "raw": "avoir le nez qui coule [a.vwaʁ lə ne ki kul] — 콧물이 나다"
+        },
+        {
+          "bolds": [
+            "tousser"
+          ],
+          "ko": "기침하다",
+          "raw": "tousser [tu.se] — 기침하다"
+        },
+        {
+          "bolds": [
+            "éternuer"
+          ],
+          "ko": "재채기하다",
+          "raw": "éternuer [e.tɛʁ.nɥe] — 재채기하다"
+        },
+        {
+          "bolds": [
+            "se sentir fatigué(e)"
+          ],
+          "ko": "피곤함을 느끼다",
+          "raw": "se sentir fatigué(e) [sə sɑ̃.tiʁ fa.ti.ɡe] — 피곤함을 느끼다"
+        },
+        {
+          "bolds": [
+            "avoir des vertiges"
+          ],
+          "ko": "어지럽다",
+          "raw": "avoir des vertiges [a.vwaʁ de vɛʁ.tiʒ] — 어지럽다"
+        },
+        {
+          "bolds": [
+            "vomir"
+          ],
+          "ko": "구토하다",
+          "raw": "vomir [vɔ.miʁ] — 구토하다"
+        }
+      ]
+    },
+    {
+      "audio_id": "f11f184d-470d-4bdf-83c5-e7051f3bd253",
+      "stem": "vocab_sante_02",
+      "items": [
+        {
+          "bolds": [
+            "grippe"
+          ],
+          "ko": "독감",
+          "raw": "grippe [ɡʁip] — 독감"
+        },
+        {
+          "bolds": [
+            "allergie"
+          ],
+          "ko": "알레르기",
+          "raw": "allergie [a.lɛʁ.ʒi] — 알레르기"
+        },
+        {
+          "bolds": [
+            "fracture"
+          ],
+          "ko": "골절",
+          "raw": "fracture [fʁak.tyʁ] — 골절"
+        },
+        {
+          "bolds": [
+            "hypertension"
+          ],
+          "ko": "고혈압",
+          "raw": "hypertension [i.pɛʁ.tɑ̃.sjɔ̃] — 고혈압"
+        },
+        {
+          "bolds": [
+            "rhume"
+          ],
+          "ko": "감기",
+          "raw": "rhume [ʁym] — 감기"
+        },
+        {
+          "bolds": [
+            "migraine"
+          ],
+          "ko": "편두통",
+          "raw": "migraine [mi.ɡʁɛn] — 편두통"
+        }
+      ]
+    },
+    {
+      "audio_id": "100f4cb0-3f53-442a-afd3-741d41c57bd8",
+      "stem": "vocab_sante_03",
+      "items": [
+        {
+          "bolds": [
+            "médecin"
+          ],
+          "ko": "의사",
+          "raw": "médecin [med.sɛ̃] — 의사"
+        },
+        {
+          "bolds": [
+            "docteur"
+          ],
+          "ko": "의사 (호칭)",
+          "raw": "docteur [dɔk.tœʁ] — 의사 (호칭)"
+        },
+        {
+          "bolds": [
+            "infirmier",
+            "infirmière"
+          ],
+          "ko": "간호사",
+          "raw": "infirmier / infirmière [ɛ̃.fiʁ.mje / ɛ̃.fiʁ.mjɛʁ] — 간호사"
+        },
+        {
+          "bolds": [
+            "ordonnance"
+          ],
+          "ko": "처방전",
+          "raw": "ordonnance [ɔʁ.dɔ.nɑ̃s] — 처방전"
+        },
+        {
+          "bolds": [
+            "médicament"
+          ],
+          "ko": "약",
+          "raw": "médicament [me.di.ka.mɑ̃] — 약"
+        },
+        {
+          "bolds": [
+            "comprimé"
+          ],
+          "ko": "알약",
+          "raw": "comprimé [kɔ̃.pʁi.me] — 알약"
+        },
+        {
+          "bolds": [
+            "sirop"
+          ],
+          "ko": "시럽",
+          "raw": "sirop [si.ʁo] — 시럽"
+        },
+        {
+          "bolds": [
+            "pommade"
+          ],
+          "ko": "연고",
+          "raw": "pommade [pɔ.mad] — 연고"
+        },
+        {
+          "bolds": [
+            "consultation"
+          ],
+          "ko": "진료",
+          "raw": "consultation [kɔ̃.syl.ta.sjɔ̃] — 진료"
+        },
+        {
+          "bolds": [
+            "rendez-vous"
+          ],
+          "ko": "예약",
+          "raw": "rendez-vous [ʁɑ̃.de.vu] — 예약"
+        },
+        {
+          "bolds": [
+            "salle d'attente"
+          ],
+          "ko": "대기실",
+          "raw": "salle d'attente [sal da.tɑ̃t] — 대기실"
+        },
+        {
+          "bolds": [
+            "assurance maladie"
+          ],
+          "ko": "건강보험",
+          "raw": "assurance maladie [a.sy.ʁɑ̃s ma.la.di] — 건강보험"
+        }
+      ]
+    },
+    {
+      "audio_id": "ae753706-f069-41b6-895b-a7928286d5d8",
+      "stem": "vocab_sante_04",
+      "items": []
+    }
+  ],
+  "loisirs": [
+    {
+      "audio_id": "c2076764-2057-4807-b7bb-b4d031ea06fa",
+      "stem": "vocab_loisirs_01",
+      "items": [
+        {
+          "bolds": [
+            "football"
+          ],
+          "ko": "축구",
+          "raw": "football [fut.bol] — 축구"
+        },
+        {
+          "bolds": [
+            "basket"
+          ],
+          "ko": "농구",
+          "raw": "basket [bas.kɛt] — 농구"
+        },
+        {
+          "bolds": [
+            "tennis"
+          ],
+          "ko": "테니스",
+          "raw": "tennis [te.nis] — 테니스"
+        },
+        {
+          "bolds": [
+            "volley"
+          ],
+          "ko": "배구",
+          "raw": "volley [vɔ.lɛ] — 배구"
+        },
+        {
+          "bolds": [
+            "natation"
+          ],
+          "ko": "수영",
+          "raw": "natation [na.ta.sjɔ̃] — 수영"
+        },
+        {
+          "bolds": [
+            "course à pied"
+          ],
+          "ko": "달리기",
+          "raw": "course à pied [kuʁs a pje] — 달리기"
+        },
+        {
+          "bolds": [
+            "vélo"
+          ],
+          "ko": "자전거",
+          "raw": "vélo [ve.lo] — 자전거"
+        },
+        {
+          "bolds": [
+            "randonnée"
+          ],
+          "ko": "하이킹",
+          "raw": "randonnée [ʁɑ̃.dɔ.ne] — 하이킹"
+        },
+        {
+          "bolds": [
+            "ski"
+          ],
+          "ko": "스키",
+          "raw": "ski [ski] — 스키"
+        },
+        {
+          "bolds": [
+            "yoga"
+          ],
+          "ko": "요가",
+          "raw": "yoga [jɔ.ɡa] — 요가"
+        },
+        {
+          "bolds": [
+            "boxe"
+          ],
+          "ko": "권투",
+          "raw": "boxe [bɔks] — 권투"
+        },
+        {
+          "bolds": [
+            "gymnastique"
+          ],
+          "ko": "체조",
+          "raw": "gymnastique [ʒim.nas.tik] — 체조"
+        },
+        {
+          "bolds": [
+            "golf"
+          ],
+          "ko": "골프",
+          "raw": "golf [ɡɔlf] — 골프"
+        },
+        {
+          "bolds": [
+            "rugby"
+          ],
+          "ko": "럭비",
+          "raw": "rugby [ʁyɡ.bi] — 럭비"
+        }
+      ]
+    },
+    {
+      "audio_id": "5e1a40c8-471d-42aa-a8ce-bdd46d43a081",
+      "stem": "vocab_loisirs_02",
+      "items": [
+        {
+          "bolds": [
+            "regarder des films"
+          ],
+          "ko": "영화 보다",
+          "raw": "regarder des films [ʁə.ɡaʁ.de de film] — 영화 보다"
+        },
+        {
+          "bolds": [
+            "dessiner"
+          ],
+          "ko": "그림 그리다",
+          "raw": "dessiner [de.si.ne] — 그림 그리다"
+        },
+        {
+          "bolds": [
+            "peindre"
+          ],
+          "ko": "페인팅하다",
+          "raw": "peindre [pɛ̃dʁ] — 페인팅하다"
+        },
+        {
+          "bolds": [
+            "voyager"
+          ],
+          "ko": "여행하다",
+          "raw": "voyager [vwa.ja.ʒe] — 여행하다"
+        },
+        {
+          "bolds": [
+            "danser"
+          ],
+          "ko": "춤추다",
+          "raw": "danser [dɑ̃.se] — 춤추다"
+        },
+        {
+          "bolds": [
+            "lire"
+          ],
+          "ko": "읽다",
+          "raw": "lire [liʁ] — 읽다"
+        },
+        {
+          "bolds": [
+            "écouter de la musique"
+          ],
+          "ko": "음악 듣다",
+          "raw": "écouter de la musique [e.ku.te də la my.zik] — 음악 듣다"
+        },
+        {
+          "bolds": [
+            "jouer aux jeux vidéo"
+          ],
+          "ko": "게임하다",
+          "raw": "jouer aux jeux vidéo [ʒwe o ʒø vi.de.o] — 게임하다"
+        },
+        {
+          "bolds": [
+            "se promener"
+          ],
+          "ko": "산책하다",
+          "raw": "se promener [sə pʁɔm.ne] — 산책하다"
+        },
+        {
+          "bolds": [
+            "cuisiner"
+          ],
+          "ko": "요리하다",
+          "raw": "cuisiner [kɥi.zi.ne] — 요리하다"
+        }
+      ]
+    },
+    {
+      "audio_id": "4082e07e-0406-4b56-87fc-4ac1c7490ef2",
+      "stem": "vocab_loisirs_03",
+      "items": [
+        {
+          "bolds": [
+            "piano"
+          ],
+          "ko": "피아노",
+          "raw": "piano [pja.no] — 피아노"
+        },
+        {
+          "bolds": [
+            "guitare"
+          ],
+          "ko": "기타",
+          "raw": "guitare [ɡi.taʁ] — 기타"
+        },
+        {
+          "bolds": [
+            "violon"
+          ],
+          "ko": "바이올린",
+          "raw": "violon [vjɔ.lɔ̃] — 바이올린"
+        },
+        {
+          "bolds": [
+            "violoncelle"
+          ],
+          "ko": "첼로",
+          "raw": "violoncelle [vjɔ.lɔ̃.sɛl] — 첼로"
+        },
+        {
+          "bolds": [
+            "saxophone"
+          ],
+          "ko": "색소폰",
+          "raw": "saxophone [sak.sɔ.fɔn] — 색소폰"
+        },
+        {
+          "bolds": [
+            "trompette"
+          ],
+          "ko": "트럼펫",
+          "raw": "trompette [tʁɔ̃.pɛt] — 트럼펫"
+        },
+        {
+          "bolds": [
+            "flûte"
+          ],
+          "ko": "플루트",
+          "raw": "flûte [flyt] — 플루트"
+        },
+        {
+          "bolds": [
+            "batterie"
+          ],
+          "ko": "드럼",
+          "raw": "batterie [bat.ʁi] — 드럼"
+        }
+      ]
+    },
+    {
+      "audio_id": "41bf7d30-7af6-4a57-90df-679171c0d30f",
+      "stem": "vocab_loisirs_04",
+      "items": [
+        {
+          "bolds": [
+            "tous les jours"
+          ],
+          "ko": "매일",
+          "raw": "tous les jours [tu le ʒuʁ] — 매일"
+        },
+        {
+          "bolds": [
+            "une fois par semaine"
+          ],
+          "ko": "주 1회",
+          "raw": "une fois par semaine [yn fwa paʁ sə.mɛn] — 주 1회"
+        },
+        {
+          "bolds": [
+            "souvent"
+          ],
+          "ko": "자주",
+          "raw": "souvent [su.vɑ̃] — 자주"
+        },
+        {
+          "bolds": [
+            "rarement"
+          ],
+          "ko": "드물게",
+          "raw": "rarement [ʁaʁ.mɑ̃] — 드물게"
+        },
+        {
+          "bolds": [
+            "jamais"
+          ],
+          "ko": "절대로 (안)",
+          "raw": "jamais [ʒa.mɛ] — 절대로 (안)"
+        },
+        {
+          "bolds": [
+            "parfois"
+          ],
+          "ko": "가끔",
+          "raw": "parfois [paʁ.fwa] — 가끔"
+        }
+      ]
+    },
+    {
+      "audio_id": "0fc65324-e1fb-46b7-ab3a-a91d90ac552f",
+      "stem": "vocab_loisirs_05",
+      "items": []
+    }
+  ],
+  "nombres": [
+    {
+      "audio_id": "d983386e-b346-4775-af4d-bec82f85066f",
+      "stem": "vocab_nombres_01",
+      "items": [
+        {
+          "bolds": [
+            "zéro"
+          ],
+          "ko": "0",
+          "raw": "zéro [ze.ʁo] — 0"
+        },
+        {
+          "bolds": [
+            "un",
+            "une"
+          ],
+          "ko": "1",
+          "raw": "un / une [ɛ̃ / yn] — 1"
+        },
+        {
+          "bolds": [
+            "deux"
+          ],
+          "ko": "2",
+          "raw": "deux [dø] — 2"
+        },
+        {
+          "bolds": [
+            "trois"
+          ],
+          "ko": "3",
+          "raw": "trois [tʁwa] — 3"
+        },
+        {
+          "bolds": [
+            "quatre"
+          ],
+          "ko": "4",
+          "raw": "quatre [katʁ] — 4"
+        },
+        {
+          "bolds": [
+            "cinq"
+          ],
+          "ko": "5",
+          "raw": "cinq [sɛ̃k] — 5"
+        },
+        {
+          "bolds": [
+            "six"
+          ],
+          "ko": "6",
+          "raw": "six [sis] — 6"
+        },
+        {
+          "bolds": [
+            "sept"
+          ],
+          "ko": "7",
+          "raw": "sept [sɛt] — 7"
+        },
+        {
+          "bolds": [
+            "huit"
+          ],
+          "ko": "8",
+          "raw": "huit [ɥit] — 8"
+        },
+        {
+          "bolds": [
+            "neuf"
+          ],
+          "ko": "9",
+          "raw": "neuf [nœf] — 9"
+        },
+        {
+          "bolds": [
+            "dix"
+          ],
+          "ko": "10",
+          "raw": "dix [dis] — 10"
+        }
+      ]
+    },
+    {
+      "audio_id": "4260010f-8689-4da6-a4c9-f6343e8a777a",
+      "stem": "vocab_nombres_02",
+      "items": [
+        {
+          "bolds": [
+            "onze"
+          ],
+          "ko": "11",
+          "raw": "onze [ɔ̃z] — 11"
+        },
+        {
+          "bolds": [
+            "douze"
+          ],
+          "ko": "12",
+          "raw": "douze [duz] — 12"
+        },
+        {
+          "bolds": [
+            "treize"
+          ],
+          "ko": "13",
+          "raw": "treize [tʁɛz] — 13"
+        },
+        {
+          "bolds": [
+            "quatorze"
+          ],
+          "ko": "14",
+          "raw": "quatorze [ka.tɔʁz] — 14"
+        },
+        {
+          "bolds": [
+            "quinze"
+          ],
+          "ko": "15",
+          "raw": "quinze [kɛ̃z] — 15"
+        },
+        {
+          "bolds": [
+            "seize"
+          ],
+          "ko": "16",
+          "raw": "seize [sɛz] — 16"
+        },
+        {
+          "bolds": [
+            "dix-sept"
+          ],
+          "ko": "17",
+          "raw": "dix-sept [di.sɛt] — 17"
+        },
+        {
+          "bolds": [
+            "dix-huit"
+          ],
+          "ko": "18",
+          "raw": "dix-huit [di.zɥit] — 18"
+        },
+        {
+          "bolds": [
+            "dix-neuf"
+          ],
+          "ko": "19",
+          "raw": "dix-neuf [diz.nœf] — 19"
+        },
+        {
+          "bolds": [
+            "vingt"
+          ],
+          "ko": "20",
+          "raw": "vingt [vɛ̃] — 20"
+        }
+      ]
+    },
+    {
+      "audio_id": "7e2436ac-fc02-4371-9e87-fb802a618a72",
+      "stem": "vocab_nombres_03",
+      "items": [
+        {
+          "bolds": [
+            "trente"
+          ],
+          "ko": "30",
+          "raw": "trente [tʁɑ̃t] — 30"
+        },
+        {
+          "bolds": [
+            "quarante"
+          ],
+          "ko": "40",
+          "raw": "quarante [ka.ʁɑ̃t] — 40"
+        },
+        {
+          "bolds": [
+            "cinquante"
+          ],
+          "ko": "50",
+          "raw": "cinquante [sɛ̃.kɑ̃t] — 50"
+        },
+        {
+          "bolds": [
+            "soixante"
+          ],
+          "ko": "60",
+          "raw": "soixante [swa.sɑ̃t] — 60"
+        },
+        {
+          "bolds": [
+            "soixante-dix"
+          ],
+          "ko": "70 (60+10)",
+          "raw": "soixante-dix [swa.sɑ̃t.dis] — 70 (60+10)"
+        },
+        {
+          "bolds": [
+            "quatre-vingts"
+          ],
+          "ko": "80 (4×20)",
+          "raw": "quatre-vingts [katʁ.vɛ̃] — 80 (4×20)"
+        },
+        {
+          "bolds": [
+            "quatre-vingt-dix"
+          ],
+          "ko": "90 (4×20+10)",
+          "raw": "quatre-vingt-dix [katʁ.vɛ̃.dis] — 90 (4×20+10)"
+        },
+        {
+          "bolds": [
+            "cent"
+          ],
+          "ko": "100",
+          "raw": "cent [sɑ̃] — 100"
+        },
+        {
+          "bolds": [
+            "mille"
+          ],
+          "ko": "1 000",
+          "raw": "mille [mil] — 1 000"
+        },
+        {
+          "bolds": [
+            "un million"
+          ],
+          "ko": "백만",
+          "raw": "un million [ɛ̃ mi.ljɔ̃] — 백만"
+        }
+      ]
+    },
+    {
+      "audio_id": "bf84b530-a7d9-44da-8106-5ee853a01654",
+      "stem": "vocab_nombres_04",
+      "items": [
+        {
+          "bolds": [
+            "premier",
+            "première"
+          ],
+          "ko": "첫 번째",
+          "raw": "premier / première [pʁə.mje / pʁə.mjɛʁ] — 첫 번째"
+        },
+        {
+          "bolds": [
+            "deuxième"
+          ],
+          "ko": "두 번째 (남녀 동일)",
+          "raw": "deuxième [dø.zjɛm] — 두 번째 (남녀 동일)"
+        },
+        {
+          "bolds": [
+            "troisième"
+          ],
+          "ko": "세 번째",
+          "raw": "troisième [tʁwa.zjɛm] — 세 번째"
+        },
+        {
+          "bolds": [
+            "quatrième"
+          ],
+          "ko": "네 번째",
+          "raw": "quatrième [ka.tʁi.jɛm] — 네 번째"
+        },
+        {
+          "bolds": [
+            "cinquième"
+          ],
+          "ko": "다섯 번째",
+          "raw": "cinquième [sɛ̃.kjɛm] — 다섯 번째"
+        },
+        {
+          "bolds": [
+            "dixième"
+          ],
+          "ko": "열 번째",
+          "raw": "dixième [di.zjɛm] — 열 번째"
+        },
+        {
+          "bolds": [
+            "dernier",
+            "dernière"
+          ],
+          "ko": "마지막",
+          "raw": "dernier / dernière [dɛʁ.nje / dɛʁ.njɛʁ] — 마지막"
+        }
+      ]
+    },
+    {
+      "audio_id": "436258db-01ee-44c0-be61-89c2cd025a19",
+      "stem": "vocab_nombres_05",
+      "items": []
+    }
+  ],
+  "heure": [
+    {
+      "audio_id": "024085be-8399-4efb-8017-83688f7a9d53",
+      "stem": "vocab_heure_01",
+      "items": [
+        {
+          "bolds": [
+            "Quelle heure est-il ?"
+          ],
+          "ko": "몇 시예요?",
+          "raw": "Quelle heure est-il ? [kɛ.lœʁ ɛ.til] — 몇 시예요?"
+        },
+        {
+          "bolds": [
+            "Il est quelle heure ?"
+          ],
+          "ko": "몇 시예요? (구어)",
+          "raw": "Il est quelle heure ? [il ɛ kɛ.lœʁ] — 몇 시예요? (구어)"
+        },
+        {
+          "bolds": [
+            "Il est une heure"
+          ],
+          "ko": "1시",
+          "raw": "Il est une heure [il ɛ.ty.nœʁ] — 1시"
+        },
+        {
+          "bolds": [
+            "Il est deux heures"
+          ],
+          "ko": "2시",
+          "raw": "Il est deux heures [il ɛ də.zœʁ] — 2시"
+        },
+        {
+          "bolds": [
+            "Il est midi"
+          ],
+          "ko": "정오",
+          "raw": "Il est midi [il ɛ mi.di] — 정오"
+        },
+        {
+          "bolds": [
+            "Il est minuit"
+          ],
+          "ko": "자정",
+          "raw": "Il est minuit [il ɛ mi.nɥi] — 자정"
+        },
+        {
+          "bolds": [
+            "À quelle heure ?"
+          ],
+          "ko": "몇 시에?",
+          "raw": "À quelle heure ? [a kɛ.lœʁ] — 몇 시에?"
+        }
+      ]
+    },
+    {
+      "audio_id": "52214779-fe48-4e19-bc20-80e6eb6e701f",
+      "stem": "vocab_heure_02",
+      "items": [
+        {
+          "bolds": [
+            "et quart"
+          ],
+          "ko": "15분 (정시 + 15)",
+          "raw": "et quart [e kaʁ] — 15분 (정시 + 15)"
+        },
+        {
+          "bolds": [
+            "et demie"
+          ],
+          "ko": "30분",
+          "raw": "et demie [e də.mi] — 30분"
+        },
+        {
+          "bolds": [
+            "moins le quart"
+          ],
+          "ko": "다음 시 15분 전",
+          "raw": "moins le quart [mwɛ̃ lə kaʁ] — 다음 시 15분 전"
+        },
+        {
+          "bolds": [
+            "du matin"
+          ],
+          "ko": "오전",
+          "raw": "du matin [dy ma.tɛ̃] — 오전"
+        },
+        {
+          "bolds": [
+            "de l'après-midi"
+          ],
+          "ko": "오후",
+          "raw": "de l'après-midi [də la.pʁɛ.mi.di] — 오후"
+        },
+        {
+          "bolds": [
+            "du soir"
+          ],
+          "ko": "저녁",
+          "raw": "du soir [dy swaʁ] — 저녁"
+        }
+      ]
+    },
+    {
+      "audio_id": "b03ec444-6e9f-43c3-b9b6-809ddc54abea",
+      "stem": "vocab_heure_03",
+      "items": [
+        {
+          "bolds": [
+            "aube"
+          ],
+          "ko": "새벽",
+          "raw": "aube [ob] — 새벽"
+        },
+        {
+          "bolds": [
+            "matin"
+          ],
+          "ko": "아침·오전",
+          "raw": "matin [ma.tɛ̃] — 아침·오전"
+        },
+        {
+          "bolds": [
+            "matinée"
+          ],
+          "ko": "오전 (시간대 전체)",
+          "raw": "matinée [ma.ti.ne] — 오전 (시간대 전체)"
+        },
+        {
+          "bolds": [
+            "midi"
+          ],
+          "ko": "정오",
+          "raw": "midi [mi.di] — 정오"
+        },
+        {
+          "bolds": [
+            "après-midi"
+          ],
+          "ko": "오후",
+          "raw": "après-midi [a.pʁɛ.mi.di] — 오후"
+        },
+        {
+          "bolds": [
+            "soir"
+          ],
+          "ko": "저녁",
+          "raw": "soir [swaʁ] — 저녁"
+        },
+        {
+          "bolds": [
+            "soirée"
+          ],
+          "ko": "저녁 (시간대 전체)",
+          "raw": "soirée [swa.ʁe] — 저녁 (시간대 전체)"
+        },
+        {
+          "bolds": [
+            "nuit"
+          ],
+          "ko": "밤",
+          "raw": "nuit [nɥi] — 밤"
+        },
+        {
+          "bolds": [
+            "minuit"
+          ],
+          "ko": "자정",
+          "raw": "minuit [mi.nɥi] — 자정"
+        }
+      ]
+    },
+    {
+      "audio_id": "c5b25d34-fe62-44cf-bd74-6a062d7c873f",
+      "stem": "vocab_heure_04",
+      "items": [
+        {
+          "bolds": [
+            "pendant + 기간"
+          ],
+          "ko": "~동안",
+          "raw": "pendant + 기간 [pɑ̃.dɑ̃] — ~동안"
+        },
+        {
+          "bolds": [
+            "depuis + 시점"
+          ],
+          "ko": "~부터",
+          "raw": "depuis + 시점 [də.pɥi] — ~부터"
+        },
+        {
+          "bolds": [
+            "dans + 기간"
+          ],
+          "ko": "~후에",
+          "raw": "dans + 기간 [dɑ̃] — ~후에"
+        },
+        {
+          "bolds": [
+            "il y a + 기간"
+          ],
+          "ko": "~전에",
+          "raw": "il y a + 기간 [i.lja] — ~전에"
+        },
+        {
+          "bolds": [
+            "tous les jours"
+          ],
+          "ko": "매일",
+          "raw": "tous les jours [tu le ʒuʁ] — 매일"
+        },
+        {
+          "bolds": [
+            "toutes les semaines"
+          ],
+          "ko": "매주",
+          "raw": "toutes les semaines [tut le sə.mɛn] — 매주"
+        },
+        {
+          "bolds": [
+            "une fois par jour"
+          ],
+          "ko": "하루 1회",
+          "raw": "une fois par jour [yn fwa paʁ ʒuʁ] — 하루 1회"
+        },
+        {
+          "bolds": [
+            "deux fois par semaine"
+          ],
+          "ko": "주 2회",
+          "raw": "deux fois par semaine [dø fwa paʁ sə.mɛn] — 주 2회"
+        },
+        {
+          "bolds": [
+            "toujours"
+          ],
+          "ko": "항상",
+          "raw": "toujours [tu.ʒuʁ] — 항상"
+        },
+        {
+          "bolds": [
+            "maintenant"
+          ],
+          "ko": "지금",
+          "raw": "maintenant [mɛ̃t.nɑ̃] — 지금"
+        }
+      ]
+    },
+    {
+      "audio_id": "c22e97de-36d5-4f9b-ac74-7927b1967820",
+      "stem": "vocab_heure_05",
+      "items": []
+    }
+  ],
+  "verbes": [
+    {
+      "audio_id": "16b3975f-f007-451f-9877-c7ea416aa8dd",
+      "stem": "vocab_verbes_01",
+      "items": [
+        {
+          "bolds": [
+            "être"
+          ],
+          "ko": "이다·있다",
+          "raw": "être [ɛtʁ] — 이다·있다"
+        },
+        {
+          "bolds": [
+            "avoir"
+          ],
+          "ko": "가지다",
+          "raw": "avoir [a.vwaʁ] — 가지다"
+        },
+        {
+          "bolds": [
+            "faire"
+          ],
+          "ko": "하다",
+          "raw": "faire [fɛʁ] — 하다"
+        }
+      ]
+    },
+    {
+      "audio_id": "5179bdbc-032f-435c-a474-e4418dec210b",
+      "stem": "vocab_verbes_02",
+      "items": [
+        {
+          "bolds": [
+            "aller"
+          ],
+          "ko": "가다",
+          "raw": "aller [a.le] — 가다"
+        },
+        {
+          "bolds": [
+            "venir"
+          ],
+          "ko": "오다",
+          "raw": "venir [və.niʁ] — 오다"
+        },
+        {
+          "bolds": [
+            "partir"
+          ],
+          "ko": "떠나다",
+          "raw": "partir [paʁ.tiʁ] — 떠나다"
+        },
+        {
+          "bolds": [
+            "arriver"
+          ],
+          "ko": "도착하다",
+          "raw": "arriver [a.ʁi.ve] — 도착하다"
+        },
+        {
+          "bolds": [
+            "rentrer"
+          ],
+          "ko": "돌아오다",
+          "raw": "rentrer [ʁɑ̃.tʁe] — 돌아오다"
+        },
+        {
+          "bolds": [
+            "monter"
+          ],
+          "ko": "오르다",
+          "raw": "monter [mɔ̃.te] — 오르다"
+        },
+        {
+          "bolds": [
+            "descendre"
+          ],
+          "ko": "내려가다",
+          "raw": "descendre [de.sɑ̃dʁ] — 내려가다"
+        }
+      ]
+    },
+    {
+      "audio_id": "cee8c9e8-9259-43ba-b7df-ec9189cf8662",
+      "stem": "vocab_verbes_03",
+      "items": [
+        {
+          "bolds": [
+            "pouvoir"
+          ],
+          "ko": "~할 수 있다",
+          "raw": "pouvoir [pu.vwaʁ] — ~할 수 있다"
+        },
+        {
+          "bolds": [
+            "vouloir"
+          ],
+          "ko": "~하고 싶다",
+          "raw": "vouloir [vu.lwaʁ] — ~하고 싶다"
+        },
+        {
+          "bolds": [
+            "devoir"
+          ],
+          "ko": "~해야 한다",
+          "raw": "devoir [də.vwaʁ] — ~해야 한다"
+        },
+        {
+          "bolds": [
+            "savoir"
+          ],
+          "ko": "알다 (지식·방법)",
+          "raw": "savoir [sa.vwaʁ] — 알다 (지식·방법)"
+        },
+        {
+          "bolds": [
+            "connaître"
+          ],
+          "ko": "알다 (사람·장소)",
+          "raw": "connaître [kɔ.nɛtʁ] — 알다 (사람·장소)"
+        }
+      ]
+    },
+    {
+      "audio_id": "0821d450-b5dc-41ba-886a-6d7d6490cc62",
+      "stem": "vocab_verbes_04",
+      "items": [
+        {
+          "bolds": [
+            "parler"
+          ],
+          "ko": "말하다",
+          "raw": "parler [paʁ.le] — 말하다"
+        },
+        {
+          "bolds": [
+            "écouter"
+          ],
+          "ko": "듣다",
+          "raw": "écouter [e.ku.te] — 듣다"
+        },
+        {
+          "bolds": [
+            "regarder"
+          ],
+          "ko": "보다",
+          "raw": "regarder [ʁə.ɡaʁ.de] — 보다"
+        },
+        {
+          "bolds": [
+            "lire"
+          ],
+          "ko": "읽다",
+          "raw": "lire [liʁ] — 읽다"
+        },
+        {
+          "bolds": [
+            "écrire"
+          ],
+          "ko": "쓰다",
+          "raw": "écrire [e.kʁiʁ] — 쓰다"
+        },
+        {
+          "bolds": [
+            "manger"
+          ],
+          "ko": "먹다",
+          "raw": "manger [mɑ̃.ʒe] — 먹다"
+        },
+        {
+          "bolds": [
+            "boire"
+          ],
+          "ko": "마시다",
+          "raw": "boire [bwaʁ] — 마시다"
+        },
+        {
+          "bolds": [
+            "dormir"
+          ],
+          "ko": "자다",
+          "raw": "dormir [dɔʁ.miʁ] — 자다"
+        },
+        {
+          "bolds": [
+            "travailler"
+          ],
+          "ko": "일하다",
+          "raw": "travailler [tʁa.va.je] — 일하다"
+        },
+        {
+          "bolds": [
+            "habiter"
+          ],
+          "ko": "살다",
+          "raw": "habiter [a.bi.te] — 살다"
+        },
+        {
+          "bolds": [
+            "aimer"
+          ],
+          "ko": "좋아하다·사랑하다",
+          "raw": "aimer [ɛ.me] — 좋아하다·사랑하다"
+        },
+        {
+          "bolds": [
+            "préférer"
+          ],
+          "ko": "더 좋아하다",
+          "raw": "préférer [pʁe.fe.ʁe] — 더 좋아하다"
+        },
+        {
+          "bolds": [
+            "acheter"
+          ],
+          "ko": "사다",
+          "raw": "acheter [aʃ.te] — 사다"
+        },
+        {
+          "bolds": [
+            "vendre"
+          ],
+          "ko": "팔다",
+          "raw": "vendre [vɑ̃dʁ] — 팔다"
+        },
+        {
+          "bolds": [
+            "donner"
+          ],
+          "ko": "주다",
+          "raw": "donner [dɔ.ne] — 주다"
+        },
+        {
+          "bolds": [
+            "prendre"
+          ],
+          "ko": "잡다·타다",
+          "raw": "prendre [pʁɑ̃dʁ] — 잡다·타다"
+        },
+        {
+          "bolds": [
+            "mettre"
+          ],
+          "ko": "놓다·입다",
+          "raw": "mettre [mɛtʁ] — 놓다·입다"
+        },
+        {
+          "bolds": [
+            "voir"
+          ],
+          "ko": "보다·만나다",
+          "raw": "voir [vwaʁ] — 보다·만나다"
+        },
+        {
+          "bolds": [
+            "penser"
+          ],
+          "ko": "생각하다",
+          "raw": "penser [pɑ̃.se] — 생각하다"
+        },
+        {
+          "bolds": [
+            "croire"
+          ],
+          "ko": "믿다",
+          "raw": "croire [kʁwaʁ] — 믿다"
+        }
+      ]
+    },
+    {
+      "audio_id": "9a452527-4523-44e3-9c01-48485d5f7722",
+      "stem": "vocab_verbes_05",
+      "items": []
+    }
+  ],
+  "adjectifs": [
+    {
+      "audio_id": "8ea489f7-e968-4864-ad08-e1fbd3844d6f",
+      "stem": "vocab_adjectifs_01",
+      "items": [
+        {
+          "bolds": [
+            "grand",
+            "grande"
+          ],
+          "ko": "큰",
+          "raw": "grand / grande [ɡʁɑ̃ / ɡʁɑ̃d] — 큰"
+        },
+        {
+          "bolds": [
+            "petit",
+            "petite"
+          ],
+          "ko": "작은",
+          "raw": "petit / petite [pə.ti / pə.tit] — 작은"
+        },
+        {
+          "bolds": [
+            "long",
+            "longue"
+          ],
+          "ko": "긴",
+          "raw": "long / longue [lɔ̃ / lɔ̃ɡ] — 긴"
+        },
+        {
+          "bolds": [
+            "court",
+            "courte"
+          ],
+          "ko": "짧은",
+          "raw": "court / courte [kuʁ / kuʁt] — 짧은"
+        },
+        {
+          "bolds": [
+            "haut",
+            "haute"
+          ],
+          "ko": "높은",
+          "raw": "haut / haute [o / ot] — 높은"
+        },
+        {
+          "bolds": [
+            "bas",
+            "basse"
+          ],
+          "ko": "낮은",
+          "raw": "bas / basse [ba / bas] — 낮은"
+        },
+        {
+          "bolds": [
+            "gros",
+            "grosse"
+          ],
+          "ko": "두꺼운·뚱뚱한",
+          "raw": "gros / grosse [ɡʁo / ɡʁos] — 두꺼운·뚱뚱한"
+        },
+        {
+          "bolds": [
+            "mince"
+          ],
+          "ko": "날씬한 (남녀 동일)",
+          "raw": "mince [mɛ̃s] — 날씬한 (남녀 동일)"
+        }
+      ]
+    },
+    {
+      "audio_id": "e55c58dd-3db1-4b71-b609-989d596e15fa",
+      "stem": "vocab_adjectifs_02",
+      "items": [
+        {
+          "bolds": [
+            "beau",
+            "belle"
+          ],
+          "ko": "아름다운",
+          "raw": "beau / belle [bo / bɛl] — 아름다운"
+        },
+        {
+          "bolds": [
+            "laid",
+            "laide"
+          ],
+          "ko": "못생긴",
+          "raw": "laid / laide [lɛ / lɛd] — 못생긴"
+        },
+        {
+          "bolds": [
+            "bon",
+            "bonne"
+          ],
+          "ko": "좋은",
+          "raw": "bon / bonne [bɔ̃ / bɔn] — 좋은"
+        },
+        {
+          "bolds": [
+            "mauvais",
+            "mauvaise"
+          ],
+          "ko": "나쁜",
+          "raw": "mauvais / mauvaise [mo.vɛ / mo.vɛz] — 나쁜"
+        },
+        {
+          "bolds": [
+            "chaud",
+            "chaude"
+          ],
+          "ko": "뜨거운",
+          "raw": "chaud / chaude [ʃo / ʃod] — 뜨거운"
+        },
+        {
+          "bolds": [
+            "froid",
+            "froide"
+          ],
+          "ko": "차가운",
+          "raw": "froid / froide [fʁwa / fʁwad] — 차가운"
+        },
+        {
+          "bolds": [
+            "rapide"
+          ],
+          "ko": "빠른 (남녀 동일)",
+          "raw": "rapide [ʁa.pid] — 빠른 (남녀 동일)"
+        },
+        {
+          "bolds": [
+            "lent",
+            "lente"
+          ],
+          "ko": "느린",
+          "raw": "lent / lente [lɑ̃ / lɑ̃t] — 느린"
+        },
+        {
+          "bolds": [
+            "fort",
+            "forte"
+          ],
+          "ko": "강한",
+          "raw": "fort / forte [fɔʁ / fɔʁt] — 강한"
+        },
+        {
+          "bolds": [
+            "faible"
+          ],
+          "ko": "약한 (남녀 동일)",
+          "raw": "faible [fɛbl] — 약한 (남녀 동일)"
+        },
+        {
+          "bolds": [
+            "propre"
+          ],
+          "ko": "깨끗한 (남녀 동일)",
+          "raw": "propre [pʁɔpʁ] — 깨끗한 (남녀 동일)"
+        },
+        {
+          "bolds": [
+            "sale"
+          ],
+          "ko": "더러운 (남녀 동일)",
+          "raw": "sale [sal] — 더러운 (남녀 동일)"
+        }
+      ]
+    },
+    {
+      "audio_id": "9d25286e-e53f-4d20-a0c7-2fe7049bd1da",
+      "stem": "vocab_adjectifs_03",
+      "items": [
+        {
+          "bolds": [
+            "sympa"
+          ],
+          "ko": "친근한 (남녀 동일)",
+          "raw": "sympa [sɛ̃.pa] — 친근한 (남녀 동일)"
+        },
+        {
+          "bolds": [
+            "gentil",
+            "gentille"
+          ],
+          "ko": "친절한",
+          "raw": "gentil / gentille [ʒɑ̃.ti / ʒɑ̃.tij] — 친절한"
+        },
+        {
+          "bolds": [
+            "timide"
+          ],
+          "ko": "수줍은 (남녀 동일)",
+          "raw": "timide [ti.mid] — 수줍은 (남녀 동일)"
+        },
+        {
+          "bolds": [
+            "courageux",
+            "courageuse"
+          ],
+          "ko": "용감한",
+          "raw": "courageux / courageuse [ku.ʁa.ʒø / ku.ʁa.ʒøz] — 용감한"
+        },
+        {
+          "bolds": [
+            "drôle"
+          ],
+          "ko": "웃긴 (남녀 동일)",
+          "raw": "drôle [dʁol] — 웃긴 (남녀 동일)"
+        },
+        {
+          "bolds": [
+            "sérieux",
+            "sérieuse"
+          ],
+          "ko": "진지한",
+          "raw": "sérieux / sérieuse [se.ʁjø / se.ʁjøz] — 진지한"
+        },
+        {
+          "bolds": [
+            "paresseux",
+            "paresseuse"
+          ],
+          "ko": "게으른",
+          "raw": "paresseux / paresseuse [pa.ʁɛ.sø / pa.ʁɛ.søz] — 게으른"
+        },
+        {
+          "bolds": [
+            "intelligent",
+            "intelligente"
+          ],
+          "ko": "똑똑한",
+          "raw": "intelligent / intelligente [ɛ̃.tɛ.li.ʒɑ̃ / ɛ̃.tɛ.li.ʒɑ̃t] — 똑똑한"
+        },
+        {
+          "bolds": [
+            "créatif",
+            "créative"
+          ],
+          "ko": "창의적인",
+          "raw": "créatif / créative [kʁe.a.tif / kʁe.a.tiv] — 창의적인"
+        },
+        {
+          "bolds": [
+            "calme"
+          ],
+          "ko": "차분한 (남녀 동일)",
+          "raw": "calme [kalm] — 차분한 (남녀 동일)"
+        }
+      ]
+    },
+    {
+      "audio_id": "3608e2d9-e72d-4585-a36b-b3f93fefa734",
+      "stem": "vocab_adjectifs_04",
+      "items": [
+        {
+          "bolds": [
+            "magnifique"
+          ],
+          "ko": "멋진·화려한",
+          "raw": "magnifique [ma.ɲi.fik] — 멋진·화려한"
+        },
+        {
+          "bolds": [
+            "formidable"
+          ],
+          "ko": "대단한",
+          "raw": "formidable [fɔʁ.mi.dabl] — 대단한"
+        },
+        {
+          "bolds": [
+            "délicieux",
+            "délicieuse"
+          ],
+          "ko": "맛있는",
+          "raw": "délicieux / délicieuse [de.li.sjø / de.li.sjøz] — 맛있는"
+        },
+        {
+          "bolds": [
+            "terrible"
+          ],
+          "ko": "끔찍한·대단한",
+          "raw": "terrible [te.ʁibl] — 끔찍한·대단한"
+        },
+        {
+          "bolds": [
+            "bizarre"
+          ],
+          "ko": "이상한",
+          "raw": "bizarre [bi.zaʁ] — 이상한"
+        },
+        {
+          "bolds": [
+            "intéressant",
+            "intéressante"
+          ],
+          "ko": "흥미로운",
+          "raw": "intéressant / intéressante [ɛ̃.te.ʁɛ.sɑ̃ / ɛ̃.te.ʁɛ.sɑ̃t] — 흥미로운"
+        },
+        {
+          "bolds": [
+            "ennuyeux",
+            "ennuyeuse"
+          ],
+          "ko": "지루한",
+          "raw": "ennuyeux / ennuyeuse [ɑ̃.nɥi.jø / ɑ̃.nɥi.jøz] — 지루한"
+        },
+        {
+          "bolds": [
+            "difficile"
+          ],
+          "ko": "어려운 (남녀 동일)",
+          "raw": "difficile [di.fi.sil] — 어려운 (남녀 동일)"
+        },
+        {
+          "bolds": [
+            "facile"
+          ],
+          "ko": "쉬운 (남녀 동일)",
+          "raw": "facile [fa.sil] — 쉬운 (남녀 동일)"
+        },
+        {
+          "bolds": [
+            "possible / impossible"
+          ],
+          "ko": "가능한·불가능한",
+          "raw": "possible / impossible [pɔ.sibl / ɛ̃.pɔ.sibl] — 가능한·불가능한"
+        },
+        {
+          "bolds": [
+            "nécessaire"
+          ],
+          "ko": "필요한 (남녀 동일)",
+          "raw": "nécessaire [ne.se.sɛʁ] — 필요한 (남녀 동일)"
+        }
+      ]
+    },
+    {
+      "audio_id": "1f099603-b548-4642-bbc4-253c2f70c097",
+      "stem": "vocab_adjectifs_05",
+      "items": []
+    }
+  ],
+  "expressions": []
+}

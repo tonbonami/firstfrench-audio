@@ -1,0 +1,97 @@
+# Vocabulaire — Le voyage (여행)
+# voices: Vocab=warm-mother
+
+[FR-Vocab] aéroport.
+<break time="0.5s"/>
+[FR-Vocab] vol.
+<break time="0.5s"/>
+[FR-Vocab] billet d'avion.
+<break time="0.5s"/>
+[FR-Vocab] passeport.
+<break time="0.5s"/>
+[FR-Vocab] valise.
+<break time="0.5s"/>
+[FR-Vocab] bagage à main.
+<break time="0.5s"/>
+[FR-Vocab] enregistrement.
+<break time="0.5s"/>
+[FR-Vocab] carte d'embarquement.
+<break time="0.5s"/>
+[FR-Vocab] douane.
+<break time="0.5s"/>
+[FR-Vocab] arrivée.
+<break time="0.5s"/>
+[FR-Vocab] départ.
+<break time="0.5s"/>
+[FR-Vocab] escale.
+<break time="0.5s"/>
+[FR-Vocab] retard.
+<break time="0.5s"/>
+[FR-Vocab] chambre.
+<break time="0.5s"/>
+[FR-Vocab] réservation.
+<break time="0.5s"/>
+[FR-Vocab] réception.
+<break time="0.5s"/>
+[FR-Vocab] petit déjeuner.
+<break time="0.5s"/>
+[FR-Vocab] clé.
+<break time="0.5s"/>
+[FR-Vocab] carte.
+<break time="0.5s"/>
+[FR-Vocab] ascenseur.
+<break time="0.5s"/>
+[FR-Vocab] train.
+<break time="0.5s"/>
+[FR-Vocab] métro.
+<break time="0.5s"/>
+[FR-Vocab] bus.
+<break time="0.5s"/>
+[FR-Vocab] taxi.
+<break time="0.5s"/>
+[FR-Vocab] aller simple.
+<break time="0.5s"/>
+[FR-Vocab] aller-retour.
+<break time="0.5s"/>
+[FR-Vocab] quai.
+<break time="0.5s"/>
+[FR-Vocab] correspondance.
+<break time="0.5s"/>
+[FR-Vocab] arrêt.
+<break time="0.5s"/>
+[FR-Vocab] voyage.
+<break time="0.5s"/>
+[FR-Vocab] touriste.
+<break time="0.5s"/>
+[FR-Vocab] guide.
+<break time="0.5s"/>
+[FR-Vocab] monument.
+<break time="0.5s"/>
+[FR-Vocab] musée.
+<break time="0.5s"/>
+[FR-Vocab] plage.
+<break time="0.5s"/>
+[FR-Vocab] montagne.
+<break time="0.5s"/>
+<break time="2.0s"/>
+
+[FR-Vocab] Où est la station de métro la plus proche ?
+<break time="1.0s"/>
+[FR-Vocab] Vous avez une chambre pour deux personnes ?
+<break time="1.0s"/>
+[FR-Vocab] Je voudrais un billet pour Paris, s'il vous plaît.
+<break time="1.0s"/>
+[FR-Vocab] Le vol est à l'heure ?
+<break time="1.0s"/>
+[FR-Vocab] C'est combien pour une nuit ?
+<break time="1.0s"/>
+[FR-Vocab] Pouvez-vous recommander un bon restaurant ?
+<break time="1.0s"/>
+[FR-Vocab] Je suis perdu. Pouvez-vous m'aider ?
+<break time="1.0s"/>
+[FR-Vocab] J'ai perdu mon passeport.
+<break time="1.0s"/>
+[FR-Vocab] Le vol est en retard.
+<break time="1.0s"/>
+[FR-Vocab] Pouvez-vous répéter ?
+<break time="1.0s"/>

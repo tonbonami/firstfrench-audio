@@ -1,0 +1,107 @@
+# Vocabulaire — Les pays et les nationalités (나라·국적)
+# voices: Vocab=warm-mother
+
+[FR-Vocab] Corée du Sud.
+<break time="0.5s"/>
+[FR-Vocab] France.
+<break time="0.5s"/>
+[FR-Vocab] Japon.
+<break time="0.5s"/>
+[FR-Vocab] Chine.
+<break time="0.5s"/>
+[FR-Vocab] États-Unis.
+<break time="0.5s"/>
+[FR-Vocab] Royaume-Uni.
+<break time="0.5s"/>
+[FR-Vocab] Allemagne.
+<break time="0.5s"/>
+[FR-Vocab] Italie.
+<break time="0.5s"/>
+[FR-Vocab] Espagne.
+<break time="0.5s"/>
+[FR-Vocab] Portugal.
+<break time="0.5s"/>
+[FR-Vocab] Brésil.
+<break time="0.5s"/>
+[FR-Vocab] Russie.
+<break time="0.5s"/>
+[FR-Vocab] Canada.
+<break time="0.5s"/>
+[FR-Vocab] Belgique.
+<break time="0.5s"/>
+[FR-Vocab] Suisse.
+<break time="0.5s"/>
+[FR-Vocab] coréen.
+<break time="0.5s"/>
+[FR-Vocab] coréenne.
+<break time="0.5s"/>
+[FR-Vocab] français.
+<break time="0.5s"/>
+[FR-Vocab] française.
+<break time="0.5s"/>
+[FR-Vocab] japonais.
+<break time="0.5s"/>
+[FR-Vocab] japonaise.
+<break time="0.5s"/>
+[FR-Vocab] chinois.
+<break time="0.5s"/>
+[FR-Vocab] chinoise.
+<break time="0.5s"/>
+[FR-Vocab] américain.
+<break time="0.5s"/>
+[FR-Vocab] américaine.
+<break time="0.5s"/>
+[FR-Vocab] britannique.
+<break time="0.5s"/>
+[FR-Vocab] allemand.
+<break time="0.5s"/>
+[FR-Vocab] allemande.
+<break time="0.5s"/>
+[FR-Vocab] italien.
+<break time="0.5s"/>
+[FR-Vocab] italienne.
+<break time="0.5s"/>
+[FR-Vocab] espagnol.
+<break time="0.5s"/>
+[FR-Vocab] espagnole.
+<break time="0.5s"/>
+[FR-Vocab] belge.
+<break time="0.5s"/>
+[FR-Vocab] suisse.
+<break time="0.5s"/>
+[FR-Vocab] russe.
+<break time="0.5s"/>
+[FR-Vocab] Europe.
+<break time="0.5s"/>
+[FR-Vocab] Asie.
+<break time="0.5s"/>
+[FR-Vocab] Afrique.
+<break time="0.5s"/>
+[FR-Vocab] Amérique du Nord.
+<break time="0.5s"/>
+[FR-Vocab] Amérique du Sud.
+<break time="0.5s"/>
+[FR-Vocab] Océanie.
+<break time="0.5s"/>
+<break time="2.0s"/>
+
+[FR-Vocab] Je suis coréen.
+<break time="1.0s"/>
+[FR-Vocab] D'où viens-tu ?
+<break time="1.0s"/>
+[FR-Vocab] Je viens de Corée.
+<break time="1.0s"/>
+[FR-Vocab] Il est de nationalité française.
+<break time="1.0s"/>
+[FR-Vocab] Quelle est ta nationalité ?
+<break time="1.0s"/>
+[FR-Vocab] Je suis né en Corée mais je vis en France.
+<break time="1.0s"/>
+[FR-Vocab] Je suis allé au Japon.
+<break time="1.0s"/>
+[FR-Vocab] J'habite aux États-Unis.
+<break time="1.0s"/>
+[FR-Vocab] Elle est italienne.
+<break time="1.0s"/>
+[FR-Vocab] De quel pays venez-vous ?
+<break time="1.0s"/>

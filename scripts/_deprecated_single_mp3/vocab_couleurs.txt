@@ -1,0 +1,87 @@
+# Vocabulaire — Les Couleurs (색깔)
+# voices: Vocab=warm-mother
+
+[FR-Vocab] rouge.
+<break time="0.5s"/>
+[FR-Vocab] bleu.
+<break time="0.5s"/>
+[FR-Vocab] bleue.
+<break time="0.5s"/>
+[FR-Vocab] vert.
+<break time="0.5s"/>
+[FR-Vocab] verte.
+<break time="0.5s"/>
+[FR-Vocab] jaune.
+<break time="0.5s"/>
+[FR-Vocab] noir.
+<break time="0.5s"/>
+[FR-Vocab] noire.
+<break time="0.5s"/>
+[FR-Vocab] blanc.
+<break time="0.5s"/>
+[FR-Vocab] blanche.
+<break time="0.5s"/>
+[FR-Vocab] gris.
+<break time="0.5s"/>
+[FR-Vocab] grise.
+<break time="0.5s"/>
+[FR-Vocab] rose.
+<break time="0.5s"/>
+[FR-Vocab] orange.
+<break time="0.5s"/>
+[FR-Vocab] violet.
+<break time="0.5s"/>
+[FR-Vocab] violette.
+<break time="0.5s"/>
+[FR-Vocab] marron.
+<break time="0.5s"/>
+[FR-Vocab] beige.
+<break time="0.5s"/>
+[FR-Vocab] turquoise.
+<break time="0.5s"/>
+[FR-Vocab] doré.
+<break time="0.5s"/>
+[FR-Vocab] dorée.
+<break time="0.5s"/>
+[FR-Vocab] argenté.
+<break time="0.5s"/>
+[FR-Vocab] argentée.
+<break time="0.5s"/>
+[FR-Vocab] clair.
+<break time="0.5s"/>
+[FR-Vocab] claire.
+<break time="0.5s"/>
+[FR-Vocab] foncé.
+<break time="0.5s"/>
+[FR-Vocab] foncée.
+<break time="0.5s"/>
+[FR-Vocab] vif.
+<break time="0.5s"/>
+[FR-Vocab] vive.
+<break time="0.5s"/>
+[FR-Vocab] pâle.
+<break time="0.5s"/>
+[FR-Vocab] couleur.
+<break time="0.5s"/>
+<break time="2.0s"/>
+
+[FR-Vocab] C'est une voiture rouge.
+<break time="1.0s"/>
+[FR-Vocab] Elle porte une robe noire.
+<break time="1.0s"/>
+[FR-Vocab] Ma couleur préférée, c'est le bleu.
+<break time="1.0s"/>
+[FR-Vocab] Le ciel est gris.
+<break time="1.0s"/>
+[FR-Vocab] Il a les cheveux marron.
+<break time="1.0s"/>
+[FR-Vocab] Une chemise blanche et un pantalon bleu.
+<break time="1.0s"/>
+[FR-Vocab] Le feu est vert.
+<break time="1.0s"/>
+[FR-Vocab] Vous aimez le rose ?
+<break time="1.0s"/>
+[FR-Vocab] Je veux acheter un sac jaune.
+<break time="1.0s"/>
+[FR-Vocab] Je préfère les couleurs claires aux couleurs foncées.
+<break time="1.0s"/>

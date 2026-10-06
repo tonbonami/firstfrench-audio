@@ -1,0 +1,73 @@
+# Vocabulaire — Profession (직업)
+# voices: Vocab=warm-mother
+
+[FR-Vocab] médecin.
+<break time="0.5s"/>
+[FR-Vocab] dentiste.
+<break time="0.5s"/>
+[FR-Vocab] infirmier.
+<break time="0.5s"/>
+[FR-Vocab] infirmière.
+<break time="0.5s"/>
+[FR-Vocab] avocat.
+<break time="0.5s"/>
+[FR-Vocab] avocate.
+<break time="0.5s"/>
+[FR-Vocab] professeur.
+<break time="0.5s"/>
+[FR-Vocab] comptable.
+<break time="0.5s"/>
+[FR-Vocab] consultant.
+<break time="0.5s"/>
+[FR-Vocab] consultante.
+<break time="0.5s"/>
+[FR-Vocab] secrétaire.
+<break time="0.5s"/>
+[FR-Vocab] ingénieur.
+<break time="0.5s"/>
+[FR-Vocab] designer.
+<break time="0.5s"/>
+[FR-Vocab] plombier.
+<break time="0.5s"/>
+[FR-Vocab] électricien.
+<break time="0.5s"/>
+[FR-Vocab] électricienne.
+<break time="0.5s"/>
+[FR-Vocab] cuisinier.
+<break time="0.5s"/>
+[FR-Vocab] cuisinière.
+<break time="0.5s"/>
+[FR-Vocab] commerçant.
+<break time="0.5s"/>
+[FR-Vocab] commerçante.
+<break time="0.5s"/>
+[FR-Vocab] vendeur.
+<break time="0.5s"/>
+[FR-Vocab] vendeuse.
+<break time="0.5s"/>
+[FR-Vocab] serveur.
+<break time="0.5s"/>
+[FR-Vocab] serveuse.
+<break time="0.5s"/>
+<break time="2.0s"/>
+
+[FR-Vocab] Elle est professeur.
+<break time="1.0s"/>
+[FR-Vocab] Je travaille comme ingénieur.
+<break time="1.0s"/>
+[FR-Vocab] Je voudrais devenir médecin.
+<break time="1.0s"/>
+[FR-Vocab] Il est avocat.
+<break time="1.0s"/>
+[FR-Vocab] Ma mère est comptable.
+<break time="1.0s"/>
+[FR-Vocab] Qu'est-ce que vous faites dans la vie ?
+<break time="1.0s"/>
+[FR-Vocab] Elle est consultante.
+<break time="1.0s"/>
+[FR-Vocab] Ce cuisinier est célèbre.
+<break time="1.0s"/>
+[FR-Vocab] Mon frère est plombier.
+<break time="1.0s"/>
+[FR-Vocab] La vendeuse de ce magasin est gentille.
+<break time="1.0s"/>

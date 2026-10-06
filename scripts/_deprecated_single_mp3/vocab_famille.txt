@@ -1,0 +1,97 @@
+# Vocabulaire — La famille (가족)
+# voices: Vocab=warm-mother
+
+[FR-Vocab] famille.
+<break time="0.5s"/>
+[FR-Vocab] parents.
+<break time="0.5s"/>
+[FR-Vocab] père.
+<break time="0.5s"/>
+[FR-Vocab] mère.
+<break time="0.5s"/>
+[FR-Vocab] fils.
+<break time="0.5s"/>
+[FR-Vocab] fille.
+<break time="0.5s"/>
+[FR-Vocab] frère.
+<break time="0.5s"/>
+[FR-Vocab] sœur.
+<break time="0.5s"/>
+[FR-Vocab] grands-parents.
+<break time="0.5s"/>
+[FR-Vocab] grand-père.
+<break time="0.5s"/>
+[FR-Vocab] grand-mère.
+<break time="0.5s"/>
+[FR-Vocab] petit-fils.
+<break time="0.5s"/>
+[FR-Vocab] petite-fille.
+<break time="0.5s"/>
+[FR-Vocab] mari.
+<break time="0.5s"/>
+[FR-Vocab] femme.
+<break time="0.5s"/>
+[FR-Vocab] copain.
+<break time="0.5s"/>
+[FR-Vocab] copine.
+<break time="0.5s"/>
+[FR-Vocab] fiancé.
+<break time="0.5s"/>
+[FR-Vocab] fiancée.
+<break time="0.5s"/>
+[FR-Vocab] oncle.
+<break time="0.5s"/>
+[FR-Vocab] tante.
+<break time="0.5s"/>
+[FR-Vocab] cousin.
+<break time="0.5s"/>
+[FR-Vocab] cousine.
+<break time="0.5s"/>
+[FR-Vocab] neveu.
+<break time="0.5s"/>
+[FR-Vocab] nièce.
+<break time="0.5s"/>
+[FR-Vocab] bébé.
+<break time="0.5s"/>
+[FR-Vocab] enfant.
+<break time="0.5s"/>
+[FR-Vocab] beau-père.
+<break time="0.5s"/>
+[FR-Vocab] belle-mère.
+<break time="0.5s"/>
+[FR-Vocab] beau-frère.
+<break time="0.5s"/>
+[FR-Vocab] belle-sœur.
+<break time="0.5s"/>
+[FR-Vocab] célibataire.
+<break time="0.5s"/>
+[FR-Vocab] marié.
+<break time="0.5s"/>
+[FR-Vocab] divorcé.
+<break time="0.5s"/>
+[FR-Vocab] veuf.
+<break time="0.5s"/>
+[FR-Vocab] veuve.
+<break time="0.5s"/>
+<break time="2.0s"/>
+
+[FR-Vocab] J'ai un frère et une sœur.
+<break time="1.0s"/>
+[FR-Vocab] Ma mère est professeur.
+<break time="1.0s"/>
+[FR-Vocab] Mes grands-parents habitent à la campagne.
+<break time="1.0s"/>
+[FR-Vocab] Mon mari travaille à Paris.
+<break time="1.0s"/>
+[FR-Vocab] Tu as un copain ?
+<break time="1.0s"/>
+[FR-Vocab] Mon oncle habite aux États-Unis.
+<break time="1.0s"/>
+[FR-Vocab] J'ai beaucoup de cousins.
+<break time="1.0s"/>
+[FR-Vocab] Ma belle-mère est très gentille.
+<break time="1.0s"/>
+[FR-Vocab] Elle est célibataire.
+<break time="1.0s"/>
+[FR-Vocab] Je suis marié et j'ai deux enfants.
+<break time="1.0s"/>

@@ -1,0 +1,83 @@
+# Vocabulaire — Les expressions idiomatiques (관용표현)
+# voices: Vocab=warm-mother
+
+[FR-Vocab] avoir la tête dans les nuages.
+<break time="0.5s"/>
+[FR-Vocab] avoir le cafard.
+<break time="0.5s"/>
+[FR-Vocab] casser les pieds.
+<break time="0.5s"/>
+[FR-Vocab] ne pas avoir la langue dans sa poche.
+<break time="0.5s"/>
+[FR-Vocab] avoir le coup de main.
+<break time="0.5s"/>
+[FR-Vocab] garder la tête froide.
+<break time="0.5s"/>
+[FR-Vocab] se serrer la ceinture.
+<break time="0.5s"/>
+[FR-Vocab] poser un lapin.
+<break time="0.5s"/>
+[FR-Vocab] donner sa langue au chat.
+<break time="0.5s"/>
+[FR-Vocab] il pleut des cordes.
+<break time="0.5s"/>
+[FR-Vocab] avoir d'autres chats à fouetter.
+<break time="0.5s"/>
+[FR-Vocab] quand les poules auront des dents.
+<break time="0.5s"/>
+[FR-Vocab] être doux comme un agneau.
+<break time="0.5s"/>
+[FR-Vocab] casser la croûte.
+<break time="0.5s"/>
+[FR-Vocab] avoir la pêche.
+<break time="0.5s"/>
+[FR-Vocab] ce n'est pas la mer à boire.
+<break time="0.5s"/>
+[FR-Vocab] manger sur le pouce.
+<break time="0.5s"/>
+[FR-Vocab] aller comme sur des roulettes.
+<break time="0.5s"/>
+[FR-Vocab] mettre les bouchées doubles.
+<break time="0.5s"/>
+[FR-Vocab] En effet.
+<break time="0.5s"/>
+[FR-Vocab] En tout cas.
+<break time="0.5s"/>
+[FR-Vocab] À propos.
+<break time="0.5s"/>
+[FR-Vocab] Bref.
+<break time="0.5s"/>
+[FR-Vocab] De rien.
+<break time="0.5s"/>
+[FR-Vocab] Avec plaisir.
+<break time="0.5s"/>
+[FR-Vocab] À vrai dire.
+<break time="0.5s"/>
+[FR-Vocab] En revanche.
+<break time="0.5s"/>
+[FR-Vocab] Tant pis.
+<break time="0.5s"/>
+[FR-Vocab] Tant mieux.
+<break time="0.5s"/>
+<break time="2.0s"/>
+
+[FR-Vocab] J'ai le cafard aujourd'hui.
+<break time="1.0s"/>
+[FR-Vocab] Il m'a posé un lapin !
+<break time="1.0s"/>
+[FR-Vocab] Tu donnes ta langue au chat ?
+<break time="1.0s"/>
+[FR-Vocab] Bref, je ne suis pas disponible.
+<break time="1.0s"/>
+[FR-Vocab] Il pleut des cordes.
+<break time="1.0s"/>
+[FR-Vocab] Ça va comme sur des roulettes.
+<break time="1.0s"/>
+[FR-Vocab] De rien.
+<break time="1.0s"/>
+[FR-Vocab] À vrai dire, je ne suis pas d'accord.
+<break time="1.0s"/>
+[FR-Vocab] Tant pis !
+<break time="1.0s"/>
+[FR-Vocab] Tant mieux !
+<break time="1.0s"/>

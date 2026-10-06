@@ -1,0 +1,23 @@
+# 큰 숫자 — billion (페이지 'billion — 1조' 섹션, 신규)
+
+[FR] un billion.
+<break time="0.7s"/>
+[KO] 일조.
+<break time="0.5s"/>
+[FR] un billion.
+<break time="1.5s"/>
+
+[FR] dix billions.
+<break time="0.7s"/>
+[KO] 십조.
+<break time="0.5s"/>
+[FR] dix billions.
+<break time="1.5s"/>
+
+[FR] mille milliards.
+<break time="0.7s"/>
+[KO] 일조.
+<break time="0.5s"/>
+[FR] mille milliards.
+<break time="2.0s"/>
+

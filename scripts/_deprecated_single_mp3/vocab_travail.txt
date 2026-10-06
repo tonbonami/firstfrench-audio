@@ -1,0 +1,103 @@
+# Vocabulaire — Le travail et l'entreprise (직장·회사)
+# voices: Vocab=warm-mother
+
+[FR-Vocab] patron.
+<break time="0.5s"/>
+[FR-Vocab] patronne.
+<break time="0.5s"/>
+[FR-Vocab] directeur.
+<break time="0.5s"/>
+[FR-Vocab] directrice.
+<break time="0.5s"/>
+[FR-Vocab] manager.
+<break time="0.5s"/>
+[FR-Vocab] collègue.
+<break time="0.5s"/>
+[FR-Vocab] employé.
+<break time="0.5s"/>
+[FR-Vocab] employée.
+<break time="0.5s"/>
+[FR-Vocab] chef de projet.
+<break time="0.5s"/>
+[FR-Vocab] stagiaire.
+<break time="0.5s"/>
+[FR-Vocab] freelance.
+<break time="0.5s"/>
+[FR-Vocab] client.
+<break time="0.5s"/>
+[FR-Vocab] cliente.
+<break time="0.5s"/>
+[FR-Vocab] fournisseur.
+<break time="0.5s"/>
+[FR-Vocab] bureau.
+<break time="0.5s"/>
+[FR-Vocab] réunion.
+<break time="0.5s"/>
+[FR-Vocab] projet.
+<break time="0.5s"/>
+[FR-Vocab] tâche.
+<break time="0.5s"/>
+[FR-Vocab] délai.
+<break time="0.5s"/>
+[FR-Vocab] rapport.
+<break time="0.5s"/>
+[FR-Vocab] présentation.
+<break time="0.5s"/>
+[FR-Vocab] objectif.
+<break time="0.5s"/>
+[FR-Vocab] budget.
+<break time="0.5s"/>
+[FR-Vocab] contrat.
+<break time="0.5s"/>
+[FR-Vocab] pause.
+<break time="0.5s"/>
+[FR-Vocab] télétravail.
+<break time="0.5s"/>
+[FR-Vocab] promotion.
+<break time="0.5s"/>
+[FR-Vocab] salaire.
+<break time="0.5s"/>
+[FR-Vocab] augmentation.
+<break time="0.5s"/>
+[FR-Vocab] heures supplémentaires.
+<break time="0.5s"/>
+[FR-Vocab] CV.
+<break time="0.5s"/>
+[FR-Vocab] lettre de motivation.
+<break time="0.5s"/>
+[FR-Vocab] entretien d'embauche.
+<break time="0.5s"/>
+[FR-Vocab] offre d'emploi.
+<break time="0.5s"/>
+[FR-Vocab] poser sa candidature.
+<break time="0.5s"/>
+[FR-Vocab] être embauché.
+<break time="0.5s"/>
+[FR-Vocab] démissionner.
+<break time="0.5s"/>
+[FR-Vocab] être licencié.
+<break time="0.5s"/>
+[FR-Vocab] prendre sa retraite.
+<break time="0.5s"/>
+<break time="2.0s"/>
+
+[FR-Vocab] Je suis en réunion.
+<break time="1.0s"/>
+[FR-Vocab] On a une deadline demain.
+<break time="1.0s"/>
+[FR-Vocab] Je dois finir ce rapport.
+<break time="1.0s"/>
+[FR-Vocab] Tu peux m'envoyer le fichier ?
+<break time="1.0s"/>
+[FR-Vocab] Il est en déplacement.
+<break time="1.0s"/>
+[FR-Vocab] Je prends congé la semaine prochaine.
+<break time="1.0s"/>
+[FR-Vocab] Il y a une réunion à 9h.
+<break time="1.0s"/>
+[FR-Vocab] Je fais du télétravail.
+<break time="1.0s"/>
+[FR-Vocab] J'ai un entretien d'embauche.
+<break time="1.0s"/>
+[FR-Vocab] Je voudrais demander une augmentation.
+<break time="1.0s"/>

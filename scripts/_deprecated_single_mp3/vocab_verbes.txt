@@ -1,0 +1,95 @@
+# Vocabulaire — Les verbes essentiels (핵심 동사)
+# voices: Vocab=warm-mother
+
+[FR-Vocab] être.
+<break time="0.5s"/>
+[FR-Vocab] avoir.
+<break time="0.5s"/>
+[FR-Vocab] faire.
+<break time="0.5s"/>
+[FR-Vocab] aller.
+<break time="0.5s"/>
+[FR-Vocab] venir.
+<break time="0.5s"/>
+[FR-Vocab] partir.
+<break time="0.5s"/>
+[FR-Vocab] arriver.
+<break time="0.5s"/>
+[FR-Vocab] rentrer.
+<break time="0.5s"/>
+[FR-Vocab] monter.
+<break time="0.5s"/>
+[FR-Vocab] descendre.
+<break time="0.5s"/>
+[FR-Vocab] pouvoir.
+<break time="0.5s"/>
+[FR-Vocab] vouloir.
+<break time="0.5s"/>
+[FR-Vocab] devoir.
+<break time="0.5s"/>
+[FR-Vocab] savoir.
+<break time="0.5s"/>
+[FR-Vocab] connaître.
+<break time="0.5s"/>
+[FR-Vocab] parler.
+<break time="0.5s"/>
+[FR-Vocab] écouter.
+<break time="0.5s"/>
+[FR-Vocab] regarder.
+<break time="0.5s"/>
+[FR-Vocab] lire.
+<break time="0.5s"/>
+[FR-Vocab] écrire.
+<break time="0.5s"/>
+[FR-Vocab] manger.
+<break time="0.5s"/>
+[FR-Vocab] boire.
+<break time="0.5s"/>
+[FR-Vocab] dormir.
+<break time="0.5s"/>
+[FR-Vocab] travailler.
+<break time="0.5s"/>
+[FR-Vocab] habiter.
+<break time="0.5s"/>
+[FR-Vocab] aimer.
+<break time="0.5s"/>
+[FR-Vocab] préférer.
+<break time="0.5s"/>
+[FR-Vocab] acheter.
+<break time="0.5s"/>
+[FR-Vocab] vendre.
+<break time="0.5s"/>
+[FR-Vocab] donner.
+<break time="0.5s"/>
+[FR-Vocab] prendre.
+<break time="0.5s"/>
+[FR-Vocab] mettre.
+<break time="0.5s"/>
+[FR-Vocab] voir.
+<break time="0.5s"/>
+[FR-Vocab] penser.
+<break time="0.5s"/>
+[FR-Vocab] croire.
+<break time="0.5s"/>
+<break time="2.0s"/>
+
+[FR-Vocab] Je suis étudiant.
+<break time="1.0s"/>
+[FR-Vocab] J'ai vingt ans.
+<break time="1.0s"/>
+[FR-Vocab] Je fais du sport.
+<break time="1.0s"/>
+[FR-Vocab] Je viens de Corée.
+<break time="1.0s"/>
+[FR-Vocab] Pouvez-vous m'aider ?
+<break time="1.0s"/>
+[FR-Vocab] Je voudrais un café.
+<break time="1.0s"/>
+[FR-Vocab] Je dois partir.
+<break time="1.0s"/>
+[FR-Vocab] Je sais nager.
+<break time="1.0s"/>
+[FR-Vocab] Je connais Paris.
+<break time="1.0s"/>
+[FR-Vocab] J'écoute de la musique.
+<break time="1.0s"/>

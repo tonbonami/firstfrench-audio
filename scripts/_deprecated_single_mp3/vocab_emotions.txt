@@ -1,0 +1,111 @@
+# Vocabulaire — Les émotions (감정)
+# voices: Vocab=warm-mother
+
+[FR-Vocab] heureux.
+<break time="0.5s"/>
+[FR-Vocab] heureuse.
+<break time="0.5s"/>
+[FR-Vocab] content.
+<break time="0.5s"/>
+[FR-Vocab] contente.
+<break time="0.5s"/>
+[FR-Vocab] joyeux.
+<break time="0.5s"/>
+[FR-Vocab] joyeuse.
+<break time="0.5s"/>
+[FR-Vocab] enthousiaste.
+<break time="0.5s"/>
+[FR-Vocab] calme.
+<break time="0.5s"/>
+[FR-Vocab] fier.
+<break time="0.5s"/>
+[FR-Vocab] fière.
+<break time="0.5s"/>
+[FR-Vocab] soulagé.
+<break time="0.5s"/>
+[FR-Vocab] soulagée.
+<break time="0.5s"/>
+[FR-Vocab] amoureux.
+<break time="0.5s"/>
+[FR-Vocab] amoureuse.
+<break time="0.5s"/>
+[FR-Vocab] reconnaissant.
+<break time="0.5s"/>
+[FR-Vocab] reconnaissante.
+<break time="0.5s"/>
+[FR-Vocab] triste.
+<break time="0.5s"/>
+[FR-Vocab] fatigué.
+<break time="0.5s"/>
+[FR-Vocab] fatiguée.
+<break time="0.5s"/>
+[FR-Vocab] stressé.
+<break time="0.5s"/>
+[FR-Vocab] stressée.
+<break time="0.5s"/>
+[FR-Vocab] inquiet.
+<break time="0.5s"/>
+[FR-Vocab] inquiète.
+<break time="0.5s"/>
+[FR-Vocab] en colère.
+<break time="0.5s"/>
+[FR-Vocab] déçu.
+<break time="0.5s"/>
+[FR-Vocab] déçue.
+<break time="0.5s"/>
+[FR-Vocab] jaloux.
+<break time="0.5s"/>
+[FR-Vocab] jalouse.
+<break time="0.5s"/>
+[FR-Vocab] embarrassé.
+<break time="0.5s"/>
+[FR-Vocab] embarrassée.
+<break time="0.5s"/>
+[FR-Vocab] ennuyé.
+<break time="0.5s"/>
+[FR-Vocab] ennuyée.
+<break time="0.5s"/>
+[FR-Vocab] effrayé.
+<break time="0.5s"/>
+[FR-Vocab] effrayée.
+<break time="0.5s"/>
+[FR-Vocab] déprimé.
+<break time="0.5s"/>
+[FR-Vocab] déprimée.
+<break time="0.5s"/>
+[FR-Vocab] énervé.
+<break time="0.5s"/>
+[FR-Vocab] énervée.
+<break time="0.5s"/>
+[FR-Vocab] avoir peur.
+<break time="0.5s"/>
+[FR-Vocab] avoir honte.
+<break time="0.5s"/>
+[FR-Vocab] avoir envie.
+<break time="0.5s"/>
+[FR-Vocab] avoir l'air.
+<break time="0.5s"/>
+[FR-Vocab] avoir du mal à.
+<break time="0.5s"/>
+<break time="2.0s"/>
+
+[FR-Vocab] Je suis très heureux !
+<break time="1.0s"/>
+[FR-Vocab] Je suis content de te voir.
+<break time="1.0s"/>
+[FR-Vocab] Pourquoi tu es si triste ?
+<break time="1.0s"/>
+[FR-Vocab] Je suis fatiguée ce soir.
+<break time="1.0s"/>
+[FR-Vocab] Je suis très stressé en ce moment.
+<break time="1.0s"/>
+[FR-Vocab] Je suis déçu du résultat.
+<break time="1.0s"/>
+[FR-Vocab] J'ai peur des araignées.
+<break time="1.0s"/>
+[FR-Vocab] Tu as l'air fatigué.
+<break time="1.0s"/>
+[FR-Vocab] J'ai du mal à dormir.
+<break time="1.0s"/>
+[FR-Vocab] Je suis fier de toi !
+<break time="1.0s"/>

@@ -1,0 +1,37 @@
+# 알파벳 H–N — Google Neural2-A + SSML say-as characters (2026-10 테스트 a1 채택)
+# 글자당 1번만 합성(캐시) → 같은 클립 2번 재생
+
+[FR-SSML] <say-as interpret-as="characters">H</say-as>
+<break time="0.7s"/>
+[FR-SSML] <say-as interpret-as="characters">H</say-as>
+<break time="1.2s"/>
+
+[FR-SSML] <say-as interpret-as="characters">I</say-as>
+<break time="0.7s"/>
+[FR-SSML] <say-as interpret-as="characters">I</say-as>
+<break time="1.2s"/>
+
+[FR-SSML] <say-as interpret-as="characters">J</say-as>
+<break time="0.7s"/>
+[FR-SSML] <say-as interpret-as="characters">J</say-as>
+<break time="1.2s"/>
+
+[FR-SSML] <say-as interpret-as="characters">K</say-as>
+<break time="0.7s"/>
+[FR-SSML] <say-as interpret-as="characters">K</say-as>
+<break time="1.2s"/>
+
+[FR-SSML] <say-as interpret-as="characters">L</say-as>
+<break time="0.7s"/>
+[FR-SSML] <say-as interpret-as="characters">L</say-as>
+<break time="1.2s"/>
+
+[FR-SSML] <say-as interpret-as="characters">M</say-as>
+<break time="0.7s"/>
+[FR-SSML] <say-as interpret-as="characters">M</say-as>
+<break time="1.2s"/>
+
+[FR-SSML] <say-as interpret-as="characters">N</say-as>
+<break time="0.7s"/>
+[FR-SSML] <say-as interpret-as="characters">N</say-as>
+<break time="1.2s"/>

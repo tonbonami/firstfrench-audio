@@ -1,0 +1,115 @@
+# Vocabulaire — La technologie et les médias (기술·미디어)
+# voices: Vocab=warm-mother
+
+[FR-Vocab] téléphone portable.
+<break time="0.5s"/>
+[FR-Vocab] smartphone.
+<break time="0.5s"/>
+[FR-Vocab] ordinateur.
+<break time="0.5s"/>
+[FR-Vocab] ordinateur portable.
+<break time="0.5s"/>
+[FR-Vocab] tablette.
+<break time="0.5s"/>
+[FR-Vocab] écran.
+<break time="0.5s"/>
+[FR-Vocab] clavier.
+<break time="0.5s"/>
+[FR-Vocab] souris.
+<break time="0.5s"/>
+[FR-Vocab] imprimante.
+<break time="0.5s"/>
+[FR-Vocab] écouteurs.
+<break time="0.5s"/>
+[FR-Vocab] enceintes.
+<break time="0.5s"/>
+[FR-Vocab] caméra.
+<break time="0.5s"/>
+[FR-Vocab] batterie.
+<break time="0.5s"/>
+[FR-Vocab] chargeur.
+<break time="0.5s"/>
+[FR-Vocab] Internet.
+<break time="0.5s"/>
+[FR-Vocab] réseau.
+<break time="0.5s"/>
+[FR-Vocab] Wi-Fi.
+<break time="0.5s"/>
+[FR-Vocab] site web.
+<break time="0.5s"/>
+[FR-Vocab] application.
+<break time="0.5s"/>
+[FR-Vocab] mot de passe.
+<break time="0.5s"/>
+[FR-Vocab] compte.
+<break time="0.5s"/>
+[FR-Vocab] profil.
+<break time="0.5s"/>
+[FR-Vocab] réseaux sociaux.
+<break time="0.5s"/>
+[FR-Vocab] messagerie.
+<break time="0.5s"/>
+[FR-Vocab] e-mail.
+<break time="0.5s"/>
+[FR-Vocab] vidéoconférence.
+<break time="0.5s"/>
+[FR-Vocab] notification.
+<break time="0.5s"/>
+[FR-Vocab] télécharger.
+<break time="0.5s"/>
+[FR-Vocab] envoyer.
+<break time="0.5s"/>
+[FR-Vocab] partager.
+<break time="0.5s"/>
+[FR-Vocab] publier.
+<break time="0.5s"/>
+[FR-Vocab] s'abonner.
+<break time="0.5s"/>
+[FR-Vocab] se connecter.
+<break time="0.5s"/>
+[FR-Vocab] se déconnecter.
+<break time="0.5s"/>
+[FR-Vocab] cliquer.
+<break time="0.5s"/>
+[FR-Vocab] faire défiler.
+<break time="0.5s"/>
+[FR-Vocab] télévision.
+<break time="0.5s"/>
+[FR-Vocab] radio.
+<break time="0.5s"/>
+[FR-Vocab] journal.
+<break time="0.5s"/>
+[FR-Vocab] magazine.
+<break time="0.5s"/>
+[FR-Vocab] podcast.
+<break time="0.5s"/>
+[FR-Vocab] série.
+<break time="0.5s"/>
+[FR-Vocab] documentaire.
+<break time="0.5s"/>
+[FR-Vocab] publicité.
+<break time="0.5s"/>
+[FR-Vocab] chaîne.
+<break time="0.5s"/>
+<break time="2.0s"/>
+
+[FR-Vocab] Mon téléphone est déchargé.
+<break time="1.0s"/>
+[FR-Vocab] Tu peux me donner le mot de passe Wi-Fi ?
+<break time="1.0s"/>
+[FR-Vocab] J'ai partagé la vidéo sur les réseaux sociaux.
+<break time="1.0s"/>
+[FR-Vocab] Je me suis abonné à sa chaîne.
+<break time="1.0s"/>
+[FR-Vocab] L'écran est bloqué.
+<break time="1.0s"/>
+[FR-Vocab] J'ai envoyé un e-mail.
+<break time="1.0s"/>
+[FR-Vocab] Je peux emprunter ton chargeur ?
+<break time="1.0s"/>
+[FR-Vocab] Je reçois trop de notifications.
+<break time="1.0s"/>
+[FR-Vocab] J'ai téléchargé la vidéo.
+<break time="1.0s"/>
+[FR-Vocab] Je suis en vidéoconférence.
+<break time="1.0s"/>

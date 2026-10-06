@@ -1,0 +1,93 @@
+# Vocabulaire — La ville et les lieux (도시·장소)
+# voices: Vocab=warm-mother
+
+[FR-Vocab] boulangerie.
+<break time="0.5s"/>
+[FR-Vocab] pharmacie.
+<break time="0.5s"/>
+[FR-Vocab] banque.
+<break time="0.5s"/>
+[FR-Vocab] poste.
+<break time="0.5s"/>
+[FR-Vocab] librairie.
+<break time="0.5s"/>
+[FR-Vocab] supermarché.
+<break time="0.5s"/>
+[FR-Vocab] marché.
+<break time="0.5s"/>
+[FR-Vocab] boucherie.
+<break time="0.5s"/>
+[FR-Vocab] bibliothèque.
+<break time="0.5s"/>
+[FR-Vocab] cinéma.
+<break time="0.5s"/>
+[FR-Vocab] musée.
+<break time="0.5s"/>
+[FR-Vocab] théâtre.
+<break time="0.5s"/>
+[FR-Vocab] parc.
+<break time="0.5s"/>
+[FR-Vocab] stade.
+<break time="0.5s"/>
+[FR-Vocab] piscine.
+<break time="0.5s"/>
+[FR-Vocab] restaurant.
+<break time="0.5s"/>
+[FR-Vocab] café.
+<break time="0.5s"/>
+[FR-Vocab] église.
+<break time="0.5s"/>
+[FR-Vocab] place.
+<break time="0.5s"/>
+[FR-Vocab] aéroport.
+<break time="0.5s"/>
+[FR-Vocab] hôtel.
+<break time="0.5s"/>
+[FR-Vocab] gare.
+<break time="0.5s"/>
+[FR-Vocab] hôpital.
+<break time="0.5s"/>
+[FR-Vocab] école.
+<break time="0.5s"/>
+[FR-Vocab] mairie.
+<break time="0.5s"/>
+[FR-Vocab] à droite.
+<break time="0.5s"/>
+[FR-Vocab] à gauche.
+<break time="0.5s"/>
+[FR-Vocab] en face de.
+<break time="0.5s"/>
+[FR-Vocab] près de.
+<break time="0.5s"/>
+[FR-Vocab] loin de.
+<break time="0.5s"/>
+[FR-Vocab] entre.
+<break time="0.5s"/>
+[FR-Vocab] au coin de.
+<break time="0.5s"/>
+[FR-Vocab] devant.
+<break time="0.5s"/>
+[FR-Vocab] derrière.
+<break time="0.5s"/>
+<break time="2.0s"/>
+
+[FR-Vocab] Excusez-moi, où est la pharmacie la plus proche ?
+<break time="1.0s"/>
+[FR-Vocab] Pour aller à la gare, s'il vous plaît ?
+<break time="1.0s"/>
+[FR-Vocab] C'est loin d'ici ?
+<break time="1.0s"/>
+[FR-Vocab] Prenez la première rue à gauche.
+<break time="1.0s"/>
+[FR-Vocab] Continuez tout droit jusqu'au feu rouge.
+<break time="1.0s"/>
+[FR-Vocab] C'est à cinq minutes à pied.
+<break time="1.0s"/>
+[FR-Vocab] Le café est à droite de la gare.
+<break time="1.0s"/>
+[FR-Vocab] Le musée est entre le parc et l'église.
+<break time="1.0s"/>
+[FR-Vocab] Il y a une boulangerie près d'ici ?
+<break time="1.0s"/>
+[FR-Vocab] J'emprunte des livres à la bibliothèque.
+<break time="1.0s"/>

@@ -1,0 +1,68 @@
+{
+  "profession": [
+    {
+      "block_id": "b2b46336-3578-496c-8318-15f1ef71fbb8",
+      "stem": "vocab_profession_01"
+    },
+    {
+      "block_id": "35874b41-26b5-4944-baf0-59fd72e27043",
+      "stem": "vocab_profession_02"
+    },
+    {
+      "block_id": "786085f2-81de-45a9-80d1-fd7109dd277b",
+      "stem": "vocab_profession_03"
+    },
+    {
+      "block_id": "05794c00-c5e2-4cdb-be2b-482d2ef7e6b5",
+      "stem": "vocab_profession_04"
+    }
+  ],
+  "famille": [
+    {
+      "block_id": "47da6822-2d5c-4e3e-a6a7-907018c20e62",
+      "stem": "vocab_famille_01"
+    },
+    {
+      "block_id": "318a3ac8-7692-464b-8f30-753ab02eb1ca",
+      "stem": "vocab_famille_02"
+    },
+    {
+      "block_id": "84ac3744-e55c-4274-9c0d-04cc229434b9",
+      "stem": "vocab_famille_03"
+    },
+    {
+      "block_id": "9bc53d1c-0c37-4b9a-aae7-143b0424579f",
+      "stem": "vocab_famille_04"
+    },
+    {
+      "block_id": "a536aa6f-ee14-4d64-8d30-142d065fe7b5",
+      "stem": "vocab_famille_05"
+    },
+    {
+      "block_id": "bb69b186-2845-42a3-ae09-2757e044d753",
+      "stem": "vocab_famille_06"
+    },
+    {
+      "block_id": "f9ae41eb-e3cd-4848-8c1a-36914a8021ab",
+      "stem": "vocab_famille_07"
+    }
+  ],
+  "caractere": [
+    {
+      "block_id": "7d2b7d24-0cfe-4dc5-85b3-52e33da365c9",
+      "stem": "vocab_caractere_01"
+    },
+    {
+      "block_id": "1c043bae-03b3-4784-8c8c-53d8d16266e9",
+      "stem": "vocab_caractere_02"
+    },
+    {
+      "block_id": "b6a70f8a-ff92-4830-a2ca-b2ad8edd8a57",
+      "stem": "vocab_caractere_03"
+    },
+    {
+      "block_id": "7a1c166e-271d-497a-85d3-af55dc0eabee",
+      "stem": "vocab_caractere_04"
+    }
+  ]
+}

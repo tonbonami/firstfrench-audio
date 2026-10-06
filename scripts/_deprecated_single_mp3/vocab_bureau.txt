@@ -1,0 +1,67 @@
+# Vocabulaire — Le bureau (사무실)
+# voices: Vocab=warm-mother
+
+[FR-Vocab] ordinateur.
+<break time="0.5s"/>
+[FR-Vocab] ordinateur portable.
+<break time="0.5s"/>
+[FR-Vocab] moniteur.
+<break time="0.5s"/>
+[FR-Vocab] souris.
+<break time="0.5s"/>
+[FR-Vocab] clavier.
+<break time="0.5s"/>
+[FR-Vocab] imprimante.
+<break time="0.5s"/>
+[FR-Vocab] email.
+<break time="0.5s"/>
+[FR-Vocab] internet.
+<break time="0.5s"/>
+[FR-Vocab] mot de passe.
+<break time="0.5s"/>
+[FR-Vocab] fax.
+<break time="0.5s"/>
+[FR-Vocab] téléphone.
+<break time="0.5s"/>
+[FR-Vocab] bureau.
+<break time="0.5s"/>
+[FR-Vocab] chaise tournante.
+<break time="0.5s"/>
+[FR-Vocab] tiroir.
+<break time="0.5s"/>
+[FR-Vocab] carte de visite.
+<break time="0.5s"/>
+[FR-Vocab] document.
+<break time="0.5s"/>
+[FR-Vocab] dossier.
+<break time="0.5s"/>
+[FR-Vocab] réunion.
+<break time="0.5s"/>
+[FR-Vocab] pause.
+<break time="0.5s"/>
+[FR-Vocab] tâche.
+<break time="0.5s"/>
+[FR-Vocab] rapport.
+<break time="0.5s"/>
+<break time="2.0s"/>
+
+[FR-Vocab] J'allume l'ordinateur.
+<break time="1.0s"/>
+[FR-Vocab] J'ai oublié mon mot de passe.
+<break time="1.0s"/>
+[FR-Vocab] La réunion est à dix heures.
+<break time="1.0s"/>
+[FR-Vocab] Donnez-moi votre carte de visite.
+<break time="1.0s"/>
+[FR-Vocab] J'ai envoyé un email.
+<break time="1.0s"/>
+[FR-Vocab] La souris ne marche pas.
+<break time="1.0s"/>
+[FR-Vocab] J'ai apporté mon ordinateur portable.
+<break time="1.0s"/>
+[FR-Vocab] L'internet est lent.
+<break time="1.0s"/>
+[FR-Vocab] J'ai mis le document dans le tiroir.
+<break time="1.0s"/>
+[FR-Vocab] Je rédige un rapport.
+<break time="1.0s"/>

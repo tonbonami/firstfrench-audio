@@ -1,11 +1,5 @@
-# 리에종 2강 (인트로 제거 + hybrid)
-
-[FR] grand ami.
-<break time="0.7s"/>
-[KO] 좋은 친구.
-<break time="0.5s"/>
-[FR] grand ami.
-<break time="1.5s"/>
+# 리에종 2강 — 선택 리에종 (리에종을 '하는' 쪽으로 녹음)
+# 2026-10 수정: grand ami(필수 리에종)·regard attentif(리에종 안 함) 제거
 
 [FR] choses intéressantes.
 <break time="0.7s"/>
@@ -14,10 +8,17 @@
 [FR] choses intéressantes.
 <break time="1.5s"/>
 
-[FR] regard attentif.
+[FR] pas encore.
 <break time="0.7s"/>
-[KO] 주의 깊은 시선.
+[KO] 아직 아니야.
 <break time="0.5s"/>
-[FR] regard attentif.
+[FR] pas encore.
 <break time="1.5s"/>
+
+[FR] je suis allé.
+<break time="0.7s"/>
+[KO] 나 갔어.
+<break time="0.5s"/>
+[FR] je suis allé.
+<break time="2.0s"/>
 

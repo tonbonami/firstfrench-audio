@@ -1,0 +1,95 @@
+# Vocabulaire — Le Corps (신체부위)
+# voices: Vocab=warm-mother
+
+[FR-Vocab] visage.
+<break time="0.5s"/>
+[FR-Vocab] cheveux.
+<break time="0.5s"/>
+[FR-Vocab] front.
+<break time="0.5s"/>
+[FR-Vocab] sourcil.
+<break time="0.5s"/>
+[FR-Vocab] œil.
+<break time="0.5s"/>
+[FR-Vocab] yeux.
+<break time="0.5s"/>
+[FR-Vocab] nez.
+<break time="0.5s"/>
+[FR-Vocab] oreille.
+<break time="0.5s"/>
+[FR-Vocab] bouche.
+<break time="0.5s"/>
+[FR-Vocab] lèvre.
+<break time="0.5s"/>
+[FR-Vocab] joue.
+<break time="0.5s"/>
+[FR-Vocab] langue.
+<break time="0.5s"/>
+[FR-Vocab] dent.
+<break time="0.5s"/>
+[FR-Vocab] menton.
+<break time="0.5s"/>
+[FR-Vocab] gorge.
+<break time="0.5s"/>
+[FR-Vocab] épaule.
+<break time="0.5s"/>
+[FR-Vocab] bras.
+<break time="0.5s"/>
+[FR-Vocab] coude.
+<break time="0.5s"/>
+[FR-Vocab] poitrine.
+<break time="0.5s"/>
+[FR-Vocab] ventre.
+<break time="0.5s"/>
+[FR-Vocab] nombril.
+<break time="0.5s"/>
+[FR-Vocab] dos.
+<break time="0.5s"/>
+[FR-Vocab] fesses.
+<break time="0.5s"/>
+[FR-Vocab] main.
+<break time="0.5s"/>
+[FR-Vocab] jambe.
+<break time="0.5s"/>
+[FR-Vocab] cuisse.
+<break time="0.5s"/>
+[FR-Vocab] genou.
+<break time="0.5s"/>
+[FR-Vocab] mollet.
+<break time="0.5s"/>
+[FR-Vocab] cheville.
+<break time="0.5s"/>
+[FR-Vocab] pied.
+<break time="0.5s"/>
+[FR-Vocab] orteil.
+<break time="0.5s"/>
+[FR-Vocab] doigt.
+<break time="0.5s"/>
+[FR-Vocab] paume.
+<break time="0.5s"/>
+[FR-Vocab] ongle.
+<break time="0.5s"/>
+[FR-Vocab] poignet.
+<break time="0.5s"/>
+<break time="2.0s"/>
+
+[FR-Vocab] J'ai mal à la tête.
+<break time="1.0s"/>
+[FR-Vocab] Ferme les yeux !
+<break time="1.0s"/>
+[FR-Vocab] Lave-toi les mains.
+<break time="1.0s"/>
+[FR-Vocab] Elle a un beau visage.
+<break time="1.0s"/>
+[FR-Vocab] J'ai mal au ventre.
+<break time="1.0s"/>
+[FR-Vocab] Ouvre la bouche.
+<break time="1.0s"/>
+[FR-Vocab] Donne-moi la main.
+<break time="1.0s"/>
+[FR-Vocab] Il a les yeux bleus.
+<break time="1.0s"/>
+[FR-Vocab] Elle a mal au dos.
+<break time="1.0s"/>
+[FR-Vocab] Brossez-vous les dents.
+<break time="1.0s"/>

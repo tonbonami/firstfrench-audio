@@ -1,4 +1,4 @@
-# 큰 숫자 — million, milliard, billion
+# 큰 숫자 — million (페이지 'million — 100만' 섹션과 1:1)
 
 [FR] un million.
 <break time="0.7s"/>
@@ -10,33 +10,21 @@
 [FR] dix millions.
 <break time="0.7s"/>
 [KO] 천만.
-<break time="1.0s"/>
+<break time="0.5s"/>
+[FR] dix millions.
+<break time="1.5s"/>
 
 [FR] cent millions.
 <break time="0.7s"/>
 [KO] 일억.
-<break time="1.0s"/>
-
-[FR] un milliard.
-<break time="0.7s"/>
-[KO] 십억.
 <break time="0.5s"/>
-[FR] un milliard.
+[FR] cent millions.
 <break time="1.5s"/>
 
-[FR] cent milliards.
+[FR] un million de personnes.
 <break time="0.7s"/>
-[KO] 천억.
-<break time="1.0s"/>
-
-[FR] un billion.
-<break time="0.7s"/>
-[KO] 일조.
+[KO] 백만 명.
 <break time="0.5s"/>
-[FR] un billion.
-<break time="1.5s"/>
+[FR] un million de personnes.
+<break time="2.0s"/>
 
-[FR] dix billions.
-<break time="0.7s"/>
-[KO] 십조.
-<break time="1.5s"/>

@@ -1,0 +1,103 @@
+# Vocabulaire — La nature (자연)
+# voices: Vocab=warm-mother
+
+[FR-Vocab] montagne.
+<break time="0.5s"/>
+[FR-Vocab] colline.
+<break time="0.5s"/>
+[FR-Vocab] forêt.
+<break time="0.5s"/>
+[FR-Vocab] bois.
+<break time="0.5s"/>
+[FR-Vocab] plaine.
+<break time="0.5s"/>
+[FR-Vocab] désert.
+<break time="0.5s"/>
+[FR-Vocab] plage.
+<break time="0.5s"/>
+[FR-Vocab] côte.
+<break time="0.5s"/>
+[FR-Vocab] falaise.
+<break time="0.5s"/>
+[FR-Vocab] île.
+<break time="0.5s"/>
+[FR-Vocab] vallée.
+<break time="0.5s"/>
+[FR-Vocab] prairie.
+<break time="0.5s"/>
+[FR-Vocab] volcan.
+<break time="0.5s"/>
+[FR-Vocab] rivière.
+<break time="0.5s"/>
+[FR-Vocab] fleuve.
+<break time="0.5s"/>
+[FR-Vocab] lac.
+<break time="0.5s"/>
+[FR-Vocab] océan.
+<break time="0.5s"/>
+[FR-Vocab] mer.
+<break time="0.5s"/>
+[FR-Vocab] cascade.
+<break time="0.5s"/>
+[FR-Vocab] arbre.
+<break time="0.5s"/>
+[FR-Vocab] fleur.
+<break time="0.5s"/>
+[FR-Vocab] herbe.
+<break time="0.5s"/>
+[FR-Vocab] feuille.
+<break time="0.5s"/>
+[FR-Vocab] branche.
+<break time="0.5s"/>
+[FR-Vocab] racine.
+<break time="0.5s"/>
+[FR-Vocab] champignon.
+<break time="0.5s"/>
+[FR-Vocab] rose.
+<break time="0.5s"/>
+[FR-Vocab] chêne.
+<break time="0.5s"/>
+[FR-Vocab] sapin.
+<break time="0.5s"/>
+[FR-Vocab] soleil.
+<break time="0.5s"/>
+[FR-Vocab] lune.
+<break time="0.5s"/>
+[FR-Vocab] étoiles.
+<break time="0.5s"/>
+[FR-Vocab] ciel.
+<break time="0.5s"/>
+[FR-Vocab] foudre.
+<break time="0.5s"/>
+[FR-Vocab] tonnerre.
+<break time="0.5s"/>
+[FR-Vocab] tempête.
+<break time="0.5s"/>
+[FR-Vocab] arc-en-ciel.
+<break time="0.5s"/>
+[FR-Vocab] sécheresse.
+<break time="0.5s"/>
+[FR-Vocab] inondation.
+<break time="0.5s"/>
+<break time="2.0s"/>
+
+[FR-Vocab] La vue est magnifique.
+<break time="1.0s"/>
+[FR-Vocab] Il y a une forêt derrière la maison.
+<break time="1.0s"/>
+[FR-Vocab] Le fleuve traverse la ville.
+<break time="1.0s"/>
+[FR-Vocab] Les montagnes sont couvertes de neige.
+<break time="1.0s"/>
+[FR-Vocab] Le soleil se couche sur la mer.
+<break time="1.0s"/>
+[FR-Vocab] Les roses fleurissent dans le jardin.
+<break time="1.0s"/>
+[FR-Vocab] Les feuilles tombent en automne.
+<break time="1.0s"/>
+[FR-Vocab] Je me suis promené près du lac.
+<break time="1.0s"/>
+[FR-Vocab] Le tonnerre me fait peur.
+<break time="1.0s"/>
+[FR-Vocab] Le sable est doux sur la plage.
+<break time="1.0s"/>

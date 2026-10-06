@@ -1,0 +1,123 @@
+# Vocabulaire — La nourriture (음식)
+# voices: Vocab=warm-mother
+
+[FR-Vocab] pain.
+<break time="0.5s"/>
+[FR-Vocab] riz.
+<break time="0.5s"/>
+[FR-Vocab] pâtes.
+<break time="0.5s"/>
+[FR-Vocab] céréales.
+<break time="0.5s"/>
+[FR-Vocab] bœuf.
+<break time="0.5s"/>
+[FR-Vocab] porc.
+<break time="0.5s"/>
+[FR-Vocab] poulet.
+<break time="0.5s"/>
+[FR-Vocab] agneau.
+<break time="0.5s"/>
+[FR-Vocab] jambon.
+<break time="0.5s"/>
+[FR-Vocab] poisson.
+<break time="0.5s"/>
+[FR-Vocab] saumon.
+<break time="0.5s"/>
+[FR-Vocab] thon.
+<break time="0.5s"/>
+[FR-Vocab] crevettes.
+<break time="0.5s"/>
+[FR-Vocab] fruits de mer.
+<break time="0.5s"/>
+[FR-Vocab] tomate.
+<break time="0.5s"/>
+[FR-Vocab] carotte.
+<break time="0.5s"/>
+[FR-Vocab] oignon.
+<break time="0.5s"/>
+[FR-Vocab] pomme de terre.
+<break time="0.5s"/>
+[FR-Vocab] salade.
+<break time="0.5s"/>
+[FR-Vocab] légumes.
+<break time="0.5s"/>
+[FR-Vocab] pomme.
+<break time="0.5s"/>
+[FR-Vocab] orange.
+<break time="0.5s"/>
+[FR-Vocab] banane.
+<break time="0.5s"/>
+[FR-Vocab] fraise.
+<break time="0.5s"/>
+[FR-Vocab] raisin.
+<break time="0.5s"/>
+[FR-Vocab] fruits.
+<break time="0.5s"/>
+[FR-Vocab] lait.
+<break time="0.5s"/>
+[FR-Vocab] fromage.
+<break time="0.5s"/>
+[FR-Vocab] beurre.
+<break time="0.5s"/>
+[FR-Vocab] yaourt.
+<break time="0.5s"/>
+[FR-Vocab] crème.
+<break time="0.5s"/>
+[FR-Vocab] œuf.
+<break time="0.5s"/>
+[FR-Vocab] eau.
+<break time="0.5s"/>
+[FR-Vocab] café.
+<break time="0.5s"/>
+[FR-Vocab] thé.
+<break time="0.5s"/>
+[FR-Vocab] jus.
+<break time="0.5s"/>
+[FR-Vocab] vin.
+<break time="0.5s"/>
+[FR-Vocab] bière.
+<break time="0.5s"/>
+[FR-Vocab] gâteau.
+<break time="0.5s"/>
+[FR-Vocab] glace.
+<break time="0.5s"/>
+[FR-Vocab] chocolat.
+<break time="0.5s"/>
+[FR-Vocab] bonbon.
+<break time="0.5s"/>
+[FR-Vocab] biscuit.
+<break time="0.5s"/>
+[FR-Vocab] sel.
+<break time="0.5s"/>
+[FR-Vocab] poivre.
+<break time="0.5s"/>
+[FR-Vocab] sucre.
+<break time="0.5s"/>
+[FR-Vocab] huile.
+<break time="0.5s"/>
+[FR-Vocab] vinaigre.
+<break time="0.5s"/>
+[FR-Vocab] sauce.
+<break time="0.5s"/>
+<break time="2.0s"/>
+
+[FR-Vocab] Je voudrais du pain, s'il vous plaît.
+<break time="1.0s"/>
+[FR-Vocab] Je ne mange pas de porc.
+<break time="1.0s"/>
+[FR-Vocab] Je suis allergique aux fruits de mer.
+<break time="1.0s"/>
+[FR-Vocab] Je voudrais une salade, s'il vous plaît.
+<break time="1.0s"/>
+[FR-Vocab] Les fraises sont délicieuses !
+<break time="1.0s"/>
+[FR-Vocab] Avec ou sans fromage ?
+<break time="1.0s"/>
+[FR-Vocab] Un café, s'il vous plaît.
+<break time="1.0s"/>
+[FR-Vocab] Je voudrais une glace au chocolat.
+<break time="1.0s"/>
+[FR-Vocab] C'est trop salé.
+<break time="1.0s"/>
+[FR-Vocab] Encore un verre de vin, s'il vous plaît.
+<break time="1.0s"/>

@@ -1,4 +1,5 @@
 # 숫자 21~39 — et un / 하이픈 규칙
+# TTS 트릭: vingt-deux 계열은 'vinte-'로 입력해야 t가 들림 (2026-10 테스트 v03 채택). 페이지 철자는 vingt- 유지.
 
 [FR] vingt et un.
 <break time="0.7s"/>
@@ -7,19 +8,19 @@
 [FR] vingt et un.
 <break time="1.5s"/>
 
-[FR] vingt-deux.
+[FR] vinte-deux.
 <break time="0.7s"/>
 [KO] 이십이.
 <break time="0.5s"/>
-[FR] vingt-deux.
+[FR] vinte-deux.
 <break time="1.5s"/>
 
-[FR] vingt-trois.
+[FR] vinte-trois.
 <break time="0.7s"/>
 [KO] 이십삼.
 <break time="1.0s"/>
 
-[FR] vingt-neuf.
+[FR] vinte-neuf.
 <break time="0.7s"/>
 [KO] 이십구.
 <break time="1.5s"/>

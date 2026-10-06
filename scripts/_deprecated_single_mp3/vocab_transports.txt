@@ -1,0 +1,107 @@
+# Vocabulaire — Les transports (교통)
+# voices: Vocab=warm-mother
+
+[FR-Vocab] voiture.
+<break time="0.5s"/>
+[FR-Vocab] bus.
+<break time="0.5s"/>
+[FR-Vocab] métro.
+<break time="0.5s"/>
+[FR-Vocab] train.
+<break time="0.5s"/>
+[FR-Vocab] tramway.
+<break time="0.5s"/>
+[FR-Vocab] taxi.
+<break time="0.5s"/>
+[FR-Vocab] vélo.
+<break time="0.5s"/>
+[FR-Vocab] moto.
+<break time="0.5s"/>
+[FR-Vocab] avion.
+<break time="0.5s"/>
+[FR-Vocab] bateau.
+<break time="0.5s"/>
+[FR-Vocab] gare.
+<break time="0.5s"/>
+[FR-Vocab] station.
+<break time="0.5s"/>
+[FR-Vocab] arrêt.
+<break time="0.5s"/>
+[FR-Vocab] aéroport.
+<break time="0.5s"/>
+[FR-Vocab] port.
+<break time="0.5s"/>
+[FR-Vocab] quai.
+<break time="0.5s"/>
+[FR-Vocab] billet.
+<break time="0.5s"/>
+[FR-Vocab] ticket.
+<break time="0.5s"/>
+[FR-Vocab] abonnement.
+<break time="0.5s"/>
+[FR-Vocab] pass.
+<break time="0.5s"/>
+[FR-Vocab] correspondance.
+<break time="0.5s"/>
+[FR-Vocab] ligne.
+<break time="0.5s"/>
+[FR-Vocab] trajet.
+<break time="0.5s"/>
+[FR-Vocab] permis de conduire.
+<break time="0.5s"/>
+[FR-Vocab] volant.
+<break time="0.5s"/>
+[FR-Vocab] essence.
+<break time="0.5s"/>
+[FR-Vocab] gasoil.
+<break time="0.5s"/>
+[FR-Vocab] station-service.
+<break time="0.5s"/>
+[FR-Vocab] parking.
+<break time="0.5s"/>
+[FR-Vocab] feu.
+<break time="0.5s"/>
+[FR-Vocab] rond-point.
+<break time="0.5s"/>
+[FR-Vocab] à gauche.
+<break time="0.5s"/>
+[FR-Vocab] à droite.
+<break time="0.5s"/>
+[FR-Vocab] tout droit.
+<break time="0.5s"/>
+[FR-Vocab] aller.
+<break time="0.5s"/>
+[FR-Vocab] venir.
+<break time="0.5s"/>
+[FR-Vocab] prendre.
+<break time="0.5s"/>
+[FR-Vocab] monter.
+<break time="0.5s"/>
+[FR-Vocab] descendre.
+<break time="0.5s"/>
+[FR-Vocab] conduire.
+<break time="0.5s"/>
+[FR-Vocab] marcher.
+<break time="0.5s"/>
+<break time="2.0s"/>
+
+[FR-Vocab] Je prends le métro tous les jours.
+<break time="1.0s"/>
+[FR-Vocab] Tu viens en voiture ou en bus ?
+<break time="1.0s"/>
+[FR-Vocab] La gare est loin d'ici ?
+<break time="1.0s"/>
+[FR-Vocab] Le train part du quai numéro 3.
+<break time="1.0s"/>
+[FR-Vocab] Un billet aller-retour pour Lyon, s'il vous plaît.
+<break time="1.0s"/>
+[FR-Vocab] Il faut prendre la correspondance à Châtelet.
+<break time="1.0s"/>
+[FR-Vocab] Tournez à gauche au prochain feu.
+<break time="1.0s"/>
+[FR-Vocab] Il n'y a plus d'essence.
+<break time="1.0s"/>
+[FR-Vocab] Je descends à la prochaine station.
+<break time="1.0s"/>
+[FR-Vocab] On y va à pied ou en bus ?
+<break time="1.0s"/>

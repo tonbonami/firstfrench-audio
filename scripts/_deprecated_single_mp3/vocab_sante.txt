@@ -1,0 +1,85 @@
+# Vocabulaire — La santé (건강)
+# voices: Vocab=warm-mother
+
+[FR-Vocab] avoir mal à la tête.
+<break time="0.5s"/>
+[FR-Vocab] avoir mal au ventre.
+<break time="0.5s"/>
+[FR-Vocab] avoir mal à la gorge.
+<break time="0.5s"/>
+[FR-Vocab] avoir mal au dos.
+<break time="0.5s"/>
+[FR-Vocab] avoir de la fièvre.
+<break time="0.5s"/>
+[FR-Vocab] avoir le nez qui coule.
+<break time="0.5s"/>
+[FR-Vocab] tousser.
+<break time="0.5s"/>
+[FR-Vocab] éternuer.
+<break time="0.5s"/>
+[FR-Vocab] se sentir fatigué.
+<break time="0.5s"/>
+[FR-Vocab] avoir des vertiges.
+<break time="0.5s"/>
+[FR-Vocab] vomir.
+<break time="0.5s"/>
+[FR-Vocab] grippe.
+<break time="0.5s"/>
+[FR-Vocab] allergie.
+<break time="0.5s"/>
+[FR-Vocab] fracture.
+<break time="0.5s"/>
+[FR-Vocab] hypertension.
+<break time="0.5s"/>
+[FR-Vocab] rhume.
+<break time="0.5s"/>
+[FR-Vocab] migraine.
+<break time="0.5s"/>
+[FR-Vocab] médecin.
+<break time="0.5s"/>
+[FR-Vocab] docteur.
+<break time="0.5s"/>
+[FR-Vocab] infirmier.
+<break time="0.5s"/>
+[FR-Vocab] infirmière.
+<break time="0.5s"/>
+[FR-Vocab] ordonnance.
+<break time="0.5s"/>
+[FR-Vocab] médicament.
+<break time="0.5s"/>
+[FR-Vocab] comprimé.
+<break time="0.5s"/>
+[FR-Vocab] sirop.
+<break time="0.5s"/>
+[FR-Vocab] pommade.
+<break time="0.5s"/>
+[FR-Vocab] consultation.
+<break time="0.5s"/>
+[FR-Vocab] rendez-vous.
+<break time="0.5s"/>
+[FR-Vocab] salle d'attente.
+<break time="0.5s"/>
+[FR-Vocab] assurance maladie.
+<break time="0.5s"/>
+<break time="2.0s"/>
+
+[FR-Vocab] Qu'est-ce qui ne va pas ?
+<break time="1.0s"/>
+[FR-Vocab] J'ai mal à la gorge et de la fièvre depuis deux jours.
+<break time="1.0s"/>
+[FR-Vocab] Je me sens vraiment mal.
+<break time="1.0s"/>
+[FR-Vocab] Je voudrais prendre rendez-vous avec le docteur Martin.
+<break time="1.0s"/>
+[FR-Vocab] Le plus tôt possible, s'il vous plaît.
+<break time="1.0s"/>
+[FR-Vocab] Vous avez quelque chose contre la toux ?
+<break time="1.0s"/>
+[FR-Vocab] Prenez ce sirop, trois fois par jour.
+<break time="1.0s"/>
+[FR-Vocab] J'ai le nez qui coule.
+<break time="1.0s"/>
+[FR-Vocab] J'ai des vertiges quand je me lève.
+<break time="1.0s"/>
+[FR-Vocab] Je dois prendre un médicament.
+<break time="1.0s"/>

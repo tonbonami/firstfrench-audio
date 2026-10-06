@@ -1,0 +1,99 @@
+# Vocabulaire — Le caractère et la personnalité (성격)
+# voices: Vocab=warm-mother
+
+[FR-Vocab] sympathique.
+<break time="0.5s"/>
+[FR-Vocab] sympa.
+<break time="0.5s"/>
+[FR-Vocab] gentil.
+<break time="0.5s"/>
+[FR-Vocab] gentille.
+<break time="0.5s"/>
+[FR-Vocab] courageux.
+<break time="0.5s"/>
+[FR-Vocab] courageuse.
+<break time="0.5s"/>
+[FR-Vocab] honnête.
+<break time="0.5s"/>
+[FR-Vocab] créatif.
+<break time="0.5s"/>
+[FR-Vocab] créative.
+<break time="0.5s"/>
+[FR-Vocab] sociable.
+<break time="0.5s"/>
+[FR-Vocab] travailleur.
+<break time="0.5s"/>
+[FR-Vocab] travailleuse.
+<break time="0.5s"/>
+[FR-Vocab] généreux.
+<break time="0.5s"/>
+[FR-Vocab] généreuse.
+<break time="0.5s"/>
+[FR-Vocab] drôle.
+<break time="0.5s"/>
+[FR-Vocab] paresseux.
+<break time="0.5s"/>
+[FR-Vocab] paresseuse.
+<break time="0.5s"/>
+[FR-Vocab] bavard.
+<break time="0.5s"/>
+[FR-Vocab] bavarde.
+<break time="0.5s"/>
+[FR-Vocab] têtu.
+<break time="0.5s"/>
+[FR-Vocab] têtue.
+<break time="0.5s"/>
+[FR-Vocab] susceptible.
+<break time="0.5s"/>
+[FR-Vocab] avare.
+<break time="0.5s"/>
+[FR-Vocab] impatient.
+<break time="0.5s"/>
+[FR-Vocab] impatiente.
+<break time="0.5s"/>
+[FR-Vocab] égoïste.
+<break time="0.5s"/>
+[FR-Vocab] réservé.
+<break time="0.5s"/>
+[FR-Vocab] réservée.
+<break time="0.5s"/>
+[FR-Vocab] timide.
+<break time="0.5s"/>
+[FR-Vocab] indépendant.
+<break time="0.5s"/>
+[FR-Vocab] indépendante.
+<break time="0.5s"/>
+[FR-Vocab] ambitieux.
+<break time="0.5s"/>
+[FR-Vocab] ambitieuse.
+<break time="0.5s"/>
+[FR-Vocab] perfectionniste.
+<break time="0.5s"/>
+[FR-Vocab] sensible.
+<break time="0.5s"/>
+[FR-Vocab] sérieux.
+<break time="0.5s"/>
+[FR-Vocab] sérieuse.
+<break time="0.5s"/>
+<break time="2.0s"/>
+
+[FR-Vocab] Comment tu es dans la vie ?
+<break time="1.0s"/>
+[FR-Vocab] Je suis plutôt réservé mais honnête.
+<break time="1.0s"/>
+[FR-Vocab] Il est vraiment sympa.
+<break time="1.0s"/>
+[FR-Vocab] Elle est très travailleuse.
+<break time="1.0s"/>
+[FR-Vocab] Tu as des défauts ?
+<break time="1.0s"/>
+[FR-Vocab] Je suis un peu perfectionniste et impatient.
+<break time="1.0s"/>
+[FR-Vocab] Il est têtu comme une mule.
+<break time="1.0s"/>
+[FR-Vocab] C'est quelqu'un de très gentil.
+<break time="1.0s"/>
+[FR-Vocab] Elle est créative et ambitieuse.
+<break time="1.0s"/>
+[FR-Vocab] Il a un caractère difficile.
+<break time="1.0s"/>

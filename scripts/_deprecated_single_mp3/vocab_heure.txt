@@ -1,0 +1,87 @@
+# Vocabulaire — L'heure et le temps (시간)
+# voices: Vocab=warm-mother
+
+[FR-Vocab] Quelle heure est-il.
+<break time="0.5s"/>
+[FR-Vocab] Il est une heure.
+<break time="0.5s"/>
+[FR-Vocab] Il est deux heures.
+<break time="0.5s"/>
+[FR-Vocab] Il est midi.
+<break time="0.5s"/>
+[FR-Vocab] Il est minuit.
+<break time="0.5s"/>
+[FR-Vocab] À quelle heure.
+<break time="0.5s"/>
+[FR-Vocab] et quart.
+<break time="0.5s"/>
+[FR-Vocab] et demie.
+<break time="0.5s"/>
+[FR-Vocab] moins le quart.
+<break time="0.5s"/>
+[FR-Vocab] du matin.
+<break time="0.5s"/>
+[FR-Vocab] de l'après-midi.
+<break time="0.5s"/>
+[FR-Vocab] du soir.
+<break time="0.5s"/>
+[FR-Vocab] aube.
+<break time="0.5s"/>
+[FR-Vocab] matin.
+<break time="0.5s"/>
+[FR-Vocab] matinée.
+<break time="0.5s"/>
+[FR-Vocab] midi.
+<break time="0.5s"/>
+[FR-Vocab] après-midi.
+<break time="0.5s"/>
+[FR-Vocab] soir.
+<break time="0.5s"/>
+[FR-Vocab] soirée.
+<break time="0.5s"/>
+[FR-Vocab] nuit.
+<break time="0.5s"/>
+[FR-Vocab] minuit.
+<break time="0.5s"/>
+[FR-Vocab] pendant.
+<break time="0.5s"/>
+[FR-Vocab] depuis.
+<break time="0.5s"/>
+[FR-Vocab] dans.
+<break time="0.5s"/>
+[FR-Vocab] il y a.
+<break time="0.5s"/>
+[FR-Vocab] tous les jours.
+<break time="0.5s"/>
+[FR-Vocab] toutes les semaines.
+<break time="0.5s"/>
+[FR-Vocab] une fois par jour.
+<break time="0.5s"/>
+[FR-Vocab] deux fois par semaine.
+<break time="0.5s"/>
+[FR-Vocab] toujours.
+<break time="0.5s"/>
+[FR-Vocab] maintenant.
+<break time="0.5s"/>
+<break time="2.0s"/>
+
+[FR-Vocab] Quelle heure est-il ?
+<break time="1.0s"/>
+[FR-Vocab] Il est trois heures et quart.
+<break time="1.0s"/>
+[FR-Vocab] Il est six heures et demie.
+<break time="1.0s"/>
+[FR-Vocab] Il est sept heures moins le quart.
+<break time="1.0s"/>
+[FR-Vocab] Le train part à dix-huit heures trente.
+<break time="1.0s"/>
+[FR-Vocab] Le film commence dans vingt minutes.
+<break time="1.0s"/>
+[FR-Vocab] J'apprends le français depuis six mois.
+<break time="1.0s"/>
+[FR-Vocab] Je t'ai attendu pendant une heure.
+<break time="1.0s"/>
+[FR-Vocab] Il y a deux jours, il neigeait.
+<break time="1.0s"/>
+[FR-Vocab] Je fais du sport tous les matins.
+<break time="1.0s"/>
