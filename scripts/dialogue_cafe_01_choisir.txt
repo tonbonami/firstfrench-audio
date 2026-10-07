@@ -1,0 +1,9 @@
+# Au café — Scene 1: 뭐 마실지 정하기
+# voices: Emma=bright-female Thomas=bright-male
+
+[FR-Emma] Tu veux boire quoi ?
+<break time="1.0s"/>
+[FR-Thomas] Je vais prendre un espresso. Et toi ?
+<break time="1.0s"/>
+[FR-Emma] Moi, un café au lait. Je ne prends pas de sucre.
+<break time="2.0s"/>

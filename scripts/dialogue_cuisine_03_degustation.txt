@@ -1,0 +1,9 @@
+# En cuisine — Scene 3: 맛 보기
+# voices: Sophie=bright-female Lucas=lively-male
+
+[FR-Sophie] Bon, c'est prêt ! Goûte !
+<break time="1.0s"/>
+[FR-Lucas] Hmm, c'est délicieux ! Toi aussi, goûte une bouchée.
+<break time="1.0s"/>
+[FR-Sophie] Vraiment ? On a bien réussi ! Maintenant, mettons le couvert !
+<break time="2.0s"/>

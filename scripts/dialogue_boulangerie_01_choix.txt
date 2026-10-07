@@ -1,0 +1,9 @@
+# À la boulangerie — Scene 1: 빵 고르기
+# voices: Marie=bright-female Paul=lively-male Vendeuse=older-female
+
+[FR-Marie] C'est combien, cette baguette ?
+<break time="1.0s"/>
+[FR-Paul] Il y a des croissants ? J'ai envie d'en manger ce matin.
+<break time="1.0s"/>
+[FR-Vendeuse] Oui, on a des croissants au beurre et au chocolat.
+<break time="2.0s"/>

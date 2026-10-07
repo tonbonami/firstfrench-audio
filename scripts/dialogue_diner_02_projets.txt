@@ -1,0 +1,11 @@
+# Au dîner — Scene 2: 미래 계획
+# voices: Maman=warm-mother Lea=bright-female
+
+[FR-Maman] Tu vas faire tes devoirs après le dîner ?
+<break time="1.0s"/>
+[FR-Lea] Oui, maman. Et puis je vais appeler mon ami.
+<break time="1.0s"/>
+[FR-Maman] D'accord. Tu dois dormir à vingt et une heures, d'accord ?
+<break time="1.0s"/>
+[FR-Lea] Oui, maman. Je te le promets !
+<break time="2.0s"/>

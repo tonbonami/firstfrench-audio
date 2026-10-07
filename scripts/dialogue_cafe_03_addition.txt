@@ -1,0 +1,11 @@
+# Au café — Scene 3: 계산하기
+# voices: Emma=bright-female Thomas=bright-male
+
+[FR-Emma] Il n'y a pas de Wi-Fi ici ?
+<break time="1.0s"/>
+[FR-Thomas] Je ne sais pas. Je vais demander au serveur s'il y a du Wi-Fi.
+<break time="1.0s"/>
+[FR-Emma] Ah oui, je n'ai pas ma carte. Je peux payer en espèces ?
+<break time="1.0s"/>
+[FR-Thomas] Oui, ils acceptent les espèces. Ne t'inquiète pas.
+<break time="2.0s"/>

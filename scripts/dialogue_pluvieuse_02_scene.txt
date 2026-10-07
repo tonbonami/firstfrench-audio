@@ -1,4 +1,4 @@
-# Une journée pluvieuse — Scene 2: 어떤 일이 있었는지
+# Une journée pluvieuse — Scene 2: 어떤 일이 있었는지 (2026-10 본문 수정 반영)
 # voices: Lea=bright-female Marc=lively-male
 
 [FR-Marc] Et qu'est-ce que tu as fait ?
@@ -7,5 +7,5 @@
 <break time="1.0s"/>
 [FR-Marc] Tu as fait quoi à la bibliothèque ?
 <break time="1.0s"/>
-[FR-Lea] J'ai continué le livre que je lisais. Mais mes cheveux étaient tellement trempés qu'ils gouttaient.
+[FR-Lea] J'ai continué à lire le livre que je lisais. Mais mes cheveux étaient tellement trempés qu'ils gouttaient.
 <break time="2.0s"/>

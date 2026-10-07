@@ -1,0 +1,11 @@
+# À la gare — Scene 2: 티켓 구매
+# voices: Julien=bright-male Claire=bright-female Agent=older-female
+
+[FR-Agent] Aller simple ou aller-retour ?
+<break time="1.0s"/>
+[FR-Julien] Deux allers-retours, s'il vous plaît.
+<break time="1.0s"/>
+[FR-Agent] Vous voudriez la première classe ou la deuxième classe ?
+<break time="1.0s"/>
+[FR-Claire] La deuxième classe, s'il vous plaît. C'est combien ?
+<break time="2.0s"/>

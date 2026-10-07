@@ -1,0 +1,11 @@
+# Au dîner — Scene 1: 식사 시작
+# voices: Maman=warm-mother Lea=bright-female
+
+[FR-Maman] Bonjour Léa ! Comment ça va aujourd'hui ?
+<break time="1.0s"/>
+[FR-Lea] Salut, maman ! Ça va bien. J'ai faim !
+<break time="1.0s"/>
+[FR-Maman] Voilà du poulet et des légumes. Bon appétit !
+<break time="1.0s"/>
+[FR-Lea] Merci, maman ! Ça a l'air bon !
+<break time="2.0s"/>

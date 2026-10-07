@@ -1,0 +1,11 @@
+# Chez le médecin — Scene 3: 처방
+# voices: Pierre=lively-male Martin=older-male
+
+[FR-Martin] Pendant sept jours, deux fois par jour. Il est important de vous reposer.
+<break time="1.0s"/>
+[FR-Pierre] Je peux manger normalement ?
+<break time="1.0s"/>
+[FR-Martin] Oui, mais évitez les aliments froids.
+<break time="1.0s"/>
+[FR-Pierre] D'accord. Merci beaucoup, docteur.
+<break time="2.0s"/>

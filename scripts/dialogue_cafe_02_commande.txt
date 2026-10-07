@@ -1,0 +1,11 @@
+# Au café — Scene 2: 주문하기
+# voices: Emma=bright-female Thomas=bright-male Serveur=older-male
+
+[FR-Serveur] Vous désirez ?
+<break time="1.0s"/>
+[FR-Emma] Un espresso et un café au lait, s'il vous plaît.
+<break time="1.0s"/>
+[FR-Serveur] Et des croissants ? Ils sortent du four.
+<break time="1.0s"/>
+[FR-Thomas] Non merci. On prend seulement les boissons.
+<break time="2.0s"/>

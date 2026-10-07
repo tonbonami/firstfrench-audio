@@ -1,0 +1,11 @@
+# À la gare — Scene 3: 출발 전
+# voices: Julien=bright-male Claire=bright-female Agent=older-female
+
+[FR-Agent] Ce sera quatre-vingt-six euros pour deux personnes.
+<break time="1.0s"/>
+[FR-Julien] Je vais payer par carte.
+<break time="1.0s"/>
+[FR-Claire] Et si le train était en retard ?
+<break time="1.0s"/>
+[FR-Julien] Ne t'inquiète pas, on a largement le temps.
+<break time="2.0s"/>

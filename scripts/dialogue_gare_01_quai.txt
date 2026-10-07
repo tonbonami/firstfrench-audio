@@ -1,0 +1,9 @@
+# À la gare — Scene 1: 플랫폼 확인
+# voices: Julien=bright-male Claire=bright-female
+
+[FR-Julien] C'est à quelle heure, le prochain train pour Lyon ?
+<break time="1.0s"/>
+[FR-Claire] Il est à quatorze heures trente-deux. C'est le quai numéro un.
+<break time="1.0s"/>
+[FR-Julien] On pourrait avoir deux billets, s'il vous plaît ?
+<break time="2.0s"/>

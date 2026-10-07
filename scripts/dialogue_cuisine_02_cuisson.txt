@@ -1,0 +1,13 @@
+# En cuisine — Scene 2: 요리 진행 중
+# voices: Sophie=bright-female Lucas=lively-male
+
+[FR-Lucas] L'eau bout déjà ?
+<break time="1.0s"/>
+[FR-Sophie] Oui, ça bout ! Allez, jette les pâtes dans l'eau !
+<break time="1.0s"/>
+[FR-Lucas] D'accord, je le fais. Comment va le poulet ? Ça ne brûle pas ?
+<break time="1.0s"/>
+[FR-Sophie] Non, tout va bien. Mais ajoute un peu de sel, s'il te plaît !
+<break time="1.0s"/>
+[FR-Lucas] D'accord ! Je pense que c'est prêt dans cinq minutes.
+<break time="2.0s"/>

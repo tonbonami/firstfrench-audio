@@ -1,0 +1,11 @@
+# À la boulangerie — Scene 3: 계산하기
+# voices: Marie=bright-female Paul=lively-male Vendeuse=older-female
+
+[FR-Paul] Je peux payer par carte ?
+<break time="1.0s"/>
+[FR-Vendeuse] Oui, bien sûr. Le terminal est là.
+<break time="1.0s"/>
+[FR-Marie] C'est combien en tout ?
+<break time="1.0s"/>
+[FR-Paul] C'est trois euros quarante. C'est moi qui paie.
+<break time="2.0s"/>

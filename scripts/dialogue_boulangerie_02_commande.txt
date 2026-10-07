@@ -1,0 +1,11 @@
+# À la boulangerie — Scene 2: 주문하기
+# voices: Marie=bright-female Paul=lively-male Vendeuse=older-female
+
+[FR-Marie] Deux croissants au chocolat, s'il vous plaît.
+<break time="1.0s"/>
+[FR-Paul] C'est combien, la baguette ?
+<break time="1.0s"/>
+[FR-Vendeuse] La baguette, c'est un euro vingt.
+<break time="1.0s"/>
+[FR-Marie] Alors, une baguette aussi, s'il vous plaît.
+<break time="2.0s"/>

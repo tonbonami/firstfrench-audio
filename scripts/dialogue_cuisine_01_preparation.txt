@@ -1,0 +1,13 @@
+# En cuisine — Scene 1: 요리 준비하기
+# voices: Sophie=bright-female Lucas=lively-male
+
+[FR-Sophie] Lucas, qu'est-ce qu'on prépare ce soir ?
+<break time="1.0s"/>
+[FR-Lucas] Quelque chose de simple. Et si on faisait des pâtes au poulet ?
+<break time="1.0s"/>
+[FR-Sophie] Bonne idée ! Mais d'abord, nous devons bien préparer les ingrédients.
+<break time="1.0s"/>
+[FR-Lucas] D'accord. Tu peux remplir une casserole d'eau ?
+<break time="1.0s"/>
+[FR-Sophie] Bien sûr, je fais chauffer. Tu peux découper le poulet ?
+<break time="2.0s"/>

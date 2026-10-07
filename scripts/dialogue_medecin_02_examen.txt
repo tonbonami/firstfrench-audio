@@ -1,0 +1,11 @@
+# Chez le médecin — Scene 2: 진찰
+# voices: Pierre=lively-male Martin=older-male
+
+[FR-Martin] Ouvrez la bouche, s'il vous plaît. Ah, votre gorge est très enflée.
+<break time="1.0s"/>
+[FR-Pierre] C'est grave ?
+<break time="1.0s"/>
+[FR-Martin] Non, c'est une angine. Je vais vous prescrire des antibiotiques.
+<break time="1.0s"/>
+[FR-Pierre] Pendant combien de jours ?
+<break time="2.0s"/>

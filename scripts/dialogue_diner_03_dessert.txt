@@ -1,0 +1,9 @@
+# Au dîner — Scene 3: 식사 후 대화
+# voices: Maman=warm-mother Lea=bright-female
+
+[FR-Maman] C'était bon ? Tu veux encore ?
+<break time="1.0s"/>
+[FR-Lea] Non, c'est assez. Mais tu as un dessert ?
+<break time="1.0s"/>
+[FR-Maman] Bien sûr ! Je vais prendre de la glace maintenant.
+<break time="2.0s"/>

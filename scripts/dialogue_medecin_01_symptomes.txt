@@ -1,0 +1,9 @@
+# Chez le médecin — Scene 1: 증상 설명
+# voices: Pierre=lively-male Martin=older-male
+
+[FR-Pierre] Docteur, j'ai mal à la gorge et de la fièvre depuis hier.
+<break time="1.0s"/>
+[FR-Martin] Depuis combien de temps exactement ?
+<break time="1.0s"/>
+[FR-Pierre] Depuis hier soir. Je tousse aussi.
+<break time="2.0s"/>
