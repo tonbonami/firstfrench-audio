@@ -1,0 +1,11 @@
+# DELF A1 듣기 연습 2 — 역 안내 방송 — 두 번 들려줌
+# voices: Annonce=older-female
+
+[FR-Annonce] Mesdames et messieurs, le train à destination de Lyon, prévu à dix heures quarante-cinq, partira avec vingt minutes de retard. Il partira de la voie trois. Merci de votre compréhension.
+<break time="1.0s"/>
+<break time="2.0s"/>
+<break time="2.0s"/>
+[FR-Annonce] Mesdames et messieurs, le train à destination de Lyon, prévu à dix heures quarante-cinq, partira avec vingt minutes de retard. Il partira de la voie trois. Merci de votre compréhension.
+<break time="1.0s"/>
+<break time="2.0s"/>
+<break time="2.0s"/>

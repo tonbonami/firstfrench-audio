@@ -1,0 +1,103 @@
+# DELF A1 말하기 1부 — 질문 → (4초 멈춤: 직접 답하기) → 모범 답변
+# voices: Examinateur=older-male Candidate=bright-female
+
+[FR-Examinateur] Comment vous appelez-vous ?
+<break time="2.0s"/>
+<break time="2.0s"/>
+[FR-Candidate] Je m'appelle Minji Kim.
+<break time="2.0s"/>
+[FR-Examinateur] Vous pouvez épeler votre nom ?
+<break time="2.0s"/>
+<break time="2.0s"/>
+[FR-Candidate] Oui : K, I, M.
+<break time="2.0s"/>
+[FR-Examinateur] Quel âge avez-vous ?
+<break time="2.0s"/>
+<break time="2.0s"/>
+[FR-Candidate] J'ai vingt-cinq ans.
+<break time="2.0s"/>
+[FR-Examinateur] Vous êtes de quelle nationalité ?
+<break time="2.0s"/>
+<break time="2.0s"/>
+[FR-Candidate] Je suis coréenne.
+<break time="2.0s"/>
+[FR-Examinateur] Où habitez-vous ?
+<break time="2.0s"/>
+<break time="2.0s"/>
+[FR-Candidate] J'habite à Séoul, près de la gare.
+<break time="2.0s"/>
+[FR-Examinateur] Qu'est-ce que vous faites dans la vie ?
+<break time="2.0s"/>
+<break time="2.0s"/>
+[FR-Candidate] Je suis étudiante.
+<break time="2.0s"/>
+[FR-Examinateur] Vous avez des frères et sœurs ?
+<break time="2.0s"/>
+<break time="2.0s"/>
+[FR-Candidate] Oui, j'ai un frère.
+<break time="2.0s"/>
+[FR-Examinateur] Vous êtes mariée ?
+<break time="2.0s"/>
+<break time="2.0s"/>
+[FR-Candidate] Non, je suis célibataire.
+<break time="2.0s"/>
+[FR-Examinateur] Qu'est-ce que vous aimez faire le week-end ?
+<break time="2.0s"/>
+<break time="2.0s"/>
+[FR-Candidate] J'aime lire et faire du vélo.
+<break time="2.0s"/>
+[FR-Examinateur] Quel est votre plat préféré ?
+<break time="2.0s"/>
+<break time="2.0s"/>
+[FR-Candidate] Mon plat préféré, c'est le bibimbap.
+<break time="2.0s"/>
+[FR-Examinateur] Vous faites du sport ?
+<break time="2.0s"/>
+<break time="2.0s"/>
+[FR-Candidate] Oui, je fais du yoga.
+<break time="2.0s"/>
+[FR-Examinateur] Pourquoi est-ce que vous apprenez le français ?
+<break time="2.0s"/>
+<break time="2.0s"/>
+[FR-Candidate] Parce que j'aime la culture française.
+<break time="2.0s"/>
+[FR-Examinateur] Vous apprenez le français depuis quand ?
+<break time="2.0s"/>
+<break time="2.0s"/>
+[FR-Candidate] Depuis six mois.
+<break time="2.0s"/>
+[FR-Examinateur] Vous parlez d'autres langues ?
+<break time="2.0s"/>
+<break time="2.0s"/>
+[FR-Candidate] Je parle coréen, anglais et un peu français.
+<break time="2.0s"/>
+[FR-Examinateur] Parlez-moi de votre famille.
+<break time="2.0s"/>
+<break time="2.0s"/>
+[FR-Candidate] Nous sommes quatre : mon père, ma mère, mon frère et moi.
+<break time="2.0s"/>
+[FR-Examinateur] Comment est votre appartement ?
+<break time="2.0s"/>
+<break time="2.0s"/>
+[FR-Candidate] Il est petit, mais il est calme. Il y a deux chambres.
+<break time="2.0s"/>
+[FR-Examinateur] Qu'est-ce que vous faites le matin ?
+<break time="2.0s"/>
+<break time="2.0s"/>
+[FR-Candidate] Je me lève à sept heures et je prends le bus.
+<break time="2.0s"/>
+[FR-Examinateur] Quelle est votre saison préférée ?
+<break time="2.0s"/>
+<break time="2.0s"/>
+[FR-Candidate] J'aime le printemps, parce qu'il fait doux.
+<break time="2.0s"/>
+[FR-Examinateur] Vous avez un animal ?
+<break time="2.0s"/>
+<break time="2.0s"/>
+[FR-Candidate] Oui, j'ai un chat. Il s'appelle Nabi.
+<break time="2.0s"/>
+[FR-Examinateur] Quel est votre jour préféré ?
+<break time="2.0s"/>
+<break time="2.0s"/>
+[FR-Candidate] Le samedi, parce que je ne travaille pas.
+<break time="2.0s"/>

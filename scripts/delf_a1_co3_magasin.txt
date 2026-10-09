@@ -1,0 +1,11 @@
+# DELF A1 듣기 연습 3 — 가게 안내 방송 — 두 번 들려줌
+# voices: Annonce=bright-female
+
+[FR-Annonce] Chers clients, aujourd'hui seulement, tous les pulls sont à moins trente pour cent, au deuxième étage. Le magasin ferme à dix-neuf heures. Bonne journée !
+<break time="1.0s"/>
+<break time="2.0s"/>
+<break time="2.0s"/>
+[FR-Annonce] Chers clients, aujourd'hui seulement, tous les pulls sont à moins trente pour cent, au deuxième étage. Le magasin ferme à dix-neuf heures. Bonne journée !
+<break time="1.0s"/>
+<break time="2.0s"/>
+<break time="2.0s"/>

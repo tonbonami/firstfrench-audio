@@ -1,0 +1,27 @@
+# DELF A1 말하기 3부 — 빵집 역할극 (따라 하기: 손님 대사 자리 비움)
+# voices: Boulanger=older-male
+
+[FR-Boulanger] Bonjour, vous désirez ?
+<break time="2.0s"/>
+<break time="2.0s"/>
+<break time="2.0s"/>
+[FR-Boulanger] Voilà. Et avec ça ?
+<break time="2.0s"/>
+<break time="2.0s"/>
+<break time="2.0s"/>
+[FR-Boulanger] Oui, bien sûr.
+<break time="2.0s"/>
+<break time="2.0s"/>
+<break time="2.0s"/>
+[FR-Boulanger] Un euro vingt.
+<break time="2.0s"/>
+<break time="2.0s"/>
+<break time="2.0s"/>
+[FR-Boulanger] Ça fait cinq euros dix.
+<break time="2.0s"/>
+<break time="2.0s"/>
+<break time="2.0s"/>
+[FR-Boulanger] Oui, bien sûr.
+<break time="2.0s"/>
+<break time="2.0s"/>
+<break time="2.0s"/>

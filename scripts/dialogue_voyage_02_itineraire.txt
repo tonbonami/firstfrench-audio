@@ -1,7 +1,7 @@
 # Discuter d'un voyage — Scene 2: 일정 짜기 (2026-10 본문 수정 반영)
 # voices: Camille=bright-female Theo=bright-male
 
-[FR-Camille] Exactement. On prendrait le train de nuit depuis Paris, ça ferait cinq heures.
+[FR-Camille] Exactement. On prendrait le train de nuit depuis Paris, ça ferait environ quatorze heures.
 <break time="1.0s"/>
 [FR-Theo] Moi, je préférerais Airbnb plutôt qu'un hôtel — c'est plus chaleureux.
 <break time="1.0s"/>

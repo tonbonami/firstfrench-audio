@@ -1,0 +1,31 @@
+# DELF A1 듣기 연습 4 — 짧은 대화 — 두 번 들려줌
+# voices: Camille=bright-female Hugo=bright-male
+
+[FR-Camille] Tu veux faire quoi demain ?
+<break time="1.0s"/>
+[FR-Hugo] Il va faire beau. On peut faire un pique-nique au parc ?
+<break time="1.0s"/>
+[FR-Camille] Bonne idée ! J'apporte des sandwichs.
+<break time="1.0s"/>
+[FR-Hugo] Et moi, des fruits et de l'eau.
+<break time="1.0s"/>
+[FR-Camille] On se retrouve à midi ?
+<break time="1.0s"/>
+[FR-Hugo] D'accord, à midi devant la fontaine.
+<break time="1.0s"/>
+<break time="2.0s"/>
+<break time="2.0s"/>
+[FR-Camille] Tu veux faire quoi demain ?
+<break time="1.0s"/>
+[FR-Hugo] Il va faire beau. On peut faire un pique-nique au parc ?
+<break time="1.0s"/>
+[FR-Camille] Bonne idée ! J'apporte des sandwichs.
+<break time="1.0s"/>
+[FR-Hugo] Et moi, des fruits et de l'eau.
+<break time="1.0s"/>
+[FR-Camille] On se retrouve à midi ?
+<break time="1.0s"/>
+[FR-Hugo] D'accord, à midi devant la fontaine.
+<break time="1.0s"/>
+<break time="2.0s"/>
+<break time="2.0s"/>

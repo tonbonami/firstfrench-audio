@@ -1,0 +1,11 @@
+# DELF A1 듣기 연습 1 — 전화 메시지 — 두 번 들려줌
+# voices: Paul=lively-male
+
+[FR-Paul] Salut Léa, c'est Paul. On va au cinéma samedi soir avec Marc. Le film commence à vingt heures trente. On se retrouve devant le cinéma à vingt heures et quart. Rappelle-moi au zéro six, douze, trente-quatre, cinquante-six, soixante-dix-huit. Bisous !
+<break time="1.0s"/>
+<break time="2.0s"/>
+<break time="2.0s"/>
+[FR-Paul] Salut Léa, c'est Paul. On va au cinéma samedi soir avec Marc. Le film commence à vingt heures trente. On se retrouve devant le cinéma à vingt heures et quart. Rappelle-moi au zéro six, douze, trente-quatre, cinquante-six, soixante-dix-huit. Bisous !
+<break time="1.0s"/>
+<break time="2.0s"/>
+<break time="2.0s"/>

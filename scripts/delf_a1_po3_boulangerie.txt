@@ -1,0 +1,27 @@
+# DELF A1 말하기 3부 — 빵집 역할극 (전체 대화)
+# voices: Boulanger=older-male Cliente=bright-female
+
+[FR-Boulanger] Bonjour, vous désirez ?
+<break time="1.0s"/>
+[FR-Cliente] Bonjour ! Je voudrais une baguette et deux croissants, s'il vous plaît.
+<break time="1.0s"/>
+[FR-Boulanger] Voilà. Et avec ça ?
+<break time="1.0s"/>
+[FR-Cliente] Vous avez des pains au chocolat ?
+<break time="1.0s"/>
+[FR-Boulanger] Oui, bien sûr.
+<break time="1.0s"/>
+[FR-Cliente] C'est combien, un pain au chocolat ?
+<break time="1.0s"/>
+[FR-Boulanger] Un euro vingt.
+<break time="1.0s"/>
+[FR-Cliente] Alors, un pain au chocolat aussi. Ça fait combien en tout ?
+<break time="1.0s"/>
+[FR-Boulanger] Ça fait cinq euros dix.
+<break time="1.0s"/>
+[FR-Cliente] Je peux payer par carte ?
+<break time="1.0s"/>
+[FR-Boulanger] Oui, bien sûr.
+<break time="1.0s"/>
+[FR-Cliente] Merci beaucoup. Au revoir, bonne journée !
+<break time="1.0s"/>
