@@ -1,0 +1,12 @@
+# Lisons Le Petit Prince — Chapitre 26 / Scène 16: 1년이 되는 밤 (2026-10 원문 복원)
+# voices: Narrator=lisons-narrator
+
+[FR-Narrator] Petit bonhomme, je veux encore t'entendre rire…
+<break time="1.0s"/>
+[FR-Narrator] Mais il me dit :
+<break time="1.0s"/>
+[FR-Narrator] Cette nuit, ça fera un an. Mon étoile se trouvera juste au-dessus de l'endroit où je suis tombé l'année dernière…
+<break time="1.0s"/>
+[FR-Narrator] Petit bonhomme, n'est-ce pas que c'est un mauvais rêve cette histoire de serpent et de rendez-vous et d'étoile…
+<break time="1.0s"/>
+[FR-Narrator] Mais il ne répondit pas à ma question.

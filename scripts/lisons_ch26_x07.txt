@@ -1,0 +1,12 @@
+# Lisons Le Petit Prince — Chapitre 26 / Scène 7: 좋은 독을 가졌니? (2026-10 원문 복원)
+# voices: Narrator=lisons-narrator
+
+[FR-Narrator] J'étais à vingt mètres du mur et je ne voyais toujours rien.
+<break time="1.0s"/>
+[FR-Narrator] Le petit prince dit encore, après un silence :
+<break time="1.0s"/>
+[FR-Narrator] Tu as du bon venin ? Tu es sûr de ne pas me faire souffrir longtemps ?
+<break time="1.0s"/>
+[FR-Narrator] Je fis halte, le cœur serré, mais je ne comprenais toujours pas.
+<break time="1.0s"/>
+[FR-Narrator] Maintenant va-t'en, dit-il… je veux redescendre !

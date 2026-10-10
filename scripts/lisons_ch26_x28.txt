@@ -1,0 +1,8 @@
+# Lisons Le Petit Prince — Chapitre 26 / Scène 28: 낡은 나무껍질 (2026-10 원문 복원)
+# voices: Narrator=lisons-narrator
+
+[FR-Narrator] Mais ce sera comme une vieille écorce abandonnée. Ce n'est pas triste les vieilles écorces…
+<break time="1.0s"/>
+[FR-Narrator] Moi je me taisais.
+<break time="1.0s"/>
+[FR-Narrator] Il se découragea un peu. Mais il fit encore un effort :

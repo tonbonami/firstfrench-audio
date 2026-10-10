@@ -1,0 +1,6 @@
+# Lisons Le Petit Prince — Chapitre 26 / Scène 20: 사람마다 다른 별 (2026-10 원문 복원)
+# voices: Narrator=lisons-narrator
+
+[FR-Narrator] Les gens ont des étoiles qui ne sont pas les mêmes. Pour les uns, qui voyagent, les étoiles sont des guides. Pour d'autres elles ne sont rien que de petites lumières. Pour d'autres, qui sont savants, elles sont des problèmes. Pour mon businessman elles étaient de l'or. Mais toutes ces étoiles-là se taisent. Toi, tu auras des étoiles comme personne n'en a…
+<break time="1.0s"/>
+[FR-Narrator] Que veux-tu dire ?

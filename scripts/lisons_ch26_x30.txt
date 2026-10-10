@@ -1,0 +1,10 @@
+# Lisons Le Petit Prince — Chapitre 26 / Scène 30: 내 꽃은 너무 약해 (2026-10 원문 복원)
+# voices: Narrator=lisons-narrator
+
+[FR-Narrator] C'est là. Laisse-moi faire un pas tout seul.
+<break time="1.0s"/>
+[FR-Narrator] Et il s'assit parce qu'il avait peur.
+<break time="1.0s"/>
+[FR-Narrator] Il dit encore :
+<break time="1.0s"/>
+[FR-Narrator] Tu sais… ma fleur… j'en suis responsable ! Et elle est tellement faible ! Et elle est tellement naïve. Elle a quatre épines de rien du tout pour la protéger contre le monde…

@@ -1,0 +1,12 @@
+# Lisons Le Petit Prince — Chapitre 26 / Scène 27: 너무 무거워 (2026-10 원문 복원)
+# voices: Narrator=lisons-narrator
+
+[FR-Narrator] Mais il se tourmenta encore :
+<break time="1.0s"/>
+[FR-Narrator] Tu as eu tort. Tu auras de la peine. J'aurai l'air d'être mort et ce ne sera pas vrai…
+<break time="1.0s"/>
+[FR-Narrator] Moi je me taisais.
+<break time="1.0s"/>
+[FR-Narrator] Tu comprends. C'est trop loin. Je ne peux pas emporter ce corps-là. C'est trop lourd.
+<break time="1.0s"/>
+[FR-Narrator] Moi je me taisais.

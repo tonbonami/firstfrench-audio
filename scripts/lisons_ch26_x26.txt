@@ -1,0 +1,8 @@
+# Lisons Le Petit Prince — Chapitre 26 / Scène 26: 그날 밤 (2026-10 원문 복원)
+# voices: Narrator=lisons-narrator
+
+[FR-Narrator] Cette nuit-là je ne le vis pas se mettre en route. Il s'était évadé sans bruit. Quand je réussis à le rejoindre il marchait décidé, d'un pas rapide. Il me dit seulement :
+<break time="1.0s"/>
+[FR-Narrator] Ah ! tu es là…
+<break time="1.0s"/>
+[FR-Narrator] Et il me prit par la main.

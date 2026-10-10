@@ -1,0 +1,8 @@
+# Lisons Le Petit Prince — Chapitre 26 / Scène 31: 한 걸음 (2026-10 원문 복원)
+# voices: Narrator=lisons-narrator
+
+[FR-Narrator] Moi je m'assis parce que je ne pouvais plus me tenir debout. Il dit :
+<break time="1.0s"/>
+[FR-Narrator] Voilà… C'est tout…
+<break time="1.0s"/>
+[FR-Narrator] Il hésita encore un peu, puis il se releva. Il fit un pas. Moi je ne pouvais pas bouger.

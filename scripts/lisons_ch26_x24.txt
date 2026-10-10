@@ -1,0 +1,12 @@
+# Lisons Le Petit Prince — Chapitre 26 / Scène 24: 오늘 밤엔 오지 마 (2026-10 원문 복원)
+# voices: Narrator=lisons-narrator
+
+[FR-Narrator] Puis il redevint sérieux :
+<break time="1.0s"/>
+[FR-Narrator] Cette nuit… tu sais… ne viens pas.
+<break time="1.0s"/>
+[FR-Narrator] Je ne te quitterai pas.
+<break time="1.0s"/>
+[FR-Narrator] J'aurai l'air d'avoir mal… j'aurai un peu l'air de mourir. C'est comme ça. Ne viens pas voir ça, ce n'est pas la peine…
+<break time="1.0s"/>
+[FR-Narrator] Je ne te quitterai pas.

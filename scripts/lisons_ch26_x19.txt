@@ -1,0 +1,10 @@
+# Lisons Le Petit Prince — Chapitre 26 / Scène 19: 그게 내 선물이야 (2026-10 원문 복원)
+# voices: Narrator=lisons-narrator
+
+[FR-Narrator] Il rit encore.
+<break time="1.0s"/>
+[FR-Narrator] Ah ! petit bonhomme, petit bonhomme j'aime entendre ce rire !
+<break time="1.0s"/>
+[FR-Narrator] Justement ce sera mon cadeau… ce sera comme pour l'eau…
+<break time="1.0s"/>
+[FR-Narrator] Que veux-tu dire ?

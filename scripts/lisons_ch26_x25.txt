@@ -1,0 +1,12 @@
+# Lisons Le Petit Prince — Chapitre 26 / Scène 25: 뱀은 고약해 (2026-10 원문 복원)
+# voices: Narrator=lisons-narrator
+
+[FR-Narrator] Mais il était soucieux.
+<break time="1.0s"/>
+[FR-Narrator] Je te dis ça… c'est à cause aussi du serpent. Il ne faut pas qu'il te morde… Les serpents, c'est méchant. Ça peut mordre pour le plaisir…
+<break time="1.0s"/>
+[FR-Narrator] Je ne te quitterai pas.
+<break time="1.0s"/>
+[FR-Narrator] Mais quelque chose le rassura :
+<break time="1.0s"/>
+[FR-Narrator] C'est vrai qu'ils n'ont plus de venin pour la seconde morsure…

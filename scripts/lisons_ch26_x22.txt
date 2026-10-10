@@ -1,0 +1,6 @@
+# Lisons Le Petit Prince — Chapitre 26 / Scène 22: 슬픔이 가라앉으면 (2026-10 원문 복원)
+# voices: Narrator=lisons-narrator
+
+[FR-Narrator] Et il rit encore.
+<break time="1.0s"/>
+[FR-Narrator] Et quand tu seras consolé (on se console toujours) tu seras content de m'avoir connu. Tu seras toujours mon ami. Tu auras envie de rire avec moi. Et tu ouvriras parfois ta fenêtre, comme ça, pour le plaisir…

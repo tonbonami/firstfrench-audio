@@ -1,0 +1,10 @@
+# Lisons Le Petit Prince — Chapitre 26 / Scène 23: 웃을 줄 아는 방울 (2026-10 원문 복원)
+# voices: Narrator=lisons-narrator
+
+[FR-Narrator] Et tes amis seront bien étonnés de te voir rire en regardant le ciel. Alors tu leur diras : « Oui, les étoiles, ça me fait toujours rire ! » Et ils te croiront fou. Je t'aurai joué un bien vilain tour…
+<break time="1.0s"/>
+[FR-Narrator] Et il rit encore.
+<break time="1.0s"/>
+[FR-Narrator] Ce sera comme si je t'avais donné, au lieu d'étoiles, des tas de petits grelots qui savent rire…
+<break time="1.0s"/>
+[FR-Narrator] Et il rit encore.

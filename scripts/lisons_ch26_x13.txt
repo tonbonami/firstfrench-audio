@@ -1,0 +1,14 @@
+# Lisons Le Petit Prince — Chapitre 26 / Scène 13: 나도 오늘 집에 가 (2026-10 원문 복원)
+# voices: Narrator=lisons-narrator
+
+[FR-Narrator] Comment sais-tu !
+<break time="1.0s"/>
+[FR-Narrator] Je venais justement lui annoncer que, contre toute espérance, j'avais réussi mon travail !
+<break time="1.0s"/>
+[FR-Narrator] Il ne répondit rien à ma question, mais il ajouta :
+<break time="1.0s"/>
+[FR-Narrator] Moi aussi, aujourd'hui, je rentre chez moi…
+<break time="1.0s"/>
+[FR-Narrator] Puis, mélancolique :
+<break time="1.0s"/>
+[FR-Narrator] C'est bien plus loin… c'est bien plus difficile…

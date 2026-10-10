@@ -1,0 +1,6 @@
+# Lisons Le Petit Prince — Chapitre 26 / Scène 11: 새처럼 뛰는 심장 (2026-10 원문 복원)
+# voices: Narrator=lisons-narrator
+
+[FR-Narrator] Quelle est cette histoire-là ! Tu parles maintenant avec les serpents !
+<break time="1.0s"/>
+[FR-Narrator] J'avais défait son éternel cache-nez d'or. Je lui avais mouillé les tempes et l'avais fait boire. Et maintenant je n'osais plus rien lui demander. Il me regarda gravement et m'entoura le cou de ses bras. Je sentais battre son cœur comme celui d'un oiseau qui meurt, quand on l'a tiré à la carabine. Il me dit :

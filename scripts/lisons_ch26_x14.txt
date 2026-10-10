@@ -1,0 +1,10 @@
+# Lisons Le Petit Prince — Chapitre 26 / Scène 14: 네 양도, 상자도 있어 (2026-10 원문 복원)
+# voices: Narrator=lisons-narrator
+
+[FR-Narrator] Je sentais bien qu'il se passait quelque chose d'extraordinaire. Je le serrais dans les bras comme un petit enfant, et cependant il me semblait qu'il coulait verticalement dans un abîme sans que je pusse rien pour le retenir…
+<break time="1.0s"/>
+[FR-Narrator] Il avait le regard sérieux, perdu très loin :
+<break time="1.0s"/>
+[FR-Narrator] J'ai ton mouton. Et j'ai la caisse pour le mouton. Et j'ai la muselière…
+<break time="1.0s"/>
+[FR-Narrator] Et il sourit avec mélancolie.

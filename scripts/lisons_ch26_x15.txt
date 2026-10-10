@@ -1,0 +1,12 @@
+# Lisons Le Petit Prince — Chapitre 26 / Scène 15: 오늘 밤엔 더 무서울 거야 (2026-10 원문 복원)
+# voices: Narrator=lisons-narrator
+
+[FR-Narrator] J'attendis longtemps. Je sentais qu'il se réchauffait peu à peu :
+<break time="1.0s"/>
+[FR-Narrator] Petit bonhomme, tu as eu peur…
+<break time="1.0s"/>
+[FR-Narrator] Il avait eu peur, bien sûr ! Mais il rit doucement :
+<break time="1.0s"/>
+[FR-Narrator] J'aurai bien plus peur ce soir…
+<break time="1.0s"/>
+[FR-Narrator] De nouveau je me sentis glacé par le sentiment de l'irréparable. Et je compris que je ne supportais pas l'idée de ne plus jamais entendre ce rire. C'était pour moi comme une fontaine dans le désert.
