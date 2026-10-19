@@ -3,9 +3,9 @@
 
 [FR-Lucas] Tu as l'entretien à quelle heure demain ?
 <break time="1.0s"/>
-[FR-Sarah] Dix heures trente. J'arriverai à neuf heures et demie pour rajuster ma cravate et relire mon CV.
+[FR-Sarah] Dix heures trente. J'arriverai à neuf heures et demie pour réajuster ma cravate et relire mon CV.
 <break time="1.0s"/>
-[FR-Lucas] Bonne stratégie. Et à l'oral, commence par la conclusion — c'est la méthode pitch elevator.
+[FR-Lucas] Bonne stratégie. Et à l'oral, commence par la conclusion — c'est la méthode de l'elevator pitch.
 <break time="1.0s"/>
-[FR-Sarah] Compris. En trente secondes, je dirai qui je suis et pourquoi je serais le candidat idéal.
+[FR-Sarah] Compris. En trente secondes, je présenterai mon profil et pourquoi je serais la candidate idéale.
 <break time="2.0s"/>

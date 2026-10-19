@@ -1,7 +1,7 @@
 # Discuter d'un voyage — Scene 3: 예산 의논
 # voices: Camille=bright-female Theo=bright-male
 
-[FR-Camille] Et le budget ? J'aurais mille cinq cents euros, je pense que ça suffirait.
+[FR-Camille] Et le budget ? Moi, je dirais mille cinq cents euros, je pense que ça suffirait.
 <break time="1.0s"/>
 [FR-Theo] Avec deux mille, on pourrait ajouter une ville. Ça t'irait ?
 <break time="1.0s"/>

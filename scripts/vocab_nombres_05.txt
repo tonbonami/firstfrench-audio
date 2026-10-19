@@ -17,7 +17,7 @@
 <break time="1.0s"/>
 [FR-Vocab] Cent euros, s'il vous plaît.
 <break time="1.0s"/>
-[FR-Vocab] À droite à la première rue.
+[FR-Vocab] La première rue à droite.
 <break time="1.0s"/>
 [FR-Vocab] Mille étoiles.
 <break time="1.0s"/>

@@ -17,7 +17,7 @@
 <break time="1.0s"/>
 [FR-Vocab] Je t'ai attendu pendant une heure.
 <break time="1.0s"/>
-[FR-Vocab] Il y a deux jours, il neigeait.
+[FR-Vocab] Il a neigé il y a deux jours.
 <break time="1.0s"/>
 [FR-Vocab] Je fais du sport tous les matins.
 <break time="1.0s"/>
